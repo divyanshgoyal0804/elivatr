@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { COLOR_RE, INDENT_MAX, INDENT_REM, fontCss, isValidFontSize, isValidLineHeight } from "./config";
 import { docSchema, type DocNode, type Mark } from "./schema";
 
 export interface RenderMediaInfo { width?: number | null; height?: number | null }
@@ -15,13 +16,11 @@ function blockStyle(a: Record<string, unknown> | undefined): CSSProperties | und
   if (!a) return undefined;
   const s: CSSProperties = {};
   if (typeof a.textAlign === "string" && a.textAlign !== "left") s.textAlign = a.textAlign as CSSProperties["textAlign"];
-  if (typeof a.indent === "number" && a.indent > 0) s.marginInlineStart = `${a.indent * 2}rem`;
-  if (typeof a.lineHeight === "string" && /^[\d.]+(px|em|rem|%)?$/.test(a.lineHeight)) s.lineHeight = a.lineHeight;
+  if (typeof a.indent === "number" && a.indent > 0 && a.indent <= INDENT_MAX) s.marginInlineStart = `${a.indent * INDENT_REM}rem`;
+  if (typeof a.lineHeight === "string" && isValidLineHeight(a.lineHeight)) s.lineHeight = a.lineHeight;
   return Object.keys(s).length ? s : undefined;
 }
 
-const CSS_SAFE = /^[#a-z0-9(),.\s%-]+$/i;
-const FONT_SAFE = /^[\w\s,'"-]+$/;
 
 function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): ReactNode {
   let node = text;
@@ -43,15 +42,16 @@ function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): Re
       case "textStyle": {
         const style: CSSProperties = {};
         const { fontFamily, fontSize, color } = m.attrs;
-        if (fontFamily && FONT_SAFE.test(fontFamily)) style.fontFamily = fontFamily;
-        if (fontSize && /^[\d.]+(px|em|rem|%)$/.test(fontSize)) style.fontSize = fontSize;
-        if (color && CSS_SAFE.test(color)) style.color = color;
+        const css = fontCss(fontFamily);
+        if (css) style.fontFamily = css;
+        if (fontSize && isValidFontSize(fontSize)) style.fontSize = fontSize;
+        if (color && COLOR_RE.test(color)) style.color = color;
         node = Object.keys(style).length ? <span key={key} style={style}>{node}</span> : node;
         break;
       }
       case "highlight": {
         const c = m.attrs.color;
-        node = <mark key={key} style={c && CSS_SAFE.test(c) ? { backgroundColor: c } : undefined}>{node}</mark>;
+        node = <mark key={key} style={c && COLOR_RE.test(c) ? { backgroundColor: c, color: "inherit" } : undefined}>{node}</mark>;
         break;
       }
     }

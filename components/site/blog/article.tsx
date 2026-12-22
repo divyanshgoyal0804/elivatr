@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { editorFontVars } from "@/lib/editor/fonts";
 import { renderDoc } from "@/lib/editor/renderer";
 import { formatPostDate } from "@/lib/format";
 import type { PublishedPost } from "@/lib/posts/public";
@@ -9,7 +10,7 @@ export function Article({ post }: { post: PublishedPost }) {
   const media = new Map(Object.entries(post.media));
   const cover = meta.coverMediaId ? media.get(meta.coverMediaId) : undefined;
   return (
-    <main id="main" tabIndex={-1} className="pb-section">
+    <main id="main" tabIndex={-1} className={`pb-section ${editorFontVars}`}>
       <article>
         <div className="container-site pt-section-sm">
           <div className="grid-site">

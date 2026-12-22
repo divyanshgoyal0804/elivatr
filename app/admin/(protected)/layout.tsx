@@ -9,9 +9,9 @@ export default async function ProtectedAdminLayout({ children }: { children: Rea
   return (
     <>
       <header className="flex items-center justify-between gap-4 border-b-2 border-ink px-gutter py-3">
-        <Link href="/admin/posts/" className="font-display text-lg font-bold">Elivatr admin</Link>
+        <Link href="/admin/posts/" className="whitespace-nowrap font-display text-lg font-bold">Elivatr admin</Link>
         <div className="flex items-center gap-4 text-small">
-          <span>{session.user.email}</span>
+          <span className="hidden sm:inline">{session.user.email}</span>
           <SignOutButton />
         </div>
       </header>

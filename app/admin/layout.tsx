@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { editorFontVars } from "@/lib/editor/fonts";
 
 export const metadata: Metadata = {
   title: "Elivatr admin",
@@ -6,5 +7,5 @@ export const metadata: Metadata = {
 };
 
 export default function AdminRootLayout({ children }: { children: React.ReactNode }) {
-  return <div className="min-h-screen bg-paper text-ink">{children}</div>;
+  return <div className={`min-h-screen bg-paper text-ink ${editorFontVars}`}>{children}</div>;
 }
