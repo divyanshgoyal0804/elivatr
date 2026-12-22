@@ -44,7 +44,7 @@ async function stageBuild(): Promise<void> {
   const pagination: Array<{ url: string; status: number; note: string }> = [];
   for (const u of ["/blog/page/2/", "/case-studies/page/2/", "/work/page/2/", "/category/social-media-marketing/page/2/"]) {
     const r = await lightFetch(`${ORIGIN}${u}`);
-    pagination.push({ url: `${ORIGIN}${u}`, status: r.status, note: r.status === 200 ? `exists: ${r.title}` : "no second page (not found)" });
+    pagination.push({ url: `${ORIGIN}${u}`, status: r.status, note: r.status === 200 ? `HTTP 200 but ${u.startsWith("/category") ? "archive" : "static WordPress page"}: no pagination controls are rendered, treated as non-paginated (${r.title})` : "no second page (not found)" });
   }
   const pageLinks = pages.flatMap((p) => [p.desktop, p.phone].flatMap((c) => c?.links ?? [])).filter((l) => l.abs && /\/page\/\d+\/?$/.test(l.abs));
   if (pageLinks.length) pagination.push({ url: pageLinks[0]!.abs!, status: 200, note: `${pageLinks.length} pagination link(s) found in rendered pages` });
