@@ -1,0 +1,142 @@
+import type { CSSProperties, ReactNode } from "react";
+import { docSchema, type DocNode, type Mark } from "./schema";
+
+export interface RenderMediaInfo { width?: number | null; height?: number | null }
+export interface RenderOptions {
+  /** media id → intrinsic size (for width/height attrs, avoids layout shift). */
+  media?: ReadonlyMap<string, RenderMediaInfo>;
+  /** URL builder for a media id. */
+  mediaUrl?: (id: string, variant?: string) => string;
+}
+
+const defaultUrl = (id: string) => `/media/${id}/`;
+
+function blockStyle(a: Record<string, unknown> | undefined): CSSProperties | undefined {
+  if (!a) return undefined;
+  const s: CSSProperties = {};
+  if (typeof a.textAlign === "string" && a.textAlign !== "left") s.textAlign = a.textAlign as CSSProperties["textAlign"];
+  if (typeof a.indent === "number" && a.indent > 0) s.marginInlineStart = `${a.indent * 2}rem`;
+  if (typeof a.lineHeight === "string" && /^[\d.]+(px|em|rem|%)?$/.test(a.lineHeight)) s.lineHeight = a.lineHeight;
+  return Object.keys(s).length ? s : undefined;
+}
+
+const CSS_SAFE = /^[#a-z0-9(),.\s%-]+$/i;
+const FONT_SAFE = /^[\w\s,'"-]+$/;
+
+function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): ReactNode {
+  let node = text;
+  for (const m of marks ?? []) {
+    switch (m.type) {
+      case "bold": node = <strong key={key}>{node}</strong>; break;
+      case "italic": node = <em key={key}>{node}</em>; break;
+      case "underline": node = <u key={key}>{node}</u>; break;
+      case "strike": node = <s key={key}>{node}</s>; break;
+      case "link": {
+        const external = /^https?:\/\//i.test(m.attrs.href) || m.attrs.target === "_blank";
+        node = (
+          <a key={key} href={m.attrs.href} {...(m.attrs.target === "_blank" ? { target: "_blank" } : {})} {...(external && m.attrs.target === "_blank" ? { rel: "noopener noreferrer" } : {})}>
+            {node}
+          </a>
+        );
+        break;
+      }
+      case "textStyle": {
+        const style: CSSProperties = {};
+        const { fontFamily, fontSize, color } = m.attrs;
+        if (fontFamily && FONT_SAFE.test(fontFamily)) style.fontFamily = fontFamily;
+        if (fontSize && /^[\d.]+(px|em|rem|%)$/.test(fontSize)) style.fontSize = fontSize;
+        if (color && CSS_SAFE.test(color)) style.color = color;
+        node = Object.keys(style).length ? <span key={key} style={style}>{node}</span> : node;
+        break;
+      }
+      case "highlight": {
+        const c = m.attrs.color;
+        node = <mark key={key} style={c && CSS_SAFE.test(c) ? { backgroundColor: c } : undefined}>{node}</mark>;
+        break;
+      }
+    }
+  }
+  return node;
+}
+
+function figureStyle(a: Record<string, unknown>): { className: string; style: CSSProperties } {
+  const unit = a.widthUnit === "px" ? "px" : "%";
+  const style: CSSProperties = {};
+  if (typeof a.width === "number") style.width = `${a.width}${unit}`;
+  const cls = ["doc-media", `doc-media--${a.align ?? "center"}`];
+  if (a.wrap) cls.push("doc-media--wrap");
+  if (a.layout === "inline") cls.push("doc-media--inline");
+  return { className: cls.join(" "), style };
+}
+
+function renderNode(n: DocNode, key: string, o: RenderOptions): ReactNode {
+  const a = n.attrs as Record<string, unknown> | undefined;
+  const kids = (): ReactNode[] => (n.content ?? []).map((c, i) => renderNode(c, `${key}.${i}`, o));
+  const url = o.mediaUrl ?? defaultUrl;
+  switch (n.type) {
+    case "text": return applyMarks(n.text, n.marks, key);
+    case "hardBreak": return <br key={key} />;
+    case "paragraph": return <p key={key} style={blockStyle(a)}>{kids()}</p>;
+    case "heading": {
+      const level = Math.min(Math.max(Number(a?.level ?? 2), 1), 4);
+      const Tag = `h${level}` as "h1" | "h2" | "h3" | "h4";
+      return <Tag key={key} style={blockStyle(a)}>{kids()}</Tag>;
+    }
+    case "bulletList": return <ul key={key}>{kids()}</ul>;
+    case "orderedList": return <ol key={key} start={typeof a?.start === "number" && a.start !== 1 ? a.start : undefined}>{kids()}</ol>;
+    case "listItem": return <li key={key}>{kids()}</li>;
+    case "blockquote": return <blockquote key={key}>{kids()}</blockquote>;
+    case "horizontalRule": return <hr key={key} />;
+    case "table": return <div key={key} className="doc-table"><table><tbody>{kids()}</tbody></table></div>;
+    case "tableRow": return <tr key={key}>{kids()}</tr>;
+    case "tableCell": return <td key={key} colSpan={Number(a?.colspan) > 1 ? Number(a?.colspan) : undefined} rowSpan={Number(a?.rowspan) > 1 ? Number(a?.rowspan) : undefined}>{kids()}</td>;
+    case "tableHeader": return <th key={key} scope="col">{kids()}</th>;
+    case "image": {
+      if (!a || typeof a.mediaId !== "string") return null;
+      const info = o.media?.get(a.mediaId);
+      const { className, style } = figureStyle(a);
+      const img = (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={url(a.mediaId)}
+          alt={typeof a.alt === "string" ? a.alt : ""}
+          width={info?.width ?? undefined}
+          height={info?.height ?? undefined}
+          loading="lazy"
+          decoding="async"
+          style={{ objectFit: a.fit === "contain" ? "contain" : "cover", ...(typeof a.height === "number" && a.aspectLocked === false ? { height: a.height } : {}) }}
+        />
+      );
+      return (
+        <figure key={key} className={className} style={style}>
+          {img}
+          {typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null}
+        </figure>
+      );
+    }
+    case "video": {
+      if (!a || typeof a.mediaId !== "string") return null;
+      const { className, style } = figureStyle(a);
+      const tracks = Array.isArray(a.tracks) ? (a.tracks as Array<{ mediaId: string; label: string; srclang: string; kind: string }>) : [];
+      return (
+        <figure key={key} className={className} style={style}>
+          <video controls preload="metadata" playsInline poster={typeof a.posterId === "string" ? url(a.posterId) : undefined} style={{ objectFit: a.fit === "contain" ? "contain" : "cover" }}>
+            <source src={url(a.mediaId)} />
+            {tracks.map((t, i) => (
+              <track key={i} src={url(t.mediaId)} label={t.label} srcLang={t.srclang} kind={t.kind} />
+            ))}
+          </video>
+          {typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null}
+        </figure>
+      );
+    }
+    default: return null;
+  }
+}
+
+/** Validates then renders a doc to React elements (no raw HTML is ever injected). Invalid docs render nothing. */
+export function renderDoc(input: unknown, options: RenderOptions = {}): ReactNode {
+  const parsed = docSchema.safeParse(input);
+  if (!parsed.success) return null;
+  return (parsed.data.content as DocNode[]).map((n, i) => renderNode(n, String(i), options));
+}

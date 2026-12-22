@@ -25,7 +25,7 @@ export async function LatestPosts({ heading }: { heading: string }) {
               ) : null}
               <span className="blog-card__meta">
                 <time dateTime={p.publishedAt}>{fmt.format(new Date(p.publishedAt))}</time>
-                {p.category ? <span>{p.category}</span> : null}
+                {p.category ? <span>{p.category.name}</span> : null}
               </span>
               <h3 className="text-heading">{p.title}</h3>
               <p>{p.excerpt}</p>

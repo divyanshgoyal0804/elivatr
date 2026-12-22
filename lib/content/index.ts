@@ -47,6 +47,9 @@ export type Navigation = z.infer<typeof NavigationSchema>;
 export type Footer = z.infer<typeof FooterSchema>;
 export type TextNode = z.infer<typeof Text>;
 
+const BlogLabelsSchema = z.object({ readMore: Text, heading: Text });
+export type BlogLabels = z.infer<typeof BlogLabelsSchema>;
+
 const SITE_DIR = path.join(process.cwd(), "content", "site");
 
 function readJson(rel: string): unknown {
@@ -60,6 +63,21 @@ export function t(node: { text: string }): string {
 
 export function getNavigation(): Navigation {
   return NavigationSchema.parse(readJson("navigation.json"));
+}
+
+/** Page meta from content/site/seo.json keyed by path (prefers the clean og title). */
+export function getPageSeo(pagePath: string): { title: string; description: string | null } | null {
+  const pages = (readJson("seo.json") as { pages: Record<string, { title?: { text: string } | null; ogTitle?: { text: string } | null; description?: { text: string } | null; ogDescription?: { text: string } | null }> }).pages;
+  const e = pages[pagePath];
+  if (!e) return null;
+  const title = e.ogTitle?.text ?? e.title?.text;
+  if (!title) return null;
+  return { title, description: e.description?.text ?? e.ogDescription?.text ?? null };
+}
+
+/** Blog archive labels (traced to the live /blog/ page). */
+export function getBlogLabels(): BlogLabels {
+  return BlogLabelsSchema.parse(readJson("blog-labels.json"));
 }
 
 export function getFooter(): Footer {
