@@ -20,7 +20,15 @@ const flag = (n: string) => args.find((a) => a.startsWith(`--${n}=`))?.split("="
 const has = (n: string) => args.includes(`--${n}`);
 const stage = flag("stage") ?? "all";
 
+/** A dated snapshot is the frozen baseline: never overwrite it silently. */
+function guardSnapshot() {
+  if (has("reuse") || has("force") || !fs.existsSync(DIRS.snapshot) || fs.readdirSync(DIRS.snapshot).length === 0) return;
+  console.error(`Refusing to overwrite the existing snapshot ${path.relative(process.cwd(), DIRS.snapshot)}.\nUse --reuse to rebuild from it, change SNAPSHOT_DATE for a new snapshot, or pass --force to re-crawl into it.`);
+  process.exit(1);
+}
+
 async function stageCrawl(): Promise<SitemapEntry[]> {
+  guardSnapshot();
   const entries = await discoverSitemaps();
   console.log(`[sitemaps] ${entries.length} entries`);
   const seeds = entries.filter((e) => e.type === "page" || e.type === "post").map((e) => e.url);

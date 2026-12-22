@@ -26,7 +26,7 @@ const NavigationSchema = z.object({
     services: z.array(NavLink),
     taglines: z.array(Text),
   }),
-  whatsappWidget: z.object({ label: Text }),
+  whatsappWidget: z.object({ label: Text, href: z.string().url() }),
 });
 
 const FooterSchema = z.object({
@@ -47,8 +47,8 @@ export type Navigation = z.infer<typeof NavigationSchema>;
 export type Footer = z.infer<typeof FooterSchema>;
 export type TextNode = z.infer<typeof Text>;
 
-const BlogLabelsSchema = z.object({ readMore: Text, heading: Text });
-export type BlogLabels = z.infer<typeof BlogLabelsSchema>;
+const BlogLabelsSchema = z.object({ readMore: Text, heading: Text, archiveMeta: Text, archiveExcerpts: z.record(z.string(), Text) });
+export type BlogLabels = z.infer<typeof BlogLabelsSchema> & { by: string };
 
 const SITE_DIR = path.join(process.cwd(), "content", "site");
 
@@ -77,7 +77,10 @@ export function getPageSeo(pagePath: string): { title: string; description: stri
 
 /** Blog archive labels (traced to the live /blog/ page). */
 export function getBlogLabels(): BlogLabels {
-  return BlogLabelsSchema.parse(readJson("blog-labels.json"));
+  const l = BlogLabelsSchema.parse(readJson("blog-labels.json"));
+  // The live author/category/tag cards read "<date><category>by <author>" in one block; the word "by" is taken from it.
+  const i = l.archiveMeta.text.lastIndexOf("by ");
+  return { ...l, by: i >= 0 ? l.archiveMeta.text.slice(i, i + 2) : "" };
 }
 
 export function getFooter(): Footer {

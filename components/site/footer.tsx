@@ -3,9 +3,6 @@ import Link from "next/link";
 import { getFooter, getNavigation, mailHref, t, telHref } from "@/lib/content";
 import { PLATFORM_NAMES, SocialIcon } from "./social-icon";
 
-// WhatsApp click-to-chat number from the live homepage widget (REPORT §4): wa.me/919310766684
-const WHATSAPP_HREF = "https://wa.me/919310766684";
-
 export function SiteFooter() {
   const f = getFooter();
   const nav = getNavigation();
@@ -58,7 +55,7 @@ export function SiteFooter() {
                 </li>
               ))}
               <li>
-                <a className="footer-link" href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer">
+                <a className="footer-link" href={nav.whatsappWidget.href} target="_blank" rel="noopener noreferrer">
                   {t(nav.whatsappWidget.label)}
                 </a>
               </li>

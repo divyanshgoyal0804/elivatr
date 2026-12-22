@@ -2,7 +2,7 @@
 import { chromium } from "@playwright/test";
 import { mkdirSync, readdirSync, renameSync, rmSync } from "node:fs";
 const base = process.env.BASE ?? "http://localhost:3100";
-const out = "docs/evidence/services";
+const out = process.env.OUT ?? "docs/evidence/services";
 mkdirSync(`${out}/frames`, { recursive: true });
 const browser = await chromium.launch();
 

@@ -23,6 +23,7 @@ export default defineConfig({
       CONTACT_TO: "test-sink@example.test",
       CAREER_TO: "",
       FORM_SECRET: "e2e-form-secret-0123456789abcdef",
+      FORM_MIN_FILL_MS: "7000", // wide window: the too-fast test submits instantly, valid submits wait 7.3 s (see forms.spec.ts)
     },
     // Readiness probe must not touch the DB: webServer starts before globalSetup migrates/seeds it.
     url: `http://localhost:${port}/privacy-policy/`,

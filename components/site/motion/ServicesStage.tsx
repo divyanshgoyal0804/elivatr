@@ -11,8 +11,10 @@ import "./services-stage.css";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 ScrollTrigger.config({ ignoreMobileResize: true });
 
-const DESKTOP_Q = "(min-width: 1024px) and (min-height: 620px) and (prefers-reduced-motion: no-preference)";
-const PHONE_Q = "(max-width: 1023.98px) and (min-height: 600px) and (prefers-reduced-motion: no-preference)";
+const DESKTOP_Q =
+  "(min-width: 1024px) and (min-height: 620px) and (prefers-reduced-motion: no-preference)";
+const PHONE_Q =
+  "(max-width: 1023.98px) and (min-height: 600px) and (prefers-reduced-motion: no-preference)";
 /** Original: panels travel 1.186px per scrolled px. */
 const PX_PER_SCROLL = 1.19;
 /** Word timeline in progress units: cascade-in, fill sweep (R→L), trim (R→L), lift-out. */
@@ -77,7 +79,15 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
         root.dataset.enhanced = isDesktop ? "desktop" : "phone";
 
         // ---- measurements (re-run on every refresh, after fonts load) ----
-        const m = { fs: 100, wordL: 0, wordT: 0, wordW: 1, wordH: 1, offs: [] as number[], widths: [] as number[] };
+        const m = {
+          fs: 100,
+          wordL: 0,
+          wordT: 0,
+          wordW: 1,
+          wordH: 1,
+          offs: [] as number[],
+          widths: [] as number[],
+        };
         const viewW = () => stage.clientWidth;
         const trackW = () => track.scrollWidth;
         const stageH = () => stage.clientHeight;
@@ -115,6 +125,14 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
           m.offs = items.map((li) => li.offsetLeft);
           m.widths = items.map((li) => li.offsetWidth);
           edge.style.height = `${m.wordH}px`;
+          sizeSpacer();
+        };
+        // Desktop pin = CSS `position: sticky` inside a spacer we size ourselves (stage height + scroll length). A JS pin
+        // (position: fixed swap) shifts the stage by the frame's scroll overshoot, which Chrome reports as a layout shift.
+        let spacer: HTMLElement | null = null;
+        const scrollLen = () => Math.round(travel() / PX_PER_SCROLL);
+        const sizeSpacer = () => {
+          if (spacer) spacer.style.height = `${stageH() + scrollLen()}px`;
         };
         fit();
 
@@ -138,13 +156,29 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
         tl.fromTo(
           chars,
           { y: (i: number) => (i % nChars) * stepY() },
-          { y: 0, duration: T.rise, ease: "power3.out", stagger: { each: 0.0035, from: "start" }, immediateRender: true },
+          {
+            y: 0,
+            duration: T.rise,
+            ease: "power3.out",
+            stagger: { each: 0.0035, from: "start" },
+            immediateRender: true,
+          },
           0,
         );
         // 2) solid fill sweeps in right → left
-        tl.fromTo(mask, { l: 100 }, { l: 0, duration: T.fillEnd - T.rise, onUpdate: applyMask }, T.rise);
+        tl.fromTo(
+          mask,
+          { l: 100 },
+          { l: 0, duration: T.fillEnd - T.rise, onUpdate: applyMask },
+          T.rise,
+        );
         // 3) fill trimmed from the right, band travels right → left with the panels
-        tl.fromTo(mask, { r: 0 }, { r: 100, duration: T.trimEnd - T.fillEnd, onUpdate: applyMask, immediateRender: false }, T.fillEnd);
+        tl.fromTo(
+          mask,
+          { r: 0 },
+          { r: 100, duration: T.trimEnd - T.fillEnd, onUpdate: applyMask, immediateRender: false },
+          T.fillEnd,
+        );
         // 4) letters lift out
         tl.fromTo(
           chars,
@@ -168,17 +202,30 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
 
         if (isDesktop) {
           // panels travel linearly; first panel's left edge starts at the viewport's right edge
-          tl.fromTo(track, { x: () => viewW() }, { x: () => -trackW(), duration: 1, immediateRender: true }, 0);
+          tl.fromTo(
+            track,
+            { x: () => viewW() },
+            { x: () => -trackW(), duration: 1, immediateRender: true },
+            0,
+          );
           const headerH = () => (header ? header.offsetHeight : 68);
+          spacer = document.createElement("div");
+          spacer.className = "pin-spacer svc__pin";
+          stage.parentNode!.insertBefore(spacer, stage);
+          spacer.appendChild(stage);
+          sizeSpacer();
+          const unwrap = () => {
+            if (!spacer) return;
+            spacer.parentNode?.insertBefore(stage, spacer);
+            spacer.remove();
+            spacer = null;
+          };
           st = ScrollTrigger.create({
             animation: tl,
-            trigger: stage,
+            trigger: spacer,
             start: () => `top ${headerH()}px`,
-            end: () => `+=${Math.round(travel() / PX_PER_SCROLL)}`,
-            pin: true,
-            pinSpacing: true,
+            end: () => `+=${scrollLen()}`,
             scrub: true,
-            anticipatePin: 1,
             invalidateOnRefresh: true,
             onRefresh: () => applyMask(),
             onUpdate: (self) => {
@@ -199,7 +246,7 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
           });
 
           // velocity-driven apparent size change (scale of each panel, text stays put inside)
-                    let last = 1;
+          let last = 1;
           const tick = () => {
             const v = st.isActive ? Math.abs(st.getVelocity()) : 0;
             const target = Math.max(0.9, 1 - 0.1 * (1 - Math.exp(-v / 350)));
@@ -219,7 +266,10 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
             const r = li.getBoundingClientRect();
             const vw = document.documentElement.clientWidth;
             if (r.left >= 0 && r.right <= vw) return;
-            const p = Math.min(1, Math.max(0, (viewW() / 2 + (m.offs[i] ?? 0) + (m.widths[i] ?? 0) / 2) / travel()));
+            const p = Math.min(
+              1,
+              Math.max(0, (viewW() / 2 + (m.offs[i] ?? 0) + (m.widths[i] ?? 0) / 2) / travel()),
+            );
             window.scrollTo({ top: st.start + p * (st.end - st.start), behavior: "instant" });
           };
           track.addEventListener("focusin", onFocusIn);
@@ -228,6 +278,9 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
           return finish(() => {
             gsap.ticker.remove(tick);
             unfocus();
+            gsap.killTweensOf(cards);
+            gsap.set(cards, { clearProps: "scale,transform" });
+            unwrap();
           });
         }
 

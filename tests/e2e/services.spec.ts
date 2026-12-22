@@ -90,7 +90,8 @@ test.describe("desktop 1440x900", () => {
     const sc = () => page.locator(".svc-panel__card").first().evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
     let min = 1;
     for (let i = 0; i < 40; i++) {
-      await page.evaluate((y) => window.scrollTo(0, y), i * 80);
+      // 120 px per step: even at a loaded machine's ~100 ms/step the velocity (>1000 px/s) stays well past the 0.97 threshold
+      await page.evaluate((y) => window.scrollTo(0, y), i * 120);
       await page.waitForTimeout(16);
       min = Math.min(min, await sc());
     }

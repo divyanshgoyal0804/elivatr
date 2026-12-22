@@ -158,7 +158,7 @@ export async function classifyAll(entries: SitemapEntry[], pages: PageCaptures[]
     orphans.push({ url: u, sitemapType: e.type, status: r.status, title: r.title, loremIpsum: r.lorem, classification, reason, textSample: r.sample });
     await sleep(0);
   }
-  writeJson(FILES.orphans, { generated: new Date().toISOString(), orphans });
-  writeJson(FILES.pages, { generated: new Date().toISOString(), pages: pageRecords });
+  writeJson(FILES.orphans, { orphans });
+  writeJson(FILES.pages, { pages: pageRecords });
   return { pageRecords, orphans };
 }

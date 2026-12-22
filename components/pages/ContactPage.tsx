@@ -3,6 +3,7 @@ import { itemsOf, loadPageByPath, manifestMediaSrc, sectionById, type PageItem }
 import { getFooter, mailHref, telHref } from "@/lib/content";
 import { newFormToken } from "@/lib/forms/server";
 import { ContactForm } from "./forms";
+import { MapFrame } from "./MapFrame";
 import "./pages.css";
 
 export function ContactPage() {
@@ -51,9 +52,7 @@ export function ContactPage() {
       </div>
       {mapSrc ? (
         <div className="container-site pg-map">
-          <div className="pg-map__frame">
-            <iframe src={mapSrc} title={mapName} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
-          </div>
+          <MapFrame src={mapSrc} title={mapName} />
         </div>
       ) : null}
     </main>

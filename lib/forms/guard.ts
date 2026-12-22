@@ -7,7 +7,8 @@ import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
  * - single use: the nonce is recorded in a short-lived in-memory store once a submission succeeds
  *   (per instance, like the rate limiter; entries live as long as the token could still be valid).
  */
-export const MIN_FILL_MS = 3_000;
+/** Minimum time between rendering the form and submitting it. FORM_MIN_FILL_MS lets the e2e server widen the window so the "too fast" test cannot flake. */
+export const MIN_FILL_MS = (() => { const n = Number(process.env.FORM_MIN_FILL_MS); return Number.isFinite(n) && n >= 0 && process.env.FORM_MIN_FILL_MS ? n : 3_000; })();
 export const MAX_AGE_MS = 2 * 60 * 60 * 1000;
 
 export type FormKind = "contact" | "career";

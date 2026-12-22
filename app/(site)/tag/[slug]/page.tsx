@@ -9,7 +9,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const seo = getPageSeo(`/tag/${slug}/`);
   const name = seo ? null : await getTermName("tag", slug);
-  return { title: seo?.title ?? (name ? `${name} Archives - Elivatr` : undefined), alternates: { canonical: `/tag/${slug}/` } };
+  const title = seo?.title ?? (name ? `${name} Archives - Elivatr` : undefined);
+  return { title, alternates: { canonical: `/tag/${slug}/` }, openGraph: { title } };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

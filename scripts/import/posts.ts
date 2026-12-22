@@ -76,7 +76,7 @@ const SANITIZER = `(function(html){
   });
   flush();
   // drop empty elements (except media / br / hr)
-  (function prune(el){ Array.prototype.slice.call(el.children).forEach(function(ch){ prune(ch); var t=ch.tagName; if(t==='IMG'||t==='BR'||t==='HR'||t==='TD'||t==='TH'||t==='TR') return; if(!ch.textContent.replace(/\\s+/g,'') && !ch.querySelector('img')) ch.remove(); }); })(final);
+  (function prune(el){ Array.prototype.slice.call(el.children).forEach(function(ch){ prune(ch); var t=ch.tagName; if(t==='IMG'||t==='BR'||t==='HR'||t==='TD'||t==='TH'||t==='TR') return; if(!ch.textContent.replace(/\\s+/g,'') && !ch.querySelector('img,br')) ch.remove(); }); })(final);
   return final.innerHTML.replace(/>\\s+</g,'><').replace(/\\s{2,}/g,' ').trim();
 })`;
 
@@ -163,6 +163,6 @@ export async function importPosts(pages: PageCaptures[], blocks: ManifestBlock[]
   await browser.close();
   out.sort((a, b) => b.date.localeCompare(a.date));
   fs.mkdirSync(path.dirname(FILES.posts), { recursive: true });
-  writeJson(FILES.posts, { generated: new Date().toISOString(), source: `${ORIGIN}/wp-json/wp/v2/posts (read-only) cross-checked with rendered pages`, posts: out });
+  writeJson(FILES.posts, { source: `${ORIGIN}/wp-json/wp/v2/posts (read-only) cross-checked with rendered pages`, posts: out });
   return out;
 }

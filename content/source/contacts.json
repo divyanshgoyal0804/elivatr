@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-22T11:35:49.446Z",
   "destinations": [
     {
       "type": "booking",
@@ -111,7 +110,10 @@
         "career.footer.3cd45757",
         "case-studies.footer.3cd45757"
       ],
-      "flags": []
+      "flags": [
+        "conflict: tel link +18884567890 (shown as \"+919310766684\") does not match any visible phone (919310766684)",
+        "suspicious: tel link +18884567890 looks like theme placeholder data"
+      ]
     },
     {
       "type": "visible-phone",
@@ -222,7 +224,10 @@
         "career.footer.7ac7de13",
         "case-studies.footer.7ac7de13"
       ],
-      "flags": []
+      "flags": [
+        "conflict: mailto link info@loremips.com is not any visible email address (hello@elivatr.com, work@elivatr.com, hr@elivatr.com, hello@livatr.com)",
+        "suspicious: mailto link info@loremips.com looks like theme placeholder data"
+      ]
     },
     {
       "type": "visible-email",
@@ -277,7 +282,9 @@
         "author--thegauravpy.title.11c478ea",
         "author--thegauravpy.footer.7ac7de13"
       ],
-      "flags": []
+      "flags": [
+        "conflict: 4 distinct visible email addresses: hello@elivatr.com, work@elivatr.com, hr@elivatr.com, hello@livatr.com"
+      ]
     },
     {
       "type": "address",
@@ -617,7 +624,9 @@
         "how-to-choose-the-right-social-media-marketing-agency-in-noida.title.b5ec2629",
         "tag--social-media-marketing-agency-in-noida.title.b5ec2629"
       ],
-      "flags": []
+      "flags": [
+        "conflict: 4 distinct visible email addresses: hello@elivatr.com, work@elivatr.com, hr@elivatr.com, hello@livatr.com"
+      ]
     },
     {
       "type": "visible-phone",
@@ -643,7 +652,9 @@
       "blockIds": [
         "career.paragraph.a7db92ea"
       ],
-      "flags": []
+      "flags": [
+        "conflict: 4 distinct visible email addresses: hello@elivatr.com, work@elivatr.com, hr@elivatr.com, hello@livatr.com"
+      ]
     },
     {
       "type": "visible-email",
@@ -654,7 +665,9 @@
       "blockIds": [
         "contact.paragraph.1cc22575"
       ],
-      "flags": []
+      "flags": [
+        "conflict: 4 distinct visible email addresses: hello@elivatr.com, work@elivatr.com, hr@elivatr.com, hello@livatr.com"
+      ]
     },
     {
       "type": "visible-phone",

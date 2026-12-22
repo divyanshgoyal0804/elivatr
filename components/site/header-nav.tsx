@@ -100,7 +100,10 @@ export function HeaderNav({ items, services }: { items: Item[]; services: Servic
             onBlur={
               item.hasDropdown
                 ? (e) => {
-                    if (open && !e.currentTarget.contains(e.relatedTarget as Node | null)) setOpen(false);
+                    // Safari does not focus links/buttons on click, so relatedTarget is null for in-menu clicks: only a real
+                    // focus move outside closes here; pointer presses outside are handled by the pointerdown listener.
+                    const next = e.relatedTarget as Node | null;
+                    if (open && next && !e.currentTarget.contains(next)) setOpen(false);
                   }
                 : undefined
             }

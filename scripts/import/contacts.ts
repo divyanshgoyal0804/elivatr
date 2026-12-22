@@ -64,30 +64,32 @@ export function scanContacts(pages: PageCaptures[], blocks: ManifestBlock[]) {
   }
   const dests = [...map.values()];
   const flags: string[] = [];
+  /** Record a flag globally and on every destination it concerns, so each entry carries its own flags. */
+  const flag = (msg: string, ...on: ContactDestination[]) => { flags.push(msg); for (const d of on) if (!d.flags.includes(msg)) d.flags.push(msg); };
   const visibleEmails = new Set(dests.filter((d) => d.type === "visible-email").map((d) => d.value.toLowerCase()));
-  const linkEmails = new Set(dests.filter((d) => d.type === "email-link").map((d) => d.value.toLowerCase()));
   const visiblePhones = new Map<string, string[]>();
   for (const d of dests.filter((x) => x.type === "visible-phone")) {
     const k = digits(d.value);
     visiblePhones.set(k, [...(visiblePhones.get(k) ?? []), d.value]);
   }
-  if (visibleEmails.size > 1) flags.push(`conflict: ${visibleEmails.size} distinct visible email addresses: ${[...visibleEmails].join(", ")}`);
-  for (const e of linkEmails) {
-    if (!visibleEmails.has(e)) flags.push(`conflict: mailto link ${e} is not any visible email address (${[...visibleEmails].join(", ")})`);
-    if (/loremips|example\.|lorem/i.test(e)) flags.push(`suspicious: mailto link ${e} looks like theme placeholder data`);
+  if (visibleEmails.size > 1) flag(`conflict: ${visibleEmails.size} distinct visible email addresses: ${[...visibleEmails].join(", ")}`, ...dests.filter((d) => d.type === "visible-email"));
+  for (const d of dests.filter((x) => x.type === "email-link")) {
+    const e = d.value.toLowerCase();
+    if (!visibleEmails.has(e)) flag(`conflict: mailto link ${e} is not any visible email address (${[...visibleEmails].join(", ")})`, d);
+    if (/loremips|example\.|lorem/i.test(e)) flag(`suspicious: mailto link ${e} looks like theme placeholder data`, d);
   }
   for (const d of dests.filter((x) => x.type === "tel-link")) {
     const v = digits(d.value);
-    if (!visiblePhones.has(v)) flags.push(`conflict: tel link ${d.value} (shown as "${d.shownAs}") does not match any visible phone (${[...visiblePhones.keys()].join(", ")})`);
-    if (/^1?8884567890$/.test(v)) flags.push(`suspicious: tel link ${d.value} looks like theme placeholder data`);
+    if (!visiblePhones.has(v)) flag(`conflict: tel link ${d.value} (shown as "${d.shownAs}") does not match any visible phone (${[...visiblePhones.keys()].join(", ")})`, d);
+    if (/^1?8884567890$/.test(v)) flag(`suspicious: tel link ${d.value} looks like theme placeholder data`, d);
   }
   for (const d of dests.filter((x) => x.type === "whatsapp")) {
     const v = digits(d.value);
-    if (!visiblePhones.has(v)) flags.push(`check: WhatsApp number ${v} vs visible phones ${[...visiblePhones.keys()].join(", ")}`);
+    if (!visiblePhones.has(v)) flag(`check: WhatsApp number ${v} vs visible phones ${[...visiblePhones.keys()].join(", ")}`, d);
   }
   const phoneVariants = [...visiblePhones.entries()];
-  if (phoneVariants.length > 1) flags.push(`conflict: ${phoneVariants.length} distinct visible phone numbers: ${phoneVariants.map(([k, v]) => `${k} (${v.join(" / ")})`).join("; ")}`);
-  const out = { generated: new Date().toISOString(), destinations: dests, flags };
+  if (phoneVariants.length > 1) flag(`conflict: ${phoneVariants.length} distinct visible phone numbers: ${phoneVariants.map(([k, v]) => `${k} (${v.join(" / ")})`).join("; ")}`, ...dests.filter((d) => d.type === "visible-phone"));
+  const out = { destinations: dests, flags };
   writeJson(FILES.contacts, out);
   return out;
 }

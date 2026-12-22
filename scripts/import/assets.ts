@@ -26,7 +26,6 @@ export interface AssetFailure {
   usedBy: string[];
 }
 export interface AssetsFile {
-  generated: string;
   assets: AssetRecord[];
   failures: AssetFailure[];
   externalNotDownloaded: Array<{ url: string; kind: string; usedBy: string[] }>;
@@ -234,7 +233,7 @@ export async function importAssets(requests: AssetRequest[]): Promise<AssetsFile
     assets.push(record);
     if (n % 20 === 0) console.log(`[assets] ${n}/${wantByUrl.size}`);
   }
-  const out: AssetsFile = { generated: new Date().toISOString(), assets, failures, externalNotDownloaded: external, oversize };
+  const out: AssetsFile = { assets, failures, externalNotDownloaded: external, oversize };
   writeJson(FILES.assets, out);
   return out;
 }

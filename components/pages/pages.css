@@ -146,6 +146,7 @@
 .pg-link:hover { color: var(--red); }
 .pg-map { padding-bottom: var(--spacing-section-sm); }
 .pg-map__frame { border: 1px solid var(--ink); background: color-mix(in srgb, var(--ink) 4%, var(--paper)); }
+.pg-map__frame[data-focus] { outline: 3px solid var(--ink); outline-offset: 3px; } /* set by MapFrame: a focused cross-origin iframe exposes no :focus state */
 .pg-map iframe { width: 100%; height: clamp(280px, 40vw, 450px); border: 0; display: block; }
 
 /* Forms */

@@ -38,7 +38,12 @@ export async function ArchiveView({ filter, page, paged = false }: { filter: Arc
           <div className="col-span-4 md:col-span-12 lg:col-span-9 lg:col-start-4">
             <div className="grid gap-x-[var(--gutter)] gap-y-14 sm:grid-cols-2 xl:grid-cols-3">
               {data.items.map((p) => (
-                <PostCardView key={p.slug} post={p} readMore={labels.readMore.text} />
+                <PostCardView
+                  key={p.slug}
+                  post={p}
+                  readMore={labels.readMore.text}
+                  archive={filter.kind === "all" ? undefined : { by: labels.by, excerpt: labels.archiveExcerpts[p.slug]?.text }}
+                />
               ))}
             </div>
             {data.pages > 1 ? (

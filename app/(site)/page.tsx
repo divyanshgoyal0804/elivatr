@@ -7,10 +7,22 @@ import { Work } from "@/components/home/Work";
 import { Testimonials } from "@/components/home/Testimonials";
 import { LatestPosts } from "@/components/home/LatestPosts";
 import { ContactCta } from "@/components/home/ContactCta";
-import { getBlogCardRules, getHome, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
+import type { Metadata } from "next";
+import { getBlogCardRules, getHome, getPageSeo, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 import "@/components/home/home.css";
 
 export const dynamic = "force-dynamic"; // blog data is read per request (tagged unstable_cache)
+
+export function generateMetadata(): Metadata {
+  const seo = getPageSeo("/"); // live homepage title / description (og title is the clean one)
+  if (!seo) return {};
+  return {
+    title: { absolute: seo.title },
+    ...(seo.description ? { description: seo.description } : {}),
+    alternates: { canonical: "https://elivatr.com/" },
+    openGraph: { title: seo.title, ...(seo.description ? { description: seo.description } : {}), siteName: "Elivatr", type: "website", url: "https://elivatr.com/" },
+  };
+}
 
 export default function Home() {
   const home = getHome();

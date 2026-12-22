@@ -41,11 +41,20 @@ export function MobileMenu({ items, services, cta, tagline, phone, email, logo }
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     closeRef.current?.focus();
+    // Background (main, footer, the rest of the header) is inert while the modal dialog is open.
+    const dialog = dialogRef.current;
+    const header = dialog?.closest("header");
+    const behind = [
+      ...document.querySelectorAll<HTMLElement>("main, footer, body > a[href^='#']"),
+      ...Array.from(header?.children ?? []).filter((c): c is HTMLElement => c instanceof HTMLElement && !c.contains(dialog)),
+    ].filter((el) => !el.inert);
+    behind.forEach((el) => { el.inert = true; });
     const mq = window.matchMedia("(min-width: 1024px)");
     const onMq = () => { if (mq.matches) setOpen(false); };
     mq.addEventListener("change", onMq);
     return () => {
       document.body.style.overflow = prev;
+      behind.forEach((el) => { el.inert = false; });
       mq.removeEventListener("change", onMq);
     };
   }, [open]);

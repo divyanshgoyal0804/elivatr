@@ -108,6 +108,8 @@ export function buildSite(): void {
   const offcanvas = home.filter((b) => b.context === "off-canvas");
   const ocNav = offcanvas.filter((b) => b.role === "nav");
   const wa = home.find((b) => b.context === "whatsapp-widget");
+  // click-to-chat URL: recorded by the contacts scan from the Click to Chat plugin variable (no anchor in the DOM)
+  const waHref = readJson<{ destinations: Array<{ type: string; value: string }> }>(FILES.contacts).destinations.find((d) => d.type === "whatsapp")?.value ?? null;
   const cta = must(offcanvas.find((b) => b.text === "Schedule a Call"), "off-canvas Schedule a Call");
   out("navigation.json", {
     logo: { ...media(logo), homeHref: "/" },
@@ -121,7 +123,7 @@ export function buildSite(): void {
       services: ocNav.filter((b) => /> ul > li:nth-of-type\(\d+\) > a$/.test(b.selector)).map(link),
       taglines: offcanvas.filter((b) => b.role === "paragraph" || b.role === "title").map(T),
     },
-    whatsappWidget: wa ? { label: T(wa) } : null,
+    whatsappWidget: wa ? { label: T(wa), href: waHref } : null,
   });
 
   // ---------- footer.json ----------

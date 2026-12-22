@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic"; // DB-backed; data is cached via tagged 
 
 export function generateMetadata(): Metadata {
   const seo = getPageSeo("/blog/");
-  return { title: seo?.title, description: seo?.description ?? undefined, alternates: { canonical: "/blog/" } };
+  return { title: seo?.title, description: seo?.description ?? undefined, alternates: { canonical: "/blog/" }, openGraph: { title: seo?.title, description: seo?.description ?? undefined } };
 }
 
 export default function BlogPage() {

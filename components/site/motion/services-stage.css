@@ -105,9 +105,14 @@
     height: calc(100svh - var(--svc-hh, var(--header-h)));
     overflow: clip;
     background: var(--paper);
+    /* pinned by the compositor (no JS position swap): the .pin-spacer wrapper added by ServicesStage gives it room to stick */
+    position: sticky;
+    top: var(--svc-hh, var(--header-h));
   }
   .svc:not([data-mode="static"]) .svc__word-wrap {
     position: absolute; inset: 0; padding: 0;
+    /* JS fits the word to 84% of the stage; this is that fit for the wide stage, so the size does not jump once JS runs */
+    --svc-fs: 23.04vw;
   }
   .svc:not([data-mode="static"]) .svc__layer { -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; color: var(--paper); }
   .svc:not([data-mode="static"]) .svc__layer--fill {
@@ -136,6 +141,7 @@
     position: sticky; top: var(--svc-hh, var(--header-h)); z-index: 0;
     height: calc(100svh - var(--svc-hh, var(--header-h)));
     padding: 0 var(--gutter);
+    --svc-fs: 24.69vw; /* = the JS fit (90% of the stage width), see desktop note */
   }
   .svc:not([data-mode="static"]) .svc__layer { -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; color: var(--paper); }
   .svc:not([data-mode="static"]) .svc__layer--fill {

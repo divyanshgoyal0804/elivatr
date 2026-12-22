@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const MAILPIT = "http://localhost:8025/api/v1";
 const SINK = "test-sink@example.test";
-const MIN_WAIT = 3300; // > MIN_FILL_MS (3s) of the signed token
+const MIN_WAIT = 7300; // > FORM_MIN_FILL_MS (7000, playwright.config.ts) of the signed token
 
 test.describe.configure({ mode: "serial" });
 
@@ -53,8 +53,13 @@ test("contact: honeypot filled → no mail, neutral response", async ({ page, re
 test("contact: too-fast submit is rejected, then succeeds after waiting (same token)", async ({ page, request }) => {
   const marker = `Marker${Date.now()}C`;
   await page.goto("/contact/");
-  await fillContact(page, marker);
-  await page.getByRole("button", { name: "Submit" }).click();
+  // Fill and submit inside one synchronous page task so only the page load itself counts against the (7 s) window.
+  await page.evaluate((m) => {
+    const set = (label: string, v: string) => { const el = [...document.querySelectorAll("label")].find((l) => l.textContent?.trim().startsWith(label)); const c = (el?.control ?? document.getElementById(el?.htmlFor ?? "")) as HTMLInputElement | HTMLTextAreaElement | null; if (!c) throw new Error(label); const proto = c instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(proto, "value")!.set!.call(c, v); c.dispatchEvent(new Event("input", { bubbles: true })); };
+    set("Your Name", m); set("Your Company", "Acme Studio"); set("Your Phone", "+91 9310 766 684"); set("Your Email", "client@example.test");
+    set("Budget Range", "50000"); set("Website/Social", "https://example.test"); set("Tell Us About", "Please quote a packaging project.");
+    (document.querySelector('form button[type="submit"], form input[type="submit"]') as HTMLElement).click();
+  }, marker);
   await expect(page.locator(".pf-status [data-status=error]")).toContainText("too quickly");
   await page.waitForTimeout(500);
   expect(await mailFor(request, marker)).toHaveLength(0);
