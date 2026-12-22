@@ -103,7 +103,8 @@
 
 /* ---------- media in the editor ---------- */
 .ed-uploads { margin: 0; padding: 0.15rem 0.6rem; border: 1px solid var(--ink); border-radius: 999px; background: var(--lime); font-size: 0.8125rem; font-weight: 600; max-width: none; }
-.tb-label { margin-left: 0.3rem; font-size: 0.8125rem; font-weight: 600; }
+.tb-medialabel { margin-left: 0.3rem; font-size: 0.8125rem; font-weight: 600; }
+.tb-more { display: none; }
 .doc-editor .doc-media { position: relative; }
 .doc-media__inner { display: contents; }
 .doc-editor .doc-media.ProseMirror-selectednode { outline: none; }
@@ -159,5 +160,22 @@
 .mt-hint { margin-left: auto; font-size: 0.7rem; color: rgb(45 45 45 / 0.6); }
 .mt-chip { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.1rem 0.2rem 0.1rem 0.5rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--wash); font-size: 0.75rem; }
 .mt-chip button { border: 0; background: transparent; font-size: 1rem; line-height: 1; cursor: pointer; padding: 0 0.25rem; }
-@media (max-width: 639px) { .mt-hint { display: none; } .mt-input { height: 2.5rem; } .mt-btn { height: 2.5rem; min-width: 2.5rem; } .tb-label { display: none; } }
+@media (max-width: 639px) { .mt-hint { display: none; } .mt-input { height: 2.5rem; } .mt-btn { height: 2.5rem; min-width: 2.5rem; } .tb-medialabel:not(.tb-morelabel) { display: none; } }
 .media-toolbar--ghost { visibility: hidden; pointer-events: none; }
+
+/* below 640px: primary row (undo, redo, Text style, B, I, Photo, Video) + a labelled "More" disclosure for the rest */
+@media (max-width: 639px) {
+  .editor-toolbar { flex-wrap: wrap; overflow: visible; row-gap: 0.25rem; }
+  .editor-toolbar .tb-group { border-right: 0; padding-right: 0; margin-right: 0.25rem; order: 0; }
+  .editor-toolbar .tb-group[aria-label="Media"] { order: 1; }
+  .editor-toolbar .tb-more { display: flex; order: 2; }
+  .editor-toolbar .tb-morelabel { display: inline; margin-left: 0; }
+  .editor-toolbar .tb-secondary { display: none; order: 3; }
+  .editor-toolbar.is-more-open .tb-secondary { display: flex; }
+  .editor-toolbar.is-more-open .tb-secondary:first-of-type { flex-basis: auto; }
+  .tb-btn--preset { width: 5.5rem; padding: 0 0.3rem 0 0.5rem; }
+  .editor-toolbar { gap: 0; padding-inline: 0.5rem; }
+  .editor-toolbar .tb-group { margin-right: 0.1rem; }
+  .editor-toolbar .tb-btn { min-width: 2rem; padding: 0 0.25rem; }
+  .editor-toolbar .tb-btn--preset { min-width: 0; }
+}

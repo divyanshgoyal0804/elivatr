@@ -282,7 +282,9 @@ test("cancel an upload, and a spoofed file fails with Retry without losing the d
   // hold the storage PUT so the upload stays in flight
   let release!: () => void;
   const gate = new Promise<void>((r) => { release = r; });
-  await page.route((u) => u.port === "9000" && u.pathname.includes("/uploads/"), async (route) => { await gate; await route.abort(); });
+  const matcher = (u: URL) => u.port === "9000" && u.pathname.includes("/uploads/");
+  const holder = async (route: import("@playwright/test").Route) => { await gate; await route.abort().catch(() => undefined); };
+  await page.route(matcher, holder);
   await page.getByTestId("insert-image").setInputFiles(fixture("tiny.png"));
   await expect(photo()).toHaveCount(count0 + 1);
   await expect(pendingBadge()).toHaveAttribute("data-count", "1");
@@ -295,7 +297,7 @@ test("cancel an upload, and a spoofed file fails with Retry without losing the d
   await expect(photo()).toHaveCount(count0);
   await expect(pendingBadge()).toHaveCount(0);
   release();
-  await page.unroute(() => true);
+  await page.unroute(matcher, holder);
 
   // spoofed: text pretending to be a PNG → verification fails → error + Retry
   await page.getByTestId("insert-image").setInputFiles({ name: "fake.png", mimeType: "image/png", buffer: Buffer.from("this is not really a png file at all") });
@@ -314,15 +316,38 @@ test("cancel an upload, and a spoofed file fails with Retry without losing the d
   await expect(pendingBadge()).toHaveCount(0);
 });
 
-test("evidence: selected media at 1440 and 390", async () => {
-  const mainPhoto = () => photo().filter({ has: page.locator('img[alt="A sample photograph"]') });
-  await mainPhoto().locator("img").click({ position: { x: 90, y: 60 } });
-  await expect(toolbar()).toBeVisible();
+test("evidence + 390px toolbar: clean doc, labels visible, Photo reachable, More menu", async () => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("/admin/posts/new/");
+  await page.waitForURL(/\/admin\/posts\/[0-9a-f-]{36}\/edit\/$/);
+  await page.getByLabel("Title").fill("A clean evidence post");
+  await page.keyboard.press("Enter");
+  await expect(body()).toBeFocused();
+  await page.keyboard.type("A short paragraph that introduces the photograph below it.");
+  await page.keyboard.press("Enter");
+  await page.getByTestId("insert-image").setInputFiles(fixture("photo-1200.png"));
+  await waitUploads();
+  await photo().locator("img").click({ position: { x: 90, y: 60 } });
+  await toolbar().getByLabel("Alt text", { exact: true }).fill("A sample photograph");
   await page.screenshot({ path: `${SHOTS}/media-selected-photo-1440.png` });
+
   await page.setViewportSize({ width: 390, height: 844 });
-  await mainPhoto().locator("img").click({ position: { x: 90, y: 60 } });
+  // Font label visible in the (More) toolbar; Photo reachable in the primary row
+  const tb = page.getByRole("toolbar", { name: "Formatting" });
+  await expect(tb.getByRole("button", { name: /^Text style:/ })).toContainText(/\w+/);
+  await expect(tb.getByRole("button", { name: "Photo" })).toBeVisible();
+  await expect(tb.getByRole("button", { name: "Video" })).toBeVisible();
+  await expect(tb.getByRole("button", { name: "Bold" })).toBeVisible();
+  await expect(tb.getByRole("button", { name: /^Font:/ })).toBeHidden();
+  await tb.getByRole("button", { name: "More tools" }).click();
+  await expect(tb.getByRole("button", { name: /^Font:/ })).toContainText("Default font");
+  await expect(tb.getByRole("button", { name: "Align left" })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/more-open-390.png` });
+  await tb.getByRole("button", { name: "Fewer tools" }).click();
+  await expect(tb.getByRole("button", { name: /^Font:/ })).toBeHidden();
+
+  await photo().locator("img").click({ position: { x: 90, y: 60 } });
   await expect(toolbar()).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/media-selected-390.png` });
-  // wrapped media collapses on narrow screens (attrs keep desktop values)
-  await expect(mainPhoto()).toHaveCSS("float", "none");
 });

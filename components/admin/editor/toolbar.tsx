@@ -43,8 +43,8 @@ function Btn({ label, tooltip, pressed, disabled, onClick, children, className =
   );
 }
 
-const Group = ({ label, children }: { label: string; children: ReactNode }) => (
-  <div role="group" aria-label={label} className="tb-group">{children}</div>
+const Group = ({ label, children, secondary }: { label: string; children: ReactNode; secondary?: boolean }) => (
+  <div role="group" aria-label={label} className={`tb-group${secondary ? " tb-secondary" : ""}`}>{children}</div>
 );
 
 /** Toolbar button + hidden file chooser: inserts at the caret (splitting the paragraph when mid-sentence). */
@@ -54,7 +54,7 @@ function MediaPicker({ editor, kind, label, accept, children }: { editor: Editor
     <>
       <Btn label={label} tooltip={`Insert ${kind === "image" ? "photo" : "video"} at the cursor`} onClick={() => input.current?.click()}>
         {children}
-        <span className="tb-label">{label}</span>
+        <span className="tb-medialabel">{label}</span>
       </Btn>
       <input
         ref={input}
@@ -319,8 +319,9 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
   const s = useToolbarState(editor);
   const ref = useRef<HTMLDivElement>(null);
   const lastFocused = useRef<HTMLElement | null>(null);
+  const [moreOpen, setMoreOpen] = useState(false);
 
-  const items = useCallback(() => Array.from(ref.current?.querySelectorAll<HTMLElement>("[data-tb-item]:not([disabled])") ?? []), []);
+  const items = useCallback(() => Array.from(ref.current?.querySelectorAll<HTMLElement>("[data-tb-item]:not([disabled])") ?? []).filter((el) => el.getClientRects().length > 0), []);
   // roving tabindex: exactly one item is tabbable
   useLayoutEffect(() => {
     const all = items();
@@ -359,7 +360,7 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
       aria-label="Formatting"
       aria-orientation="horizontal"
       data-toolbar=""
-      className="editor-toolbar"
+      className={`editor-toolbar${moreOpen ? " is-more-open" : ""}`}
       onKeyDown={onKeyDown}
       onFocusCapture={onFocus}
     >
@@ -374,6 +375,9 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
             <MenuItem key={p.id} close={close} checked={s.preset === p.id} style={p.previewStyle as React.CSSProperties} onSelect={() => applyPreset(editor, p.id)}>{p.label}</MenuItem>
           ))}
         </MenuButton>
+      </Group>
+
+      <Group label="Font" secondary>
         <MenuButton label={`Font: ${fontLabel}`} tooltip="Font family" caret className="tb-btn--wide tb-btn--font" trigger={<span className="tb-label" style={{ fontFamily: fontCss(s.fontFamily) }}>{fontLabel}</span>} panelClassName="tb-panel--list">
           {({ close }) => (
             <>
@@ -390,23 +394,32 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
       <Group label="Character">
         <Btn label="Bold" tooltip={`Bold (${k("B")})`} pressed={s.bold} onClick={() => editor.chain().focus().toggleBold().run()}><b className="tb-glyph">B</b></Btn>
         <Btn label="Italic" tooltip={`Italic (${k("I")})`} pressed={s.italic} onClick={() => editor.chain().focus().toggleItalic().run()}><i className="tb-glyph tb-glyph--serif">I</i></Btn>
+      </Group>
+
+      <Group label="More character styles" secondary>
         <Btn label="Underline" tooltip={`Underline (${k("U")})`} pressed={s.underline} onClick={() => editor.chain().focus().toggleUnderline().run()}><u className="tb-glyph">U</u></Btn>
         <Btn label="Strikethrough" tooltip={`Strikethrough (${k(`${shift()}X`)})`} pressed={s.strike} onClick={() => editor.chain().focus().toggleStrike().run()}><s className="tb-glyph">S</s></Btn>
       </Group>
 
-      <Group label="Colour">
+      <div className="tb-group tb-more">
+        <Btn label={moreOpen ? "Fewer tools" : "More tools"} tooltip="More formatting tools" pressed={moreOpen} onClick={() => setMoreOpen((v) => !v)}>
+          <span className="tb-medialabel tb-morelabel" aria-hidden="true">More</span>
+        </Btn>
+      </div>
+
+      <Group label="Colour" secondary>
         <ColorMenu editor={editor} kind="text" current={s.color} />
         <ColorMenu editor={editor} kind="highlight" current={s.highlight} />
       </Group>
 
-      <Group label="Alignment">
+      <Group label="Alignment" secondary>
         <Btn label="Align left" tooltip={`Align left (${k(`${shift()}L`)})`} pressed={s.align === "left"} onClick={() => editor.chain().focus().setTextAlign("left").run()}><IconAlignLeft /></Btn>
         <Btn label="Align centre" tooltip={`Align centre (${k(`${shift()}E`)})`} pressed={s.align === "center"} onClick={() => editor.chain().focus().setTextAlign("center").run()}><IconAlignCenter /></Btn>
         <Btn label="Align right" tooltip={`Align right (${k(`${shift()}R`)})`} pressed={s.align === "right"} onClick={() => editor.chain().focus().setTextAlign("right").run()}><IconAlignRight /></Btn>
         <Btn label="Justify" tooltip={`Justify (${k(`${shift()}J`)})`} pressed={s.align === "justify"} onClick={() => editor.chain().focus().setTextAlign("justify").run()}><IconAlignJustify /></Btn>
       </Group>
 
-      <Group label="Lists and quote">
+      <Group label="Lists and quote" secondary>
         <Btn label="Bulleted list" tooltip={`Bulleted list (${k(`${shift()}8`)})`} pressed={s.bullet} onClick={() => editor.chain().focus().toggleBulletList().run()}><IconBullets /></Btn>
         <Btn label="Numbered list" tooltip={`Numbered list (${k(`${shift()}7`)})`} pressed={s.ordered} onClick={() => editor.chain().focus().toggleOrderedList().run()}><IconNumbers /></Btn>
         <Btn label="Quote" tooltip={`Quote (${k(`${shift()}B`)})`} pressed={s.preset === "quote"} onClick={() => applyPreset(editor, "quote")}><span className="tb-glyph tb-glyph--quote" aria-hidden="true">“</span></Btn>
@@ -417,7 +430,7 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
         <MediaPicker editor={editor} kind="video" label="Video" accept="video/mp4,video/webm"><IconVideo /></MediaPicker>
       </Group>
 
-      <Group label="Insert and layout">
+      <Group label="Insert and layout" secondary>
         <LinkMenu editor={editor} active={s.link} open={linkOpen} setOpen={setLinkOpen} />
         <Btn label="Increase indent" tooltip="Increase indent (Tab)" onClick={() => editor.chain().focus().indent().run()}><IconIndent /></Btn>
         <Btn label="Decrease indent" tooltip="Decrease indent (Shift+Tab)" disabled={!s.hasIndent} onClick={() => editor.chain().focus().outdent().run()}><IconOutdent /></Btn>

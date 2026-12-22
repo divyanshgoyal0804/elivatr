@@ -67,8 +67,12 @@ export function insertBlockMedia(tr: Transaction, node: PMNode): Transaction {
     } else if ($from.parentOffset === parent.content.size) {
       at = climbInsert(tr.doc, $from.after(), node.type, "after");
     } else {
-      tr.split($from.pos);
-      at = $from.pos + 1; // boundary between the two halves
+      // drop one boundary space on each side so the second half doesn't start with a visible space
+      let pos = $from.pos;
+      if (tr.doc.textBetween(pos, pos + 1, "", "") === " ") tr.delete(pos, pos + 1);
+      if (pos > $from.start() && tr.doc.textBetween(pos - 1, pos, "", "") === " ") { tr.delete(pos - 1, pos); pos -= 1; }
+      tr.split(pos);
+      at = pos + 1; // boundary between the two halves
     }
   } else {
     at = sel.from; // gap cursor / other block-boundary selection

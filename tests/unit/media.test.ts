@@ -9,6 +9,8 @@ import { convertLayout, insertBlockMedia, insertInlineMedia, moveBlockMedia } fr
 import { countPendingNodes, serializeDoc } from "@/lib/editor/ext/media-doc";
 import { mediaCssVars, pickSrcset, resetSize } from "@/lib/editor/media-size";
 import { renderDoc } from "@/lib/editor/renderer";
+import fs from "node:fs";
+import { cleanAlt, htmlToDoc } from "@/lib/editor/html-to-doc";
 import { docSchema, imageAttrsSchema, videoAttrsSchema } from "@/lib/editor/schema";
 
 const ID = "6f1c1b0e-8c1e-4e0c-9f0a-1d2e3f4a5b6c";
@@ -129,7 +131,7 @@ describe("insertion", () => {
     const tr = insertBlockMedia(state.tr, img());
     expect(names(tr.doc)).toEqual(["paragraph", "image", "paragraph"]);
     expect(tr.doc.child(0).textContent).toBe("First sentence.");
-    expect(tr.doc.child(2).textContent).toBe(" Second sentence.");
+    expect(tr.doc.child(2).textContent).toBe("Second sentence.");
     expect(tr.selection).toBeInstanceOf(NodeSelection);
   });
   it("inserts before the first paragraph (caret at start), after the last (caret at end), and replaces an empty paragraph", () => {
@@ -210,5 +212,36 @@ describe("serialisation of pending uploads", () => {
     expect(out.content![1]).toEqual({ type: "video", attrs: { mediaId: ID, width: 520, widthUnit: "px" } });
     expect(out.content![2]!.content).toHaveLength(1);
     expect(docSchema.safeParse(out).success).toBe(true);
+  });
+});
+
+describe("split trims boundary spaces", () => {
+  it("removes one space on each side of the caret when splitting mid-sentence", () => {
+    const doc = make(p(txt("One. Two.")));
+    // caret between "One." and " Two." and also with a space before the caret
+    const tr = insertBlockMedia(stateAt(doc, 1 + "One. ".length).tr, img());
+    expect(tr.doc.child(0).textContent).toBe("One.");
+    expect(tr.doc.child(2).textContent).toBe("Two.");
+  });
+});
+
+describe("importer compatibility with the stricter schema", () => {
+  it("cleanAlt truncates and drops URL-like alt text", () => {
+    expect(cleanAlt("https://x.test/a.jpg")).toBe("");
+    expect(cleanAlt("data:image/png;base64,AA")).toBe("");
+    expect(cleanAlt("  A   cat \n sleeping ")).toBe("A cat sleeping");
+    expect(cleanAlt("x".repeat(900))).toHaveLength(600);
+  });
+  it("both imported posts (content/import/posts.json) still validate", async () => {
+    const data = JSON.parse(fs.readFileSync("content/import/posts.json", "utf8")) as { posts: Array<{ bodyHtml: string }> };
+    expect(data.posts.length).toBeGreaterThan(0);
+    for (const post of data.posts) {
+      const doc = await htmlToDoc(post.bodyHtml, async () => ID);
+      expect(docSchema.safeParse(doc).success).toBe(true);
+      expect(() => PMNode.fromJSON(schema, doc).check()).not.toThrow();
+    }
+  });
+  it("accepts null caption/width/height from older docs", () => {
+    expect(imageAttrsSchema.safeParse({ mediaId: ID, caption: null, width: null, height: null, alt: "" }).success).toBe(true);
   });
 });
