@@ -1,0 +1,213 @@
+{
+  "path": "/case-studies/",
+  "sections": [
+    {
+      "container": "fe26192",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Client Success Journey",
+          "src": "case-studies.heading.7b952b56"
+        }
+      ]
+    },
+    {
+      "container": "3fb0aa6",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Intraglobe — Global Brand Transformation",
+          "src": "case-studies.heading.99e93237",
+          "textTransform": "uppercase",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.heading.99e93237"
+        }
+      ]
+    },
+    {
+      "container": "4c58922",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Brand identity, website and marketing built to strengthen trust and support global expansion.",
+          "src": "case-studies.paragraph.a1863c2a"
+        }
+      ]
+    },
+    {
+      "container": "da05bc2",
+      "items": [
+        {
+          "role": "button",
+          "surface": "both",
+          "text": "Read More",
+          "src": "case-studies.button.26009ac6",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.button.26009ac6"
+        }
+      ]
+    },
+    {
+      "container": "2639df9",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Social Media Marketing",
+          "src": "case-studies.heading.29c6a195",
+          "textTransform": "uppercase",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.heading.29c6a195",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "3aaa288",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We create attractive, strategic packaging that captures attention, communicates your brand story, and helps your product stand out effectively.",
+          "src": "case-studies.paragraph.e5e40ea7",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "f229a51",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Social Media Marketing",
+          "src": "case-studies.heading.713b6918",
+          "textTransform": "uppercase",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.heading.713b6918",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "2494451",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We enhance your online presence with creative content, platform-specific strategies, and insights to drive engagement and boost conversions.",
+          "src": "case-studies.paragraph.9d50b3cb",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "5c8ad28",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.link.3d4a5e49",
+          "src": "case-studies.link.3d4a5e49",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "case-studies.image.10a0f122",
+          "path": "/media/source/elementor-thumbs-zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.webp",
+          "kind": "img",
+          "width": 700,
+          "height": 500,
+          "surface": "both",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.image.10a0f122",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "59ea5ef",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.link.9a85fe31",
+          "src": "case-studies.link.9a85fe31",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "Social Media Marketing",
+          "src": "case-studies.image.d435d99c",
+          "path": "/media/source/elementor-thumbs-imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.webp",
+          "kind": "img",
+          "width": 700,
+          "height": 500,
+          "surface": "both",
+          "href": "/portfolio-item/project1/",
+          "hrefSrc": "case-studies.image.d435d99c",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "3f91343",
+      "items": [
+        {
+          "role": "background-image",
+          "text": "",
+          "src": "case-studies.background-image.c3e12f06",
+          "path": "/media/source/2024-03-Slide-1.webp",
+          "kind": "background",
+          "width": 1600,
+          "height": 900,
+          "surface": "desktop"
+        },
+        {
+          "role": "background-image",
+          "text": "",
+          "src": "case-studies.background-image.12bcac18",
+          "path": "/media/source/2025-07-edgar-chaparro-1056818-unsplash.webp",
+          "kind": "background",
+          "width": 1200,
+          "height": 1200,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Branding & Design Case Studies | Elivatr NoidaElivatr",
+      "src": "case-studies.meta.202039ce"
+    },
+    "description": {
+      "text": "Explore real-world branding and marketing transformations by Elivatr. See how we’ve helped businesses in Noida & Delhi NCR grow.",
+      "src": "case-studies.meta.aa576bde"
+    },
+    "ogTitle": {
+      "text": "Branding & Design Case Studies | Elivatr Noida",
+      "src": "case-studies.meta.bdda2397"
+    },
+    "ogDescription": {
+      "text": "Explore real-world branding and marketing transformations by Elivatr. See how we’ve helped businesses in Noida & Delhi NCR grow.",
+      "src": "case-studies.meta.1131d84c"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "case-studies.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "case-studies.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

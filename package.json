@@ -13,7 +13,10 @@
     "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "import:source": "tsx scripts/import/index.ts",
+    "import:source:reuse": "tsx scripts/import/index.ts --reuse",
+    "import:site": "tsx scripts/import/index.ts --stage=site"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
@@ -37,7 +40,9 @@
     "eslint-config-next": "^15.5.31",
     "postcss": "^8.5.35",
     "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }

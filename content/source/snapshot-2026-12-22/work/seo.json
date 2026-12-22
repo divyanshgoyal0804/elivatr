@@ -1,0 +1,160 @@
+{
+  "url": "https://elivatr.com/work/",
+  "title": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCRElivatr",
+  "lang": "en-US",
+  "description": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/work/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCR",
+    "og:description": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+    "og:url": "https://elivatr.com/work/",
+    "og:site_name": "Elivatr",
+    "article:publisher": "https://www.facebook.com/elivatr",
+    "article:modified_time": "2025-07-18T12:42:23+00:00"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "1 minute"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://elivatr.com/work/",
+          "url": "https://elivatr.com/work/",
+          "name": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCR",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "datePublished": "2024-03-28T14:05:27+00:00",
+          "dateModified": "2025-07-18T12:42:23+00:00",
+          "description": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/work/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/work/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/work/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Work"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/json+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fwork%2F",
+      "title": "oEmbed (JSON)"
+    },
+    {
+      "type": "text/xml+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fwork%2F&format=xml",
+      "title": "oEmbed (XML)"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/pages/1250",
+      "title": "JSON"
+    }
+  ],
+  "h1": [],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/work/"
+}

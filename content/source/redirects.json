@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "from": "https://elivatr.com/portfolio-item/project1/",
+      "to": "https://elivatr.com/portfolio-item/about-intraglobe/",
+      "status": 301
+    }
+  ]
+}

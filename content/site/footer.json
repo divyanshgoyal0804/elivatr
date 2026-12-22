@@ -1,0 +1,135 @@
+{
+  "heading": {
+    "text": "Let us know what's on your mind",
+    "src": "home.footer.08b0a93c"
+  },
+  "cta": {
+    "label": {
+      "text": "Schedule a Call",
+      "src": "home.footer.24498f50"
+    },
+    "href": "https://calendly.com/thegauravpy",
+    "hrefSrc": "home.footer.24498f50"
+  },
+  "contact": {
+    "phone": {
+      "label": {
+        "text": "Phone",
+        "src": "home.footer.5512c400"
+      },
+      "value": {
+        "text": "+919310766684",
+        "src": "home.footer.3cd45757"
+      },
+      "href": null,
+      "hrefSrc": "home.footer.3cd45757",
+      "flags": [
+        "suspicious-destination:placeholder-phone",
+        "conflict:link-differs-from-visible-text"
+      ]
+    },
+    "email": {
+      "label": {
+        "text": "Email",
+        "src": "home.footer.03d0f89e"
+      },
+      "value": {
+        "text": "hello@elivatr.com",
+        "src": "home.footer.7ac7de13"
+      },
+      "href": null,
+      "hrefSrc": "home.footer.7ac7de13",
+      "flags": [
+        "suspicious-destination:placeholder-email",
+        "conflict:link-differs-from-visible-text"
+      ]
+    },
+    "address": {
+      "label": {
+        "text": "Address",
+        "src": "home.footer.5549b6e2"
+      },
+      "value": {
+        "text": "A83, First Floor, Sector 63, Noida 201301",
+        "src": "home.footer.98de74c5"
+      }
+    }
+  },
+  "links": [
+    {
+      "label": {
+        "text": "Blog",
+        "src": "home.footer.cad7a9ab"
+      },
+      "href": "/blog/",
+      "hrefSrc": "home.footer.cad7a9ab"
+    },
+    {
+      "label": {
+        "text": "Case Studies",
+        "src": "home.footer.04b24af8"
+      },
+      "href": "/case-studies/",
+      "hrefSrc": "home.footer.04b24af8"
+    },
+    {
+      "label": {
+        "text": "Career",
+        "src": "home.footer.f8f37df5"
+      },
+      "href": "/career/",
+      "hrefSrc": "home.footer.f8f37df5"
+    },
+    {
+      "label": {
+        "text": "Contact",
+        "src": "home.footer.734a2a5b"
+      },
+      "href": "/contact/",
+      "hrefSrc": "home.footer.734a2a5b"
+    },
+    {
+      "label": {
+        "text": "Privacy",
+        "src": "home.footer.a77e1f9e"
+      },
+      "href": "/privacy-policy/",
+      "hrefSrc": "home.footer.a77e1f9e"
+    }
+  ],
+  "social": [
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefSrc": "home.link.8780b6d7",
+      "platform": "instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefSrc": "home.link.1fa146d4",
+      "platform": "linkedin"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "hrefSrc": "home.link.6390425e",
+      "platform": "facebook"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "hrefSrc": "home.link.aac49c4b",
+      "platform": "behance"
+    }
+  ],
+  "legal": {
+    "text": "Elivatr© 2022-2025, All Right Reserved",
+    "src": "home.legal.70868669"
+  },
+  "wordmark": {
+    "text": "",
+    "src": "home.image.8ed70214",
+    "path": "/media/source/2024-03-Elivatr-Logo-Black-3.webp",
+    "kind": "img",
+    "width": 580,
+    "height": 120,
+    "surface": "both"
+  }
+}

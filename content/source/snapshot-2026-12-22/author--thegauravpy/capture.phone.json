@@ -1,0 +1,5148 @@
+{
+  "viewport": "phone",
+  "width": 390,
+  "status": 200,
+  "finalUrl": "https://elivatr.com/author/thegauravpy/",
+  "blocks": [
+    {
+      "order": 0,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 1,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 2,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 3,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 4,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 5,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 6,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 7,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 8,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 9,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 10,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 11,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 12,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 13,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 14,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 15,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 16,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 17,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 18,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 19,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 20,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 21,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 22,
+      "selector": "[data-id=\"455692e\"] > div > div > h2",
+      "tag": "h2",
+      "text": "What Is Social Media Marketing?",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 23,
+      "selector": "[data-id=\"49946dc\"] > div > div > div",
+      "tag": "div",
+      "text": "Social media marketing is the use of social platforms to build brand awareness, engage audiences, generate leads and support business growth.",
+      "ctx": "",
+      "classes": "mk-ac-title",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 24,
+      "selector": "[data-id=\"7534ee3\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "It goes beyond publishing posts. A proper social media marketing strategy combines:",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 25,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "Audience and competitor research",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 26,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "Content strategy",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 27,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(3)",
+      "tag": "li",
+      "text": "Social media management",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 28,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(4)",
+      "tag": "li",
+      "text": "Graphic design and video content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 29,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(5)",
+      "tag": "li",
+      "text": "Reels and short-form content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 30,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(6)",
+      "tag": "li",
+      "text": "Community engagement",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 31,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(7)",
+      "tag": "li",
+      "text": "Organic growth",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 32,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(8)",
+      "tag": "li",
+      "text": "Social media advertising",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 33,
+      "selector": "[data-id=\"7534ee3\"] > div > ol > li:nth-of-type(9)",
+      "tag": "li",
+      "text": "Performance tracking and reporting",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 34,
+      "selector": "[data-id=\"7534ee3\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "The right approach depends on what your business actually needs — whether that is awareness, enquiries, website traffic, product sales or long-term brand building.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 35,
+      "selector": "[data-id=\"1643740\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Why Does Social Media Marketing Matter for Your Business?",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 36,
+      "selector": "[data-id=\"fa0d160\"] > div > div > div",
+      "tag": "div",
+      "text": "Your social media profile is often one of the first places potential customers look before deciding whether to trust a business.",
+      "ctx": "",
+      "classes": "mk-ac-title",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 37,
+      "selector": "[data-id=\"c60a0a9\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "A consistent and strategically managed presence can help you:",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 38,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "Build brand awareness",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 39,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "Reach relevant audiences",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 40,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(3)",
+      "tag": "li",
+      "text": "Generate leads and enquiries",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 41,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(4)",
+      "tag": "li",
+      "text": "Drive traffic to your website",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 42,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(5)",
+      "tag": "li",
+      "text": "Showcase products and services",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 43,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(6)",
+      "tag": "li",
+      "text": "Build customer relationships",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 44,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(7)",
+      "tag": "li",
+      "text": "Improve brand credibility",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 45,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(8)",
+      "tag": "li",
+      "text": "Stay connected with existing customers",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 46,
+      "selector": "[data-id=\"c60a0a9\"] > div > ol > li:nth-of-type(9)",
+      "tag": "li",
+      "text": "Support sales and marketing campaigns",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 47,
+      "selector": "[data-id=\"c60a0a9\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "But posting every day does not automatically produce results.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 48,
+      "selector": "[data-id=\"c60a0a9\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "The quality of your strategy, content, targeting and execution matters more than simply being active.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 49,
+      "selector": "[data-id=\"d227d03\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Social Media Marketing Services We Offer",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 50,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "At Elivatr, we combine creative content with marketing strategy to manage your social media as a business channel — not just another posting platform.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 51,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "Social Media Strategy",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 52,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "We identify your target audience, business objectives, competitors, content opportunities and relevant platforms to create a practical social media strategy.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 53,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(4)",
+      "tag": "p",
+      "text": "Social Media Management",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 54,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(5)",
+      "tag": "p",
+      "text": "From content planning and publishing to captions, scheduling and basic audience engagement, we manage the day-to-day requirements of your social media accounts.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 55,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(6)",
+      "tag": "p",
+      "text": "Content Creation",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 56,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(7)",
+      "tag": "p",
+      "text": "We create platform-specific content including:",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 57,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "Static posts",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 58,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "Carousels",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 59,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(3)",
+      "tag": "li",
+      "text": "Reels",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 60,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(4)",
+      "tag": "li",
+      "text": "Short-form videos",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 61,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(5)",
+      "tag": "li",
+      "text": "Educational content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 62,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(6)",
+      "tag": "li",
+      "text": "Product-focused content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 63,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(7)",
+      "tag": "li",
+      "text": "Promotional creatives",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 64,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(1) > li:nth-of-type(8)",
+      "tag": "li",
+      "text": "Brand storytelling",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 65,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(8)",
+      "tag": "p",
+      "text": "Instagram Marketing",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 66,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(9)",
+      "tag": "p",
+      "text": "Instagram is highly visual and works particularly well for brands that need to demonstrate products, build communities and create brand familiarity.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 67,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(10)",
+      "tag": "p",
+      "text": "We develop content strategies around your audience, products, services and business objectives.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 68,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(11)",
+      "tag": "p",
+      "text": "LinkedIn Marketing",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 69,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(12)",
+      "tag": "p",
+      "text": "For B2B companies, founders and professional service businesses, LinkedIn can become an important channel for building authority, generating conversations and reaching decision-makers.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 70,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(13)",
+      "tag": "p",
+      "text": "Facebook Marketing",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 71,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(14)",
+      "tag": "p",
+      "text": "We help businesses maintain an active Facebook presence and use the platform for content distribution, audience engagement and paid campaigns where relevant.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 72,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(15)",
+      "tag": "p",
+      "text": "Social Media Advertising",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 73,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(16)",
+      "tag": "p",
+      "text": "Organic content builds visibility over time. Paid advertising can help you reach specific audiences faster.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 74,
+      "selector": "[data-id=\"b3e6703\"] > div > p:nth-of-type(17)",
+      "tag": "p",
+      "text": "We can support campaigns focused on:",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 75,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "Lead generation",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 76,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "Website traffic",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 77,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(3)",
+      "tag": "li",
+      "text": "Product promotion",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 78,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(4)",
+      "tag": "li",
+      "text": "Enquiries",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 79,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(5)",
+      "tag": "li",
+      "text": "Remarketing",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 80,
+      "selector": "[data-id=\"b3e6703\"] > div > ol:nth-of-type(2) > li:nth-of-type(6)",
+      "tag": "li",
+      "text": "Conversions",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 81,
+      "selector": "[data-id=\"e5f0599\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Organic Social Media vs Paid Social Media Advertising",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 82,
+      "selector": "[data-id=\"88dcc34\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "Both have different roles in a social media strategy.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 83,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Organic Social Media",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 84,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Paid Social Media",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 85,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Builds long-term visibility",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 86,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Expands reach quickly",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 87,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(3) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Focuses on content and community",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 88,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Focuses on targeted campaigns",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 89,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(4) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Helps establish brand identity",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 90,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(4) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Helps generate targeted traffic/leads",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 91,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(5) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Grows through consistent activity",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 92,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(5) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Uses advertising budget",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 93,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(6) > td:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "Builds audience familiarity",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 94,
+      "selector": "[data-id=\"88dcc34\"] > div > table > tbody > tr:nth-of-type(6) > td:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Supports specific marketing objectives",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 95,
+      "selector": "[data-id=\"88dcc34\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "For many businesses, the strongest approach is to use both together.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 96,
+      "selector": "[data-id=\"88dcc34\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "Organic content builds the brand. Paid advertising helps put the right offer in front of the right audience.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 97,
+      "selector": "[data-id=\"d44ee57\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Our Social Media Marketing Process",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 98,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "We follow a straightforward process designed around your business rather than using the same content plan for every client.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 99,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "01. Understand Your Business",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 100,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "We start by understanding your products or services, target audience, competitors, existing social media presence and business objectives.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 101,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(4)",
+      "tag": "p",
+      "text": "02. Build the Strategy",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 102,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(5)",
+      "tag": "p",
+      "text": "We identify the right platforms, content pillars, communication style and marketing opportunities based on our research.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 103,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(6)",
+      "tag": "p",
+      "text": "03. Plan the Content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 104,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(7)",
+      "tag": "p",
+      "text": "We create a content calendar covering relevant topics, formats, campaigns and important business dates.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 105,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(8)",
+      "tag": "p",
+      "text": "04. Create the Content",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 106,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(9)",
+      "tag": "p",
+      "text": "Our team develops the required graphics, captions, reels, videos and other social media assets while maintaining consistency with your brand identity.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 107,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(10)",
+      "tag": "p",
+      "text": "05. Publish & Manage",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 108,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(11)",
+      "tag": "p",
+      "text": "Content is scheduled and published according to the agreed calendar. We also monitor audience interactions and relevant conversations.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 109,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(12)",
+      "tag": "p",
+      "text": "06. Analyse & Improve",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 110,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(13)",
+      "tag": "p",
+      "text": "We track relevant metrics such as reach, engagement, clicks, audience growth, enquiries and advertising performance.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 111,
+      "selector": "[data-id=\"044e25f\"] > div > p:nth-of-type(14)",
+      "tag": "p",
+      "text": "The data helps us understand what is working — and what needs to change.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 112,
+      "selector": "[data-id=\"7679d89\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Why Choose Elivatr for Social Media Marketing in Noida?",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 113,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "There are plenty of agencies that can schedule posts.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 114,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "That isn’t difficult.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 115,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "The real challenge is creating content that represents the brand properly and contributes to actual business objectives.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 116,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(4)",
+      "tag": "p",
+      "text": "Strategy Before Posting",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 117,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(5)",
+      "tag": "p",
+      "text": "We don’t believe in creating content simply to fill a monthly calendar. Every content direction should have a reason behind it.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 118,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(6)",
+      "tag": "p",
+      "text": "Creative + Marketing",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 119,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(7)",
+      "tag": "p",
+      "text": "Our strength is combining creative execution with marketing thinking — from the visual identity of your content to the message and campaign objective behind it.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 120,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(8)",
+      "tag": "p",
+      "text": "One Agency for More Than Social Media",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 121,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(9)",
+      "tag": "p",
+      "text": "Social media rarely exists in isolation.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 122,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(10)",
+      "tag": "p",
+      "text": "Your content may need to connect with your branding, packaging, website, Shopify store, SEO or advertising campaigns.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 123,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(11)",
+      "tag": "p",
+      "text": "Our broader creative and digital capabilities allow these pieces to work together.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 124,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(12)",
+      "tag": "p",
+      "text": "Built for Growing Businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 125,
+      "selector": "[data-id=\"6baddc2\"] > div > p:nth-of-type(13)",
+      "tag": "p",
+      "text": "We work with startups, D2C brands, local businesses and growing companies that need a practical approach to building their digital presence without unnecessary complexity.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 126,
+      "selector": "[data-id=\"867865f\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Who Can Benefit From Social Media Marketing?",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 127,
+      "selector": "[data-id=\"b06c1f0\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "Our social media marketing services can be tailored for:",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 128,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "Startups",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 129,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "D2C and e-commerce brands",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 130,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(3)",
+      "tag": "li",
+      "text": "FMCG brands",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 131,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(4)",
+      "tag": "li",
+      "text": "Beauty and wellness businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 132,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(5)",
+      "tag": "li",
+      "text": "Real estate companies",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 133,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(6)",
+      "tag": "li",
+      "text": "Restaurants and hospitality businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 134,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(7)",
+      "tag": "li",
+      "text": "Healthcare businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 135,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(8)",
+      "tag": "li",
+      "text": "Educational businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 136,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(9)",
+      "tag": "li",
+      "text": "B2B companies",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 137,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(10)",
+      "tag": "li",
+      "text": "Professional service providers",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 138,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(11)",
+      "tag": "li",
+      "text": "Local businesses",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 139,
+      "selector": "[data-id=\"b06c1f0\"] > div > ol > li:nth-of-type(12)",
+      "tag": "li",
+      "text": "Personal brands",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 140,
+      "selector": "[data-id=\"b06c1f0\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "The strategy, content and platform mix will vary depending on the business.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 141,
+      "selector": "[data-id=\"1132411\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Frequently Asked Questions",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 142,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(1) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "What does a social media marketing agency do?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 143,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(1) > div:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "A social media marketing agency plans, creates, publishes and manages content across social platforms. Depending on the scope, it may also handle community management, social media advertising, analytics and strategy.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 144,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(2) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "How often should a business post on social media?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 145,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(2) > div:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "There is no universal number that works for every business. Consistency and content quality are more important than posting simply for the sake of frequency. The ideal posting schedule depends on your platform, audience, content resources and marketing objectives.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 146,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(3) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "Which social media platform is best for my business?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 147,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(3) > div:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "It depends on where your target customers spend their time and how they make purchasing decisions. Instagram may work well for visual consumer brands, while LinkedIn can be more relevant for B2B and professional services. A business does not necessarily need to be active on every platform.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 148,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(4) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "Can social media marketing generate leads?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 149,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(4) > div:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Yes. Social media can generate leads through organic content, direct conversations, lead-generation campaigns, website traffic and paid advertising. However, results depend on factors such as the offer, audience, creative, targeting, landing page and overall sales process.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 150,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(5) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "Do you provide social media advertising?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 151,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(5) > div:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Yes. Social media advertising can be included as part of a broader digital marketing strategy, depending on the campaign requirements and scope.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 152,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(6) > div:nth-of-type(1) > div > span > span",
+      "tag": "span",
+      "text": "How much does social media marketing cost in Noida?",
+      "ctx": "",
+      "classes": "mk-accordion-title-text",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 153,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(6) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "Social media marketing costs vary depending on the number of platforms, content volume, creative requirements, video production, community management and advertising requirements.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 154,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(6) > div:nth-of-type(2) > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "A basic social media management package will cost significantly less than a full-service campaign involving regular reels, paid advertising and extensive content production.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 155,
+      "selector": "#mk-accordion-d632b69 > div:nth-of-type(6) > div:nth-of-type(2) > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "The right package should be based on your business requirements rather than simply the number of posts.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 156,
+      "selector": "[data-id=\"32f5c47\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Looking for a Social Media Marketing Agency in Noida?",
+      "ctx": "",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 157,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "Your social media shouldn’t exist just to make your brand look active.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 158,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "It should help people discover your brand, understand what you offer, trust your business and eventually take action.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 159,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(3)",
+      "tag": "p",
+      "text": "Elivatr Creative Marketing Agency helps businesses bring strategy, creativity and marketing together to build a stronger social media presence.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 160,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(4)",
+      "tag": "p",
+      "text": "Let’s build something that actually moves your business forward.",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 161,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(5)",
+      "tag": "p",
+      "text": "Book a Discovery Call",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 162,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(6)",
+      "tag": "p",
+      "text": "Call / WhatsApp: +91 93107 66684 Email: hello@elivatr.com",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 163,
+      "selector": "[data-id=\"88becaa\"] > div > p:nth-of-type(7)",
+      "tag": "p",
+      "text": "Elivatr Creative Marketing Agency Noida, Uttar Pradesh",
+      "ctx": "",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 164,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1)",
+      "tag": "div",
+      "text": "September 25, 2026Social Media Marketingby Elivatr Creative Agency",
+      "ctx": "main",
+      "classes": "swm-post-meta highlight-text",
+      "visible": true,
+      "textTransform": "lowercase",
+      "clone": "",
+      "role": "meta",
+      "renderedText": "september 25, 2026social media marketingby elivatr creative agency"
+    },
+    {
+      "order": 165,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h2",
+      "tag": "h2",
+      "text": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "classes": "swm-color-headings",
+      "visible": true,
+      "textTransform": "lowercase",
+      "clone": "",
+      "role": "heading",
+      "renderedText": "social media marketing agency in noida"
+    },
+    {
+      "order": 166,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1)",
+      "tag": "div",
+      "text": "Social Media Marketing might look simple. But, only until you actually invest time and money. Social Media Marketing goes beyond creating and publishing posts.",
+      "ctx": "main",
+      "classes": "swm-post-summary-text",
+      "visible": true,
+      "clone": "",
+      "role": "excerpt"
+    },
+    {
+      "order": 167,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "read more",
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "ctx": "main",
+      "classes": "swm-post-button-text",
+      "visible": true,
+      "clone": "",
+      "role": "meta"
+    },
+    {
+      "order": 168,
+      "selector": "#categories-6 > div > div > div:nth-of-type(1) > h4 > span",
+      "tag": "span",
+      "text": "Categories",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 169,
+      "selector": "#categories-6 > div > div > ul > li",
+      "tag": "li",
+      "text": "Social Media Marketing",
+      "ctx": "main",
+      "classes": "cat-item cat-item-89",
+      "visible": true,
+      "clone": "",
+      "role": "meta"
+    },
+    {
+      "order": 170,
+      "selector": "#recent-posts-2 > div > div > div:nth-of-type(1) > h4 > span",
+      "tag": "span",
+      "text": "Recent Posts",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 171,
+      "selector": "#recent-posts-2 > div > div > ul > li:nth-of-type(1)",
+      "tag": "li",
+      "text": "How to Choose the Right Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 172,
+      "selector": "#recent-posts-2 > div > div > ul > li:nth-of-type(2)",
+      "tag": "li",
+      "text": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 173,
+      "selector": "#search-1 > div > div > div:nth-of-type(1) > h4 > span",
+      "tag": "span",
+      "text": "Search",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 174,
+      "selector": "#tag_cloud-1 > div > div > div:nth-of-type(1) > h4 > span",
+      "tag": "span",
+      "text": "Tags",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 175,
+      "selector": "#tag_cloud-1 > div > div > div:nth-of-type(3) > a:nth-of-type(1)",
+      "tag": "a",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/tag/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/tag/social-media-marketing/",
+      "ctx": "main",
+      "classes": "tag-cloud-link tag-link-73 tag-link-position-1",
+      "visible": true,
+      "clone": "",
+      "role": "link"
+    },
+    {
+      "order": 176,
+      "selector": "#tag_cloud-1 > div > div > div:nth-of-type(3) > a:nth-of-type(2)",
+      "tag": "a",
+      "text": "Social Media Marketing Agency in Noida",
+      "href": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "hrefAbs": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "ctx": "main",
+      "classes": "tag-cloud-link tag-link-90 tag-link-position-2",
+      "visible": true,
+      "clone": "",
+      "role": "link"
+    },
+    {
+      "order": 177,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > h4",
+      "tag": "h4",
+      "text": "olivia smith",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 178,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > p",
+      "tag": "p",
+      "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 179,
+      "selector": "[data-id=\"85243fc\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Let us know what's on your mind",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 180,
+      "selector": "[data-id=\"fd8c743\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "footer",
+      "classes": "mk-button-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 181,
+      "selector": "[data-id=\"50052fe\"] > div > div > div",
+      "tag": "div",
+      "text": "Phone",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 182,
+      "selector": "[data-id=\"50052fe\"] > div > div > h2",
+      "tag": "h2",
+      "text": "+919310766684",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 183,
+      "selector": "[data-id=\"56ca759\"] > div > div > div",
+      "tag": "div",
+      "text": "Email",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 184,
+      "selector": "[data-id=\"56ca759\"] > div > div > h2",
+      "tag": "h2",
+      "text": "hello@elivatr.com",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 185,
+      "selector": "[data-id=\"ab8d595\"] > div > div > div",
+      "tag": "div",
+      "text": "Address",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 186,
+      "selector": "[data-id=\"ab8d595\"] > div > div > h2",
+      "tag": "h2",
+      "text": "A83, First Floor, Sector 63, Noida 201301",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 187,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Blog",
+      "href": "https://elivatr.com/blog/",
+      "hrefAbs": "https://elivatr.com/blog/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 188,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 189,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Career",
+      "href": "https://elivatr.com/career/",
+      "hrefAbs": "https://elivatr.com/career/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 190,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 191,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Privacy",
+      "href": "https://elivatr.com/privacy-policy/",
+      "hrefAbs": "https://elivatr.com/privacy-policy/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 192,
+      "selector": "[data-id=\"fb4c3cf\"] > div > div > div",
+      "tag": "div",
+      "text": "Elivatr© 2022-2025, All Right Reserved",
+      "ctx": "footer",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "legal"
+    },
+    {
+      "order": 193,
+      "selector": "[data-id=\"5c689af\"] > div > p",
+      "tag": "p",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 194,
+      "selector": "[data-id=\"10f62e99\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 195,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 196,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 197,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 198,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 199,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 200,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 201,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 202,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+      "tag": "a",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 203,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 204,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 205,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 206,
+      "selector": "[data-id=\"39d5c41f\"] > div > div > div",
+      "tag": "div",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 207,
+      "selector": "[data-id=\"9e7baeb\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "off-canvas",
+      "classes": "mk-button-text",
+      "visible": false,
+      "clone": "",
+      "role": "link"
+    },
+    {
+      "order": 208,
+      "selector": "[data-id=\"276d74f6\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 209,
+      "selector": "[data-id=\"5c689af\"] > div > p",
+      "tag": "p",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "paragraph"
+    },
+    {
+      "order": 210,
+      "selector": "[data-id=\"10f62e99\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "title"
+    },
+    {
+      "order": 211,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 212,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 213,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 214,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 215,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 216,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 217,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 218,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+      "tag": "a",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 219,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 220,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 221,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 222,
+      "selector": "[data-id=\"39d5c41f\"] > div > div > div",
+      "tag": "div",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "title"
+    },
+    {
+      "order": 223,
+      "selector": "[data-id=\"9e7baeb\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "off-canvas",
+      "classes": "mk-button-text",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "link"
+    },
+    {
+      "order": 224,
+      "selector": "[data-id=\"276d74f6\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "title"
+    },
+    {
+      "order": 225,
+      "selector": "#ht-ctc-chat > div > div > p",
+      "tag": "p",
+      "text": "WhatsApp us",
+      "ctx": "whatsapp-widget",
+      "classes": "ctc-analytics ctc_cta ctc_cta_stick ht-ctc-cta ht-ctc-cta-hover",
+      "visible": false,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 226,
+      "selector": "#search-1 > div > div > form > div > input @placeholder",
+      "tag": "input",
+      "text": "keywords...",
+      "ctx": "main",
+      "classes": "swm-search-form-input secondary highlight-text",
+      "visible": true,
+      "clone": "",
+      "role": "label",
+      "attr": "placeholder"
+    },
+    {
+      "order": 227,
+      "selector": "[data-id=\"24071b19\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "24071b19",
+        "40910f83",
+        "7e26694a"
+      ]
+    },
+    {
+      "order": 228,
+      "selector": "[data-id=\"14fd32dc\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#offcanvas-custom-1389",
+      "ctx": "header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "14fd32dc",
+        "40910f83",
+        "7e26694a"
+      ]
+    },
+    {
+      "order": 229,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 230,
+      "selector": "[data-id=\"52b554d7\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#offcanvas-custom-1389",
+      "ctx": "sticky-header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "52b554d7",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 231,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ]
+    },
+    {
+      "order": 232,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ]
+    },
+    {
+      "order": 233,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ]
+    },
+    {
+      "order": 234,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ]
+    },
+    {
+      "order": 235,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ]
+    },
+    {
+      "order": 236,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "hrefAbs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "title": "Lorem ipsum dolor sit amet",
+      "ctx": "",
+      "classes": "elementor-clickable mk-filterable-gallery-zoom",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ]
+    },
+    {
+      "order": 237,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > figure > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "title": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 238,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "main",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 239,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "main",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 240,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "main",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 241,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "main",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 242,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 243,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 244,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 245,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 246,
+      "selector": "#swm-page > div:nth-of-type(4) > div > div:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 247,
+      "selector": "[data-id=\"6f4facf8\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 248,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 249,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 250,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 251,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 252,
+      "selector": "[data-id=\"7ac392e\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 253,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 254,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 255,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 256,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 257,
+      "selector": "#swm-page > div:nth-of-type(6) > div > div:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/author/thegauravpy/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 258,
+      "selector": "[data-id=\"6f4facf8\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:6f4facf8",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 259,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 260,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 261,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 262,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 263,
+      "selector": "[data-id=\"7ac392e\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:7ac392e",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 264,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 265,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 266,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 267,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "kind": "img",
+      "selector": "[data-id=\"24071b19\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "24071b19",
+        "40910f83",
+        "7e26694a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 0
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"3b43e6a3\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 1
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-500x167.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+        "w": 1600
+      },
+      "alt": "",
+      "width": 390,
+      "height": 130,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_horizontal size-mk_image_size_horizontal",
+      "order": 2
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55-750x750.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55-750x750.jpeg",
+        "w": 750
+      },
+      "alt": "",
+      "width": 390,
+      "height": 390,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_square size-mk_image_size_square",
+      "order": 3
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1-750x750.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1-750x750.jpeg",
+        "w": 750
+      },
+      "alt": "",
+      "width": 390,
+      "height": 390,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_square size-mk_image_size_square",
+      "order": 4
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-500x167.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+        "w": 1600
+      },
+      "alt": "",
+      "width": 390,
+      "height": 130,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_horizontal size-mk_image_size_horizontal",
+      "order": 5
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1-750x750.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1-750x750.jpeg",
+        "w": 750
+      },
+      "alt": "",
+      "width": 390,
+      "height": 390,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_square size-mk_image_size_square",
+      "order": 6
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2-750x750.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2-750x750.jpeg",
+        "w": 750
+      },
+      "alt": "",
+      "width": 390,
+      "height": 390,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "classes": "attachment-mk_image_size_square size-mk_image_size_square",
+      "order": 7
+    },
+    {
+      "kind": "img",
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > figure > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21-500x303.jpeg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+        "w": 1200
+      },
+      "alt": "",
+      "width": 390,
+      "height": 236,
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "ctx": "main",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [],
+      "classes": "attachment-swm_image_size_post size-swm_image_size_post wp-post-image",
+      "order": 8
+    },
+    {
+      "kind": "img",
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(1) > img",
+      "candidates": [
+        "https://orbius.premiumthemes.in/wp-content/uploads/2024/03/about-author.jpg"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 750,
+      "height": 664,
+      "ctx": "main",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [],
+      "classes": "",
+      "order": 9
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5d17c69\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 389,
+      "height": 80,
+      "ctx": "footer",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "5d17c69",
+        "bbe1b08",
+        "94b70e3"
+      ],
+      "classes": "attachment-large size-large wp-image-4055",
+      "order": 10
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"6f4facf8\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 389,
+      "height": 80,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 11
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"7ac392e\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 389,
+      "height": 80,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 12
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5e0ec20c\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg",
+        "w": 319
+      },
+      "alt": "",
+      "width": 319,
+      "height": 217,
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "5e0ec20c",
+        "5455a342"
+      ],
+      "classes": "attachment-large size-large wp-image-1206",
+      "order": 13
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"6f4facf8\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 389,
+      "height": 80,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:6f4facf8",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 14
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"7ac392e\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 389,
+      "height": 80,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:7ac392e",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 15
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5e0ec20c\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg",
+        "w": 319
+      },
+      "alt": "",
+      "width": 319,
+      "height": 217,
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:5e0ec20c",
+      "ancestorDataIds": [
+        "5e0ec20c",
+        "5455a342"
+      ],
+      "classes": "attachment-large size-large wp-image-1206",
+      "order": 16
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(3) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 17
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(4) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55-750x750.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 18
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(5) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1-750x750.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 19
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(3) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 20
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(4) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1-750x750.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 21
+    },
+    {
+      "kind": "background",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(5) > div > div > div",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2-750x750.jpeg"
+      ],
+      "alt": null,
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 22
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-32x32.png"
+      ],
+      "alt": null,
+      "sizes": "32x32",
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 23
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-192x192.png"
+      ],
+      "alt": null,
+      "sizes": "192x192",
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 24
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"apple-touch-icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-180x180.png"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 25
+    },
+    {
+      "kind": "social-image",
+      "selector": "head > meta[property=\"og:image\"]",
+      "candidates": [
+        "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=500&d=mm&r=g"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 26
+    },
+    {
+      "kind": "icon",
+      "selector": "head > meta[name=\"msapplication-TileImage\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 27
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 28
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 29
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "310c912",
+        "744564f"
+      ],
+      "order": 30
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 31
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 32
+    },
+    {
+      "kind": "file-link",
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg"
+      ],
+      "alt": null,
+      "linkText": "",
+      "ctx": "",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "bd6fa3b",
+        "744564f"
+      ],
+      "order": 33
+    }
+  ],
+  "links": [
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "header",
+      "visible": true,
+      "selector": "[data-id=\"24071b19\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "Services",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/author/thegauravpy/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "header",
+      "visible": true,
+      "selector": "[data-id=\"14fd32dc\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "Services",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/author/thegauravpy/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "[data-id=\"52b554d7\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"310c912\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(4) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "abs": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "text": "",
+      "ctx": "",
+      "visible": false,
+      "selector": "[data-id=\"bd6fa3b\"] > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "abs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "text": "",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > figure > a"
+    },
+    {
+      "href": "https://elivatr.com/2026/09/",
+      "abs": "https://elivatr.com/2026/09/",
+      "text": "September 25, 2026",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > a:nth-of-type(1)"
+    },
+    {
+      "href": "https://elivatr.com/category/social-media-marketing/",
+      "abs": "https://elivatr.com/category/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "rel": "tag",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > a:nth-of-type(2)"
+    },
+    {
+      "href": "https://elivatr.com/author/thegauravpy/",
+      "abs": "https://elivatr.com/author/thegauravpy/",
+      "text": "Elivatr Creative Agency",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > a:nth-of-type(3)"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "abs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "text": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h2 > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "abs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "text": "read more",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#swm-item-entries > article > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/category/social-media-marketing/",
+      "abs": "https://elivatr.com/category/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#categories-6 > div > div > ul > li > a"
+    },
+    {
+      "href": "https://elivatr.com/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "abs": "https://elivatr.com/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "text": "How to Choose the Right Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#recent-posts-2 > div > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "abs": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "text": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#recent-posts-2 > div > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/tag/social-media-marketing/",
+      "abs": "https://elivatr.com/tag/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#tag_cloud-1 > div > div > div:nth-of-type(3) > a:nth-of-type(1)"
+    },
+    {
+      "href": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "abs": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "text": "Social Media Marketing Agency in Noida",
+      "ctx": "main",
+      "visible": true,
+      "selector": "#tag_cloud-1 > div > div > div:nth-of-type(3) > a:nth-of-type(2)"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "target": "\"_blank\"",
+      "ctx": "main",
+      "visible": false,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "target": "\"_blank\"",
+      "ctx": "main",
+      "visible": false,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "target": "\"_blank\"",
+      "ctx": "main",
+      "visible": false,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "target": "\"_blank\"",
+      "ctx": "main",
+      "visible": false,
+      "selector": "#mk_about_author_wid-2 > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"fd8c743\"] > div > a"
+    },
+    {
+      "href": "tel:+18884567890",
+      "abs": "tel:+18884567890",
+      "text": "+919310766684",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"50052fe\"] > div > div > h2 > span > a"
+    },
+    {
+      "href": "mailto:info@loremips.com",
+      "abs": "mailto:info@loremips.com",
+      "text": "hello@elivatr.com",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"56ca759\"] > div > div > h2 > span > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/blog/",
+      "abs": "https://elivatr.com/blog/",
+      "text": "Blog",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/career/",
+      "abs": "https://elivatr.com/career/",
+      "text": "Career",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/privacy-policy/",
+      "abs": "https://elivatr.com/privacy-policy/",
+      "text": "Privacy",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#swm-page > div:nth-of-type(4) > div > div:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"6f4facf8\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "Services",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"7ac392e\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"9e7baeb\"] > div > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#swm-page > div:nth-of-type(6) > div > div:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"6f4facf8\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/author/thegauravpy/#",
+      "text": "Services",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"7ac392e\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"9e7baeb\"] > div > a"
+    }
+  ],
+  "forms": [
+    {
+      "selector": "#search-1 > div > div > form",
+      "action": "https://elivatr.com/",
+      "actionAbs": "https://elivatr.com/",
+      "method": "get",
+      "enctype": null,
+      "classes": "swm-search-form",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "s",
+          "placeholder": "keywords..."
+        },
+        {
+          "tag": "button",
+          "type": "submit"
+        }
+      ],
+      "visible": true
+    }
+  ],
+  "seo": {
+    "url": "https://elivatr.com/author/thegauravpy/",
+    "title": "Elivatr Creative Agency, Author at ElivatrElivatr",
+    "lang": "en-US",
+    "description": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://elivatr.com/author/thegauravpy/",
+    "themeColor": null,
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "profile",
+      "og:title": "Elivatr Creative Agency, Author at Elivatr",
+      "og:url": "https://elivatr.com/author/thegauravpy/",
+      "og:site_name": "Elivatr",
+      "og:image": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=500&d=mm&r=g"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image"
+    },
+    "other": {
+      "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+      "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://elivatr.com/author/thegauravpy/",
+            "url": "https://elivatr.com/author/thegauravpy/",
+            "name": "Elivatr Creative Agency, Author at Elivatr",
+            "isPartOf": {
+              "@id": "https://elivatr.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://elivatr.com/author/thegauravpy/#primaryimage"
+            },
+            "image": {
+              "@id": "https://elivatr.com/author/thegauravpy/#primaryimage"
+            },
+            "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+            "breadcrumb": {
+              "@id": "https://elivatr.com/author/thegauravpy/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://elivatr.com/author/thegauravpy/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/author/thegauravpy/#primaryimage",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+            "width": 1200,
+            "height": 727
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://elivatr.com/author/thegauravpy/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://elivatr.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Archives for Elivatr Creative Agency"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://elivatr.com/#website",
+            "url": "https://elivatr.com/",
+            "name": "Elivatr",
+            "description": "Creative Agency in Noida, Delhi NCR",
+            "publisher": {
+              "@id": "https://elivatr.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://elivatr.com/#organization",
+            "name": "Elivatr",
+            "url": "https://elivatr.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://elivatr.com/#/schema/logo/image/",
+              "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+              "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+              "width": 580,
+              "height": 120,
+              "caption": "Elivatr"
+            },
+            "image": {
+              "@id": "https://elivatr.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/elivatr",
+              "https://www.instagram.com/elivatr_/",
+              "https://www.linkedin.com/company/elivatrs"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://elivatr.com/#/schema/person/e573f4d45398766083cff3980bf63a6f",
+            "name": "Elivatr Creative Agency",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+              "url": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+              "contentUrl": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+              "caption": "Elivatr Creative Agency"
+            },
+            "sameAs": [
+              "https://elivatr.com"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://elivatr.com/author/thegauravpy/"
+            }
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "type": "application/rss+xml",
+        "hreflang": null,
+        "href": "https://elivatr.com/feed/",
+        "title": "Elivatr » Feed"
+      },
+      {
+        "type": "application/rss+xml",
+        "hreflang": null,
+        "href": "https://elivatr.com/comments/feed/",
+        "title": "Elivatr » Comments Feed"
+      },
+      {
+        "type": "application/rss+xml",
+        "hreflang": null,
+        "href": "https://elivatr.com/author/thegauravpy/feed/",
+        "title": "Elivatr » Posts by Elivatr Creative Agency Feed"
+      },
+      {
+        "type": "application/json",
+        "hreflang": null,
+        "href": "https://elivatr.com/wp-json/wp/v2/users/1",
+        "title": "JSON"
+      }
+    ],
+    "h1": [],
+    "status": 200,
+    "finalUrl": "https://elivatr.com/author/thegauravpy/"
+  },
+  "reveals": [],
+  "innerTextLength": 1124,
+  "documentHeight": 2908,
+  "errors": []
+}

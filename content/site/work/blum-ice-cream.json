@@ -1,0 +1,97 @@
+{
+  "path": "/blum-ice-cream/",
+  "sections": [
+    {
+      "container": "9fa2576",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Ice Cream Packaging Design & Branding Project in India",
+          "src": "blum-ice-cream.heading.ec20aeda"
+        }
+      ]
+    },
+    {
+      "container": "f496036",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Premium ice cream packaging designed for strong retail shelf impact and digital use. The project included flavor-based color systems and 3D product visualization for multiple variants like blueberry, chocolate, and strawberry, ensuring brand consistency and clear differentiation across FMCG retail and eCommerce platforms.",
+          "src": "blum-ice-cream.heading.0bbd00c3"
+        }
+      ]
+    },
+    {
+      "container": "29a45304",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "blum-ice-cream.image.130eb2eb",
+          "path": "/media/source/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 959,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "6796d44",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "blum-ice-cream.image.d3a04673",
+          "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 959,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "f1e0779",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "blum-ice-cream.image.ecf70681",
+          "path": "/media/source/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 959,
+          "surface": "both"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Whisky Packging DesignElivatr",
+      "src": "blum-ice-cream.meta.b6300f01"
+    },
+    "description": null,
+    "ogTitle": {
+      "text": "Whisky Packging Design",
+      "src": "blum-ice-cream.meta.4eab26eb"
+    },
+    "ogDescription": {
+      "text": "Ice Cream Packaging Design & Branding Project in India Premium ice cream packaging designed for strong retail shelf impact and digital use. The project included flavor-based color systems and 3D product visualization for multiple variants like blueberry, chocolate, and strawberry, ensuring brand consistency and clear differentiation across FMCG retail and […]",
+      "src": "blum-ice-cream.meta.e9c95fcb"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "blum-ice-cream.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "blum-ice-cream.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

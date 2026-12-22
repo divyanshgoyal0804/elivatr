@@ -1,0 +1,3501 @@
+{
+  "generated": "2026-12-22T11:35:49.243Z",
+  "assets": [
+    {
+      "id": "asset-ef1218076d",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "mime": "image/png",
+      "bytes": 6718,
+      "sha256": "ef1218076d0bb1b1317b2ca839cd491b5e01f81db97e279de4b4423f0ea0b463",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Elivatr-Logo-Black-1.webp",
+          "width": 280,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.2097a58a",
+        "2026--09.image.a581e4dd",
+        "2026--09--25.image.2097a58a",
+        "2026--09--25.image.a581e4dd",
+        "2026--12.image.2097a58a",
+        "2026--12.image.a581e4dd",
+        "2026--12--12.image.2097a58a",
+        "2026--12--12.image.a581e4dd",
+        "about.image.2097a58a",
+        "about.image.839f59c2",
+        "about.image.fcb7f441",
+        "author--elivatr.image.2097a58a",
+        "author--elivatr.image.a581e4dd",
+        "author--thegauravpy.image.2097a58a",
+        "author--thegauravpy.image.a581e4dd",
+        "blog.image.a581e4dd",
+        "blog.image.69f8dfb5",
+        "blog.image.0482510c",
+        "blum-ice-cream.image.a581e4dd",
+        "blum-ice-cream.image.69f8dfb5",
+        "blum-ice-cream.image.0482510c",
+        "brand-identity.image.a581e4dd",
+        "brand-identity.image.69f8dfb5",
+        "brand-identity.image.0482510c",
+        "career.image.a581e4dd",
+        "career.image.69f8dfb5",
+        "career.image.0482510c",
+        "case-studies.image.a581e4dd",
+        "case-studies.image.69f8dfb5",
+        "case-studies.image.0482510c",
+        "category--social-media-marketing.image.2097a58a",
+        "category--social-media-marketing.image.a581e4dd",
+        "chandigarh-sweets-packging-design.image.a581e4dd",
+        "chandigarh-sweets-packging-design.image.69f8dfb5",
+        "chandigarh-sweets-packging-design.image.0482510c",
+        "contact.image.a581e4dd",
+        "contact.image.69f8dfb5",
+        "contact.image.0482510c",
+        "fineart-packaging-design.image.a581e4dd",
+        "fineart-packaging-design.image.69f8dfb5",
+        "fineart-packaging-design.image.0482510c",
+        "google-meta-ads.image.a581e4dd",
+        "google-meta-ads.image.69f8dfb5",
+        "google-meta-ads.image.0482510c",
+        "home.image.2097a58a",
+        "home.image.839f59c2",
+        "home.image.fcb7f441",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.2097a58a",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.a581e4dd",
+        "nasha-nawab-whisky-packging-design.image.a581e4dd",
+        "nasha-nawab-whisky-packging-design.image.69f8dfb5",
+        "nasha-nawab-whisky-packging-design.image.0482510c",
+        "packaging-design.image.a581e4dd",
+        "packaging-design.image.69f8dfb5",
+        "packaging-design.image.0482510c",
+        "portfolio-item--about-intraglobe.image.a581e4dd",
+        "portfolio-item--about-intraglobe.image.69f8dfb5",
+        "portfolio-item--about-intraglobe.image.0482510c",
+        "privacy-policy.image.2097a58a",
+        "privacy-policy.image.a581e4dd",
+        "saldah-ad-whisky-packaging.image.a581e4dd",
+        "saldah-ad-whisky-packaging.image.69f8dfb5",
+        "saldah-ad-whisky-packaging.image.0482510c",
+        "saldah-whisky-packging-design.image.a581e4dd",
+        "saldah-whisky-packging-design.image.69f8dfb5",
+        "saldah-whisky-packging-design.image.0482510c",
+        "seo.image.a581e4dd",
+        "seo.image.69f8dfb5",
+        "seo.image.0482510c",
+        "social-media-marketing.image.a581e4dd",
+        "social-media-marketing.image.69f8dfb5",
+        "social-media-marketing.image.0482510c",
+        "social-media-marketing-agency-in-noida-2.image.2097a58a",
+        "social-media-marketing-agency-in-noida-2.image.a581e4dd",
+        "tag--social-media-marketing.image.2097a58a",
+        "tag--social-media-marketing.image.a581e4dd",
+        "tag--social-media-marketing-agency-in-noida.image.2097a58a",
+        "tag--social-media-marketing-agency-in-noida.image.a581e4dd",
+        "terms-of-service.image.2097a58a",
+        "terms-of-service.image.a581e4dd",
+        "website-development.image.a581e4dd",
+        "website-development.image.69f8dfb5",
+        "website-development.image.0482510c",
+        "whisky-packging-design.image.a581e4dd",
+        "whisky-packging-design.image.69f8dfb5",
+        "whisky-packging-design.image.0482510c",
+        "work.image.2097a58a",
+        "work.image.a581e4dd"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Elivatr-Logo-Black-1.png",
+      "width": 280,
+      "height": 58,
+      "publicPath": "/media/source/2024-03-Elivatr-Logo-Black-1.webp"
+    },
+    {
+      "id": "asset-342f683146",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 170089,
+      "sha256": "342f683146194a0d9a49629d7c488908106ee0b70407785f36f57934bef936ee",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.d35e34a6",
+        "2026--09--25.image.d35e34a6",
+        "author--thegauravpy.image.d35e34a6",
+        "social-media-marketing-agency-in-noida-2.image.d35e34a6",
+        "social-media-marketing-agency-in-noida-2.image.2838056d",
+        "tag--social-media-marketing.image.d35e34a6",
+        "2026--09.background-image.b18fba32",
+        "2026--09.file-link.9b312d9a",
+        "2026--09--25.background-image.b18fba32",
+        "2026--09--25.file-link.9b312d9a",
+        "author--thegauravpy.background-image.b18fba32",
+        "author--thegauravpy.file-link.9b312d9a",
+        "social-media-marketing-agency-in-noida-2.background-image.b18fba32",
+        "social-media-marketing-agency-in-noida-2.background-image.0276c420",
+        "social-media-marketing-agency-in-noida-2.file-link.9b312d9a",
+        "social-media-marketing-agency-in-noida-2.file-link.aa392ab7",
+        "tag--social-media-marketing.background-image.b18fba32",
+        "tag--social-media-marketing.file-link.9b312d9a",
+        "post:social-media-marketing-agency-in-noida-2:inline:0"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56.jpeg",
+      "width": 1600,
+      "height": 533,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56.webp"
+    },
+    {
+      "id": "asset-fefeb1016e",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.55.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 209881,
+      "sha256": "fefeb1016ec4ee91509fdd1be5bff3e2f58247162f237ab5d873311b2b6deebe",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.55.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.55-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.55-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.bda2e22c",
+        "2026--09.background-image.b3637658",
+        "2026--09--25.image.bda2e22c",
+        "2026--09--25.background-image.b3637658",
+        "author--thegauravpy.image.bda2e22c",
+        "author--thegauravpy.background-image.b3637658",
+        "social-media-marketing-agency-in-noida-2.image.bda2e22c",
+        "social-media-marketing-agency-in-noida-2.image.ad40070c",
+        "social-media-marketing-agency-in-noida-2.background-image.b3637658",
+        "social-media-marketing-agency-in-noida-2.background-image.2d4ee144",
+        "tag--social-media-marketing.image.bda2e22c",
+        "tag--social-media-marketing.background-image.b3637658",
+        "post:social-media-marketing-agency-in-noida-2:inline:1",
+        "2026--09.file-link.9f84dc1f",
+        "2026--09--25.file-link.9f84dc1f",
+        "author--thegauravpy.file-link.9f84dc1f",
+        "social-media-marketing-agency-in-noida-2.file-link.9f84dc1f",
+        "social-media-marketing-agency-in-noida-2.file-link.2782a05c",
+        "tag--social-media-marketing.file-link.9f84dc1f"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.55.jpeg",
+      "width": 1600,
+      "height": 1066,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.55.webp"
+    },
+    {
+      "id": "asset-75c03023ce",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 200642,
+      "sha256": "75c03023ceb00d7c2298a0a39d90ba2a1f7319079d77e2d3b7d3b468633ece2c",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.21a04d93",
+        "2026--09.background-image.5f008992",
+        "2026--09--25.image.21a04d93",
+        "2026--09--25.background-image.5f008992",
+        "author--thegauravpy.image.21a04d93",
+        "author--thegauravpy.background-image.5f008992",
+        "social-media-marketing-agency-in-noida-2.image.21a04d93",
+        "social-media-marketing-agency-in-noida-2.image.d39d49a6",
+        "social-media-marketing-agency-in-noida-2.background-image.5f008992",
+        "social-media-marketing-agency-in-noida-2.background-image.dd6915c0",
+        "tag--social-media-marketing.image.21a04d93",
+        "tag--social-media-marketing.background-image.5f008992",
+        "post:social-media-marketing-agency-in-noida-2:inline:2",
+        "2026--09.file-link.ba0fcc96",
+        "2026--09--25.file-link.ba0fcc96",
+        "author--thegauravpy.file-link.ba0fcc96",
+        "social-media-marketing-agency-in-noida-2.file-link.ba0fcc96",
+        "social-media-marketing-agency-in-noida-2.file-link.5279fc2d",
+        "tag--social-media-marketing.file-link.ba0fcc96"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.jpeg",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.webp"
+    },
+    {
+      "id": "asset-867a9d59b5",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 132115,
+      "sha256": "867a9d59b531e2ca9ea7ddb33492b897e637bc35433adffc7d5c22da5b2e36f4",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.53a82bca",
+        "2026--09--25.image.53a82bca",
+        "author--thegauravpy.image.53a82bca",
+        "social-media-marketing-agency-in-noida-2.image.53a82bca",
+        "social-media-marketing-agency-in-noida-2.image.a0775c16",
+        "tag--social-media-marketing.image.53a82bca",
+        "2026--09.background-image.0a14f520",
+        "2026--09.file-link.d61c63f9",
+        "2026--09--25.background-image.0a14f520",
+        "2026--09--25.file-link.d61c63f9",
+        "author--thegauravpy.background-image.0a14f520",
+        "author--thegauravpy.file-link.d61c63f9",
+        "social-media-marketing-agency-in-noida-2.background-image.0a14f520",
+        "social-media-marketing-agency-in-noida-2.background-image.af6fd357",
+        "social-media-marketing-agency-in-noida-2.file-link.d61c63f9",
+        "social-media-marketing-agency-in-noida-2.file-link.067dd3b1",
+        "tag--social-media-marketing.background-image.0a14f520",
+        "tag--social-media-marketing.file-link.d61c63f9",
+        "post:social-media-marketing-agency-in-noida-2:inline:3"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57.jpeg",
+      "width": 1600,
+      "height": 533,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57.webp"
+    },
+    {
+      "id": "asset-929ad18895",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 199325,
+      "sha256": "929ad18895d3615a72f935b7484e9af4f84764d1028d58eb8ce4505cb31cbd6e",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.f1c25161",
+        "2026--09.background-image.33c75ea0",
+        "2026--09--25.image.f1c25161",
+        "2026--09--25.background-image.33c75ea0",
+        "author--thegauravpy.image.f1c25161",
+        "author--thegauravpy.background-image.33c75ea0",
+        "social-media-marketing-agency-in-noida-2.image.f1c25161",
+        "social-media-marketing-agency-in-noida-2.image.63e175a2",
+        "social-media-marketing-agency-in-noida-2.background-image.33c75ea0",
+        "social-media-marketing-agency-in-noida-2.background-image.ffbbb4a8",
+        "tag--social-media-marketing.image.f1c25161",
+        "tag--social-media-marketing.background-image.33c75ea0",
+        "post:social-media-marketing-agency-in-noida-2:inline:4",
+        "2026--09.file-link.a98243d0",
+        "2026--09--25.file-link.a98243d0",
+        "author--thegauravpy.file-link.a98243d0",
+        "social-media-marketing-agency-in-noida-2.file-link.a98243d0",
+        "social-media-marketing-agency-in-noida-2.file-link.b90fa22d",
+        "tag--social-media-marketing.file-link.a98243d0"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.jpeg",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.webp"
+    },
+    {
+      "id": "asset-3304fa5c4b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 224924,
+      "sha256": "3304fa5c4b572d6da0b5f578f0a1e85afe8ef0c49babe011e67797d48ffd042e",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-2.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.f9516dcf",
+        "2026--09.background-image.0ce44cab",
+        "2026--09--25.image.f9516dcf",
+        "2026--09--25.background-image.0ce44cab",
+        "author--thegauravpy.image.f9516dcf",
+        "author--thegauravpy.background-image.0ce44cab",
+        "social-media-marketing-agency-in-noida-2.image.f9516dcf",
+        "social-media-marketing-agency-in-noida-2.image.a9116807",
+        "social-media-marketing-agency-in-noida-2.background-image.0ce44cab",
+        "social-media-marketing-agency-in-noida-2.background-image.7a70cfee",
+        "tag--social-media-marketing.image.f9516dcf",
+        "tag--social-media-marketing.background-image.0ce44cab",
+        "post:social-media-marketing-agency-in-noida-2:inline:5",
+        "2026--09.file-link.3ac534fc",
+        "2026--09--25.file-link.3ac534fc",
+        "author--thegauravpy.file-link.3ac534fc",
+        "social-media-marketing-agency-in-noida-2.file-link.3ac534fc",
+        "social-media-marketing-agency-in-noida-2.file-link.ee5c38f9",
+        "tag--social-media-marketing.file-link.3ac534fc"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-2.jpeg",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-2.webp"
+    },
+    {
+      "id": "asset-ba8304665d",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+        "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 140326,
+      "sha256": "ba8304665dcb69b9ebd150c58b89e5c98912b8c694263d93c851264173270c96",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-25-at-15.36.21.webp",
+          "width": 1200,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-25-at-15.36.21-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.90c7496b",
+        "2026--09--25.image.90c7496b",
+        "author--thegauravpy.image.90c7496b",
+        "blog.image.a5ec0d7b",
+        "blog.social-image.f44cc232",
+        "category--social-media-marketing.image.9069dd18",
+        "social-media-marketing-agency-in-noida-2.social-image.f44cc232",
+        "tag--social-media-marketing.image.90c7496b",
+        "post:social-media-marketing-agency-in-noida-2:featured",
+        "social-media-marketing-agency-in-noida-2.image.8d1bee43"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+      "width": 1200,
+      "height": 727,
+      "publicPath": "/media/source/2024-03-WhatsApp-Image-2026-09-25-at-15.36.21.webp"
+    },
+    {
+      "id": "asset-efe6b0e873",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "mime": "image/png",
+      "bytes": 13355,
+      "sha256": "efe6b0e8736734a0a23d7d1a795328ecb61325078c26669d3defd9dc3d9b57e4",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Elivatr-Logo-Black-3.webp",
+          "width": 580,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.8ed70214",
+        "2026--09.image.cd818bbd",
+        "2026--09.image.061e9218",
+        "2026--09--25.image.8ed70214",
+        "2026--09--25.image.cd818bbd",
+        "2026--09--25.image.061e9218",
+        "2026--12.image.8ed70214",
+        "2026--12.image.cd818bbd",
+        "2026--12.image.061e9218",
+        "2026--12--12.image.8ed70214",
+        "2026--12--12.image.cd818bbd",
+        "2026--12--12.image.061e9218",
+        "about.image.8ed70214",
+        "about.image.cd818bbd",
+        "about.image.061e9218",
+        "author--elivatr.image.8ed70214",
+        "author--elivatr.image.cd818bbd",
+        "author--elivatr.image.061e9218",
+        "author--thegauravpy.image.8ed70214",
+        "author--thegauravpy.image.cd818bbd",
+        "author--thegauravpy.image.061e9218",
+        "blog.image.8ed70214",
+        "blog.image.cd818bbd",
+        "blog.image.061e9218",
+        "blum-ice-cream.image.8ed70214",
+        "blum-ice-cream.image.cd818bbd",
+        "blum-ice-cream.image.061e9218",
+        "brand-identity.image.8ed70214",
+        "brand-identity.image.cd818bbd",
+        "brand-identity.image.061e9218",
+        "career.image.8ed70214",
+        "career.image.cd818bbd",
+        "career.image.061e9218",
+        "case-studies.image.8ed70214",
+        "case-studies.image.cd818bbd",
+        "case-studies.image.061e9218",
+        "category--social-media-marketing.image.8ed70214",
+        "category--social-media-marketing.image.cd818bbd",
+        "category--social-media-marketing.image.061e9218",
+        "chandigarh-sweets-packging-design.image.8ed70214",
+        "chandigarh-sweets-packging-design.image.cd818bbd",
+        "chandigarh-sweets-packging-design.image.061e9218",
+        "contact.image.8ed70214",
+        "contact.image.cd818bbd",
+        "contact.image.061e9218",
+        "fineart-packaging-design.image.8ed70214",
+        "fineart-packaging-design.image.cd818bbd",
+        "fineart-packaging-design.image.061e9218",
+        "google-meta-ads.image.8ed70214",
+        "google-meta-ads.image.cd818bbd",
+        "google-meta-ads.image.061e9218",
+        "home.image.8ed70214",
+        "home.image.cd818bbd",
+        "home.image.061e9218",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.8ed70214",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.cd818bbd",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.061e9218",
+        "nasha-nawab-whisky-packging-design.image.8ed70214",
+        "nasha-nawab-whisky-packging-design.image.cd818bbd",
+        "nasha-nawab-whisky-packging-design.image.061e9218",
+        "packaging-design.image.8ed70214",
+        "packaging-design.image.cd818bbd",
+        "packaging-design.image.061e9218",
+        "portfolio-item--about-intraglobe.image.8ed70214",
+        "portfolio-item--about-intraglobe.image.cd818bbd",
+        "portfolio-item--about-intraglobe.image.061e9218",
+        "privacy-policy.image.8ed70214",
+        "privacy-policy.image.cd818bbd",
+        "privacy-policy.image.061e9218",
+        "saldah-ad-whisky-packaging.image.8ed70214",
+        "saldah-ad-whisky-packaging.image.cd818bbd",
+        "saldah-ad-whisky-packaging.image.061e9218",
+        "saldah-whisky-packging-design.image.8ed70214",
+        "saldah-whisky-packging-design.image.cd818bbd",
+        "saldah-whisky-packging-design.image.061e9218",
+        "seo.image.8ed70214",
+        "seo.image.cd818bbd",
+        "seo.image.061e9218",
+        "social-media-marketing.image.8ed70214",
+        "social-media-marketing.image.cd818bbd",
+        "social-media-marketing.image.061e9218",
+        "social-media-marketing-agency-in-noida-2.image.8ed70214",
+        "social-media-marketing-agency-in-noida-2.image.cd818bbd",
+        "social-media-marketing-agency-in-noida-2.image.061e9218",
+        "tag--social-media-marketing.image.8ed70214",
+        "tag--social-media-marketing.image.cd818bbd",
+        "tag--social-media-marketing.image.061e9218",
+        "tag--social-media-marketing-agency-in-noida.image.8ed70214",
+        "tag--social-media-marketing-agency-in-noida.image.cd818bbd",
+        "tag--social-media-marketing-agency-in-noida.image.061e9218",
+        "terms-of-service.image.8ed70214",
+        "terms-of-service.image.cd818bbd",
+        "terms-of-service.image.061e9218",
+        "website-development.image.8ed70214",
+        "website-development.image.cd818bbd",
+        "website-development.image.061e9218",
+        "whisky-packging-design.image.8ed70214",
+        "whisky-packging-design.image.cd818bbd",
+        "whisky-packging-design.image.061e9218",
+        "work.image.bca87570",
+        "work.image.cd818bbd",
+        "work.image.061e9218"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Elivatr-Logo-Black-3.png",
+      "width": 580,
+      "height": 120,
+      "publicPath": "/media/source/2024-03-Elivatr-Logo-Black-3.webp"
+    },
+    {
+      "id": "asset-a0c38c4890",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 14808,
+      "sha256": "a0c38c4890993679b25d1cdda0864bdf714fc18dd6fd787dcdea60c3b4134194",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-off-canvas.webp",
+          "width": 319,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.image.4ec9f43c",
+        "2026--09--25.image.4ec9f43c",
+        "2026--12.image.4ec9f43c",
+        "2026--12--12.image.4ec9f43c",
+        "about.image.4ec9f43c",
+        "author--elivatr.image.4ec9f43c",
+        "author--thegauravpy.image.4ec9f43c",
+        "blog.image.4ec9f43c",
+        "blum-ice-cream.image.4ec9f43c",
+        "brand-identity.image.4ec9f43c",
+        "career.image.4ec9f43c",
+        "case-studies.image.4ec9f43c",
+        "category--social-media-marketing.image.4ec9f43c",
+        "chandigarh-sweets-packging-design.image.4ec9f43c",
+        "contact.image.4ec9f43c",
+        "fineart-packaging-design.image.4ec9f43c",
+        "google-meta-ads.image.4ec9f43c",
+        "home.image.4ec9f43c",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.4ec9f43c",
+        "nasha-nawab-whisky-packging-design.image.4ec9f43c",
+        "packaging-design.image.4ec9f43c",
+        "portfolio-item--about-intraglobe.image.4ec9f43c",
+        "privacy-policy.image.4ec9f43c",
+        "saldah-ad-whisky-packaging.image.4ec9f43c",
+        "saldah-whisky-packging-design.image.4ec9f43c",
+        "seo.image.4ec9f43c",
+        "social-media-marketing.image.4ec9f43c",
+        "social-media-marketing-agency-in-noida-2.image.4ec9f43c",
+        "tag--social-media-marketing.image.4ec9f43c",
+        "tag--social-media-marketing-agency-in-noida.image.4ec9f43c",
+        "terms-of-service.image.4ec9f43c",
+        "website-development.image.4ec9f43c",
+        "whisky-packging-design.image.4ec9f43c",
+        "work.image.4ec9f43c"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-off-canvas.jpg",
+      "width": 319,
+      "height": 217,
+      "publicPath": "/media/source/2024-03-off-canvas.webp"
+    },
+    {
+      "id": "asset-5904b28095",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3.png",
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3.png",
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3.png",
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3.png"
+      ],
+      "mime": "image/png",
+      "bytes": 44435,
+      "sha256": "5904b28095c2e6bc956141a5d4a94739bfa8efad3a43dfc08c0ea4a92cafd116",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-cropped-Elivatr-Logo-Black-3.webp",
+          "width": 512,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--09.icon.eb6f0531",
+        "2026--09--25.icon.eb6f0531",
+        "2026--12.icon.eb6f0531",
+        "2026--12--12.icon.eb6f0531",
+        "about.icon.eb6f0531",
+        "author--elivatr.icon.eb6f0531",
+        "author--thegauravpy.icon.eb6f0531",
+        "blog.icon.eb6f0531",
+        "blum-ice-cream.icon.eb6f0531",
+        "brand-identity.icon.eb6f0531",
+        "career.icon.eb6f0531",
+        "case-studies.icon.eb6f0531",
+        "category--social-media-marketing.icon.eb6f0531",
+        "chandigarh-sweets-packging-design.icon.eb6f0531",
+        "contact.icon.eb6f0531",
+        "fineart-packaging-design.icon.eb6f0531",
+        "google-meta-ads.icon.eb6f0531",
+        "home.icon.eb6f0531",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.icon.eb6f0531",
+        "nasha-nawab-whisky-packging-design.icon.eb6f0531",
+        "packaging-design.icon.eb6f0531",
+        "portfolio-item--about-intraglobe.icon.eb6f0531",
+        "privacy-policy.icon.eb6f0531",
+        "saldah-ad-whisky-packaging.icon.eb6f0531",
+        "saldah-whisky-packging-design.icon.eb6f0531",
+        "seo.icon.eb6f0531",
+        "social-media-marketing.icon.eb6f0531",
+        "social-media-marketing-agency-in-noida-2.icon.eb6f0531",
+        "tag--social-media-marketing.icon.eb6f0531",
+        "tag--social-media-marketing-agency-in-noida.icon.eb6f0531",
+        "terms-of-service.icon.eb6f0531",
+        "website-development.icon.eb6f0531",
+        "whisky-packging-design.icon.eb6f0531",
+        "work.icon.eb6f0531",
+        "2026--09.icon.4c126d5f",
+        "2026--09--25.icon.4c126d5f",
+        "2026--12.icon.4c126d5f",
+        "2026--12--12.icon.4c126d5f",
+        "about.icon.4c126d5f",
+        "author--elivatr.icon.4c126d5f",
+        "author--thegauravpy.icon.4c126d5f",
+        "blog.icon.4c126d5f",
+        "blum-ice-cream.icon.4c126d5f",
+        "brand-identity.icon.4c126d5f",
+        "career.icon.4c126d5f",
+        "case-studies.icon.4c126d5f",
+        "category--social-media-marketing.icon.4c126d5f",
+        "chandigarh-sweets-packging-design.icon.4c126d5f",
+        "contact.icon.4c126d5f",
+        "fineart-packaging-design.icon.4c126d5f",
+        "google-meta-ads.icon.4c126d5f",
+        "home.icon.4c126d5f",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.icon.4c126d5f",
+        "nasha-nawab-whisky-packging-design.icon.4c126d5f",
+        "packaging-design.icon.4c126d5f",
+        "portfolio-item--about-intraglobe.icon.4c126d5f",
+        "privacy-policy.icon.4c126d5f",
+        "saldah-ad-whisky-packaging.icon.4c126d5f",
+        "saldah-whisky-packging-design.icon.4c126d5f",
+        "seo.icon.4c126d5f",
+        "social-media-marketing.icon.4c126d5f",
+        "social-media-marketing-agency-in-noida-2.icon.4c126d5f",
+        "tag--social-media-marketing.icon.4c126d5f",
+        "tag--social-media-marketing-agency-in-noida.icon.4c126d5f",
+        "terms-of-service.icon.4c126d5f",
+        "website-development.icon.4c126d5f",
+        "whisky-packging-design.icon.4c126d5f",
+        "work.icon.4c126d5f",
+        "2026--09.icon.c6377163",
+        "2026--09--25.icon.c6377163",
+        "2026--12.icon.c6377163",
+        "2026--12--12.icon.c6377163",
+        "about.icon.c6377163",
+        "author--elivatr.icon.c6377163",
+        "author--thegauravpy.icon.c6377163",
+        "blog.icon.c6377163",
+        "blum-ice-cream.icon.c6377163",
+        "brand-identity.icon.c6377163",
+        "career.icon.c6377163",
+        "case-studies.icon.c6377163",
+        "category--social-media-marketing.icon.c6377163",
+        "chandigarh-sweets-packging-design.icon.c6377163",
+        "contact.icon.c6377163",
+        "fineart-packaging-design.icon.c6377163",
+        "google-meta-ads.icon.c6377163",
+        "home.icon.c6377163",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.icon.c6377163",
+        "nasha-nawab-whisky-packging-design.icon.c6377163",
+        "packaging-design.icon.c6377163",
+        "portfolio-item--about-intraglobe.icon.c6377163",
+        "privacy-policy.icon.c6377163",
+        "saldah-ad-whisky-packaging.icon.c6377163",
+        "saldah-whisky-packging-design.icon.c6377163",
+        "seo.icon.c6377163",
+        "social-media-marketing.icon.c6377163",
+        "social-media-marketing-agency-in-noida-2.icon.c6377163",
+        "tag--social-media-marketing.icon.c6377163",
+        "tag--social-media-marketing-agency-in-noida.icon.c6377163",
+        "terms-of-service.icon.c6377163",
+        "website-development.icon.c6377163",
+        "whisky-packging-design.icon.c6377163",
+        "work.icon.c6377163",
+        "2026--09.icon.218fda21",
+        "2026--09--25.icon.218fda21",
+        "2026--12.icon.218fda21",
+        "2026--12--12.icon.218fda21",
+        "about.icon.218fda21",
+        "author--elivatr.icon.218fda21",
+        "author--thegauravpy.icon.218fda21",
+        "blog.icon.218fda21",
+        "blum-ice-cream.icon.218fda21",
+        "brand-identity.icon.218fda21",
+        "career.icon.218fda21",
+        "case-studies.icon.218fda21",
+        "category--social-media-marketing.icon.218fda21",
+        "chandigarh-sweets-packging-design.icon.218fda21",
+        "contact.icon.218fda21",
+        "fineart-packaging-design.icon.218fda21",
+        "google-meta-ads.icon.218fda21",
+        "home.icon.218fda21",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.icon.218fda21",
+        "nasha-nawab-whisky-packging-design.icon.218fda21",
+        "packaging-design.icon.218fda21",
+        "portfolio-item--about-intraglobe.icon.218fda21",
+        "privacy-policy.icon.218fda21",
+        "saldah-ad-whisky-packaging.icon.218fda21",
+        "saldah-whisky-packging-design.icon.218fda21",
+        "seo.icon.218fda21",
+        "social-media-marketing.icon.218fda21",
+        "social-media-marketing-agency-in-noida-2.icon.218fda21",
+        "tag--social-media-marketing.icon.218fda21",
+        "tag--social-media-marketing-agency-in-noida.icon.218fda21",
+        "terms-of-service.icon.218fda21",
+        "website-development.icon.218fda21",
+        "whisky-packging-design.icon.218fda21",
+        "work.icon.218fda21"
+      ],
+      "kind": "icon",
+      "originalPath": "content/source/assets-original/2024-03-cropped-Elivatr-Logo-Black-3.png",
+      "width": 512,
+      "height": 512,
+      "publicPath": "/media/source/2024-03-cropped-Elivatr-Logo-Black-3.webp"
+    },
+    {
+      "id": "asset-1232eabb6c",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 199380,
+      "sha256": "1232eabb6c9c598efc95da14df669b5e736d9f6997056134b05ce31225d61c28",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "2026--12.image.5764654f",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.5764654f",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.ac5c5460",
+        "2026--12.image.b68def25",
+        "2026--12--12.image.b68def25",
+        "author--elivatr.image.b68def25",
+        "blog.image.cfb6955c",
+        "category--social-media-marketing.image.63119678",
+        "home.image.26f0eca0",
+        "tag--social-media-marketing-agency-in-noida.image.b68def25",
+        "2026--12--12.image.5764654f",
+        "author--elivatr.image.5764654f",
+        "category--social-media-marketing.image.5764654f",
+        "tag--social-media-marketing-agency-in-noida.image.5764654f",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.social-image.5aca2265",
+        "post:how-to-choose-the-right-social-media-marketing-agency-in-noida:featured",
+        "post:how-to-choose-the-right-social-media-marketing-agency-in-noida:inline:0"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+      "width": 1600,
+      "height": 975,
+      "publicPath": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.webp"
+    },
+    {
+      "id": "asset-1806607e3b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/aaron-burden-25846-unsplash.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/aaron-burden-25846-unsplash.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 119505,
+      "sha256": "1806607e3b3af72e8be3570b5e635fd31df8b179139e8adc72afae04df7ecde6",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-aaron-burden-25846-unsplash.webp",
+          "width": 1200,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-aaron-burden-25846-unsplash-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.7a3214c7",
+        "about.image.37bfe75c",
+        "about.image.ac3a67f4"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-aaron-burden-25846-unsplash.jpg",
+      "width": 1200,
+      "height": 850,
+      "publicPath": "/media/source/2025-07-aaron-burden-25846-unsplash.webp"
+    },
+    {
+      "id": "asset-0c65096ea8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/caroline-grondin-95056-unsplash.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/caroline-grondin-95056-unsplash.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 654483,
+      "sha256": "0c65096ea86536e02b31cfacb83f3ac83b63f92a84e85077a9a707e8f02e5fea",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-caroline-grondin-95056-unsplash.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-caroline-grondin-95056-unsplash-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-caroline-grondin-95056-unsplash-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.6d589e93",
+        "about.social-image.eef8838d",
+        "about.image.88999c3b"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-caroline-grondin-95056-unsplash.jpg",
+      "width": 1600,
+      "height": 1200,
+      "publicPath": "/media/source/2025-07-caroline-grondin-95056-unsplash.webp"
+    },
+    {
+      "id": "asset-01d5649dc1",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/zz-newsletter-2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/zz-newsletter-2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 569491,
+      "sha256": "01d5649dc181dc707072ab6c59899e80a296c815fa7bff0bab65391c0abb6f83",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-zz-newsletter-2.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-zz-newsletter-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-zz-newsletter-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.75676729",
+        "about.image.e48f3a7f"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-zz-newsletter-2.jpg",
+      "width": 1600,
+      "height": 1099,
+      "publicPath": "/media/source/2025-07-zz-newsletter-2.webp"
+    },
+    {
+      "id": "asset-3d8bedd874",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/ricardo-gomez-angel-223077-unsplash.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/ricardo-gomez-angel-223077-unsplash.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 303397,
+      "sha256": "3d8bedd8748993cfd43ed4902cf211b98acf2713f4fa91d2d0c4111c69a7c45b",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.214cfe63",
+        "about.image.46bb8636"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-ricardo-gomez-angel-223077-unsplash.jpg",
+      "width": 1600,
+      "height": 1523,
+      "publicPath": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash.webp"
+    },
+    {
+      "id": "asset-7d39816369",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Jaidev.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Jaidev.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 14447,
+      "sha256": "7d39816369e6daa86b54e3aedd6e83cb7b764d71888e1a705db5f05bb200f175",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.c245b5e2",
+        "about.image.a4692271",
+        "about.image.7159522b",
+        "home.image.139bf7ca",
+        "home.image.51a966ae",
+        "home.image.ae490053"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Jaidev.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Jaidev.webp"
+    },
+    {
+      "id": "asset-140e983cc1",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Default-profile.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Default-profile.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 2218,
+      "sha256": "140e983cc1c6c8d27bd0005fd5365f34ac85c2793cb8416cdde863304a58e80b",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.951b03a9",
+        "about.image.7b97383e",
+        "about.image.70bcc503",
+        "about.image.be1e8cfd",
+        "about.image.6f67e3b9",
+        "about.image.26ce5b6b",
+        "about.image.efc380d0",
+        "about.image.831ae0df",
+        "about.image.412ed892",
+        "about.image.a1980c77",
+        "about.image.aa5ee773",
+        "home.image.ee5a9b2f",
+        "home.image.cb111585",
+        "home.image.2b845de4",
+        "home.image.747d4115",
+        "home.image.d130f677",
+        "home.image.eebf511d",
+        "home.image.dcbe9b0d",
+        "home.image.2bf3ede2",
+        "home.image.7e2787d1",
+        "home.image.2d9b8d71",
+        "home.image.9fe70a66"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Default-profile.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Default-profile.webp"
+    },
+    {
+      "id": "asset-a4f5637b87",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Shruti-Negi.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Shruti-Negi.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 5272,
+      "sha256": "a4f5637b87d9131f397251681568dacc50d90bebc21611f41fe689aa99a6cc94",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Shruti-Negi.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.8b18abf9",
+        "about.image.2dbc3ee5",
+        "home.image.c30396fb",
+        "home.image.98d0f6f6"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Shruti-Negi.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Shruti-Negi.webp"
+    },
+    {
+      "id": "asset-cbfd02d9d8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Aman.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Aman.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 12725,
+      "sha256": "cbfd02d9d878a36cffd2e2ea6f224a0213de83bcee47f878f0b3897b9c64a72b",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Aman.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.cc0ba23d",
+        "about.image.ca76300c",
+        "home.image.2b96a3da",
+        "home.image.a28ac9a9"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Aman.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Aman.webp"
+    },
+    {
+      "id": "asset-e1618ec46e",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Amit.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Amit.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 9677,
+      "sha256": "e1618ec46e22bcb1f515a3f405127c467073e07dbd266c890b2a68f02f70bf2a",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Amit.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.72541b63",
+        "about.image.76f9f417",
+        "home.image.7bf2b633",
+        "home.image.03948250"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Amit.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Amit.webp"
+    },
+    {
+      "id": "asset-7f6db38df1",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Rome-mele.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Rome-mele.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 7734,
+      "sha256": "7f6db38df1d8830837affc69e55d44189b9401ecc65e8fae07b408bd3c64b2ce",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Rome-mele.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.d7ab69c9",
+        "about.image.fc6926cf",
+        "home.image.d582fe65",
+        "home.image.ef4a9b34"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Rome-mele.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Rome-mele.webp"
+    },
+    {
+      "id": "asset-a27e44e03c",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Bilal.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Bilal.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 6207,
+      "sha256": "a27e44e03c16de5fb720c01053b3feb948d8d6811aaf45bfa7104f61de33aa9e",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Bilal.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.74305912",
+        "about.image.65bb6e02",
+        "home.image.c13e3eb7",
+        "home.image.a935a7a9"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Bilal.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Bilal.webp"
+    },
+    {
+      "id": "asset-df433cb7ea",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Kaushal.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Kaushal.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 6370,
+      "sha256": "df433cb7eab3f1ad79f2cb9d665bbb5f1ff15ffeb452079c86d75e15434bfbd3",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Kaushal.webp",
+          "width": 200,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.image.34bd1bab",
+        "about.image.986fcef3",
+        "home.image.fed0612d",
+        "home.image.11818d36"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Kaushal.jpg",
+      "width": 200,
+      "height": 200,
+      "publicPath": "/media/source/2025-08-Kaushal.webp"
+    },
+    {
+      "id": "asset-e0c71f2ab4",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/06/robin-spielmann-591331-unsplash.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/06/robin-spielmann-591331-unsplash.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 140404,
+      "sha256": "e0c71f2ab40ed557504de32a5705abb8e8c827a7d37366f04f390395ae194183",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-06-robin-spielmann-591331-unsplash.webp",
+          "width": 1000,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-06-robin-spielmann-591331-unsplash-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "about.background-image.07514145",
+        "home.background-image.da14ab9b"
+      ],
+      "kind": "background",
+      "originalPath": "content/source/assets-original/2025-06-robin-spielmann-591331-unsplash.jpg",
+      "width": 1000,
+      "height": 1000,
+      "publicPath": "/media/source/2025-06-robin-spielmann-591331-unsplash.webp"
+    },
+    {
+      "id": "asset-5978823628",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/02/Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/02/Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.png",
+        "https://elivatr.com/wp-content/uploads/2026/02/Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.png"
+      ],
+      "mime": "image/png",
+      "bytes": 2011357,
+      "sha256": "59788236286bcff31bd2dda08ee61b0664b52dc5b5d6b22da493e37458c4d8ae",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "blum-ice-cream.image.130eb2eb",
+        "blum-ice-cream.social-image.2648c52e"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.png",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2026-02-Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India.webp"
+    },
+    {
+      "id": "asset-49593c25f5",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/02/Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/02/Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.png",
+        "https://elivatr.com/wp-content/uploads/2026/02/Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.png"
+      ],
+      "mime": "image/png",
+      "bytes": 2345297,
+      "sha256": "49593c25f5cea3150b2d9ff4810f467021fe722994fbdbf6b34f5713212169bd",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "blum-ice-cream.image.d3a04673",
+        "home.image.a5a2379b",
+        "work.image.7aef59b1"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.png",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.webp"
+    },
+    {
+      "id": "asset-0297e619c7",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/02/Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.png",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/02/Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.png"
+      ],
+      "mime": "image/png",
+      "bytes": 2655638,
+      "sha256": "0297e619c738bac9f82f9f49b7725a53e7abdd0ceeb960a3f6cae5b97eb2d938",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+          "width": 1536,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "blum-ice-cream.image.ecf70681"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.png",
+      "width": 1536,
+      "height": 1024,
+      "publicPath": "/media/source/2026-02-Blum_chocolate_Ice_cream_Packaging_Design_company_in_delhincr_India.webp"
+    },
+    {
+      "id": "asset-377cf6a7e0",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/services1.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/services1.jpg",
+        "https://elivatr.com/wp-content/uploads/2024/03/services1.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 49653,
+      "sha256": "377cf6a7e09b1736c4ab3f1ccf208fccb8125d3e2128e262851262ce6e327ddc",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-services1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-services1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-services1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "brand-identity.image.bb399ee0",
+        "brand-identity.image.a5d292c6",
+        "brand-identity.image.a9402a80",
+        "brand-identity.image.6156e69e",
+        "brand-identity.image.770e2fbc",
+        "brand-identity.image.d00454b9",
+        "brand-identity.image.62569306",
+        "google-meta-ads.image.95ef8811",
+        "google-meta-ads.image.20d23f83",
+        "google-meta-ads.image.372617b4",
+        "google-meta-ads.image.49f3e20a",
+        "google-meta-ads.image.e7716186",
+        "google-meta-ads.image.9408d59c",
+        "google-meta-ads.image.cbdb7b54",
+        "packaging-design.image.7e1d0c35",
+        "packaging-design.image.308905ec",
+        "packaging-design.image.0b8db00d",
+        "packaging-design.image.6156e69e",
+        "packaging-design.image.580e53a1",
+        "packaging-design.image.c74d9d46",
+        "packaging-design.image.3994bb75",
+        "seo.image.95ef8811",
+        "seo.image.20d23f83",
+        "seo.image.df89a1b7",
+        "seo.image.0b4a595f",
+        "seo.image.7739a12c",
+        "seo.image.3661e88f",
+        "seo.image.07cf1e6f",
+        "social-media-marketing.image.be90723f",
+        "social-media-marketing.image.9ca953b8",
+        "social-media-marketing.image.6156e69e",
+        "social-media-marketing.image.b7294f86",
+        "social-media-marketing.image.881f0834",
+        "website-development.image.e137d2c9",
+        "website-development.image.7aebce69",
+        "website-development.image.330931fd",
+        "website-development.image.13d5c425",
+        "website-development.image.4a085d2c",
+        "website-development.image.2cbc58af",
+        "website-development.image.bbfeae1e",
+        "brand-identity.image.f10c94a5",
+        "brand-identity.image.9c24af8e",
+        "brand-identity.image.4932d4da",
+        "brand-identity.image.4a085d2c",
+        "brand-identity.image.c74d9d46",
+        "brand-identity.image.ca1e9a02",
+        "google-meta-ads.image.3cebb5a1",
+        "google-meta-ads.image.13714bd3",
+        "google-meta-ads.image.0c7a9366",
+        "google-meta-ads.image.ec964eb8",
+        "google-meta-ads.image.454973a3",
+        "packaging-design.image.79ad9ad4",
+        "packaging-design.image.5c31ade5",
+        "packaging-design.image.13f66c00",
+        "packaging-design.image.94d8ef1e",
+        "packaging-design.image.f2dc7ac0",
+        "packaging-design.image.efa80364",
+        "seo.image.facc2d57",
+        "seo.image.17408d0b",
+        "seo.image.e7db1417",
+        "seo.image.7f481ee3",
+        "seo.image.3c85be07",
+        "seo.image.bc863fbf",
+        "social-media-marketing.image.8dde1099",
+        "social-media-marketing.image.5f08f014",
+        "social-media-marketing.image.8b5b82b8",
+        "website-development.image.68d27579",
+        "website-development.image.9cb7c4b0",
+        "website-development.image.8ac3e448",
+        "website-development.image.7141ba41",
+        "website-development.image.cdb268cb",
+        "website-development.image.25aac461"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-services1.jpg",
+      "width": 1600,
+      "height": 490,
+      "publicPath": "/media/source/2024-03-services1.webp"
+    },
+    {
+      "id": "asset-9a0ddb1c58",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+        "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+        "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 39365,
+      "sha256": "9a0ddb1c58b0731b74fc82763a70bf30833df05545c12368ea1072fd0feb3bb9",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-services2.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-services2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-services2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "brand-identity.image.e1740f70",
+        "brand-identity.image.4e82e348",
+        "brand-identity.image.6888db0c",
+        "brand-identity.image.cbaea2e5",
+        "brand-identity.image.e72139df",
+        "brand-identity.image.353a3efe",
+        "google-meta-ads.image.8cea8e66",
+        "google-meta-ads.image.4dc53ab6",
+        "google-meta-ads.image.b1b50250",
+        "google-meta-ads.image.e20d3643",
+        "google-meta-ads.image.82d31c94",
+        "google-meta-ads.image.1826381b",
+        "packaging-design.image.7aa27b3d",
+        "packaging-design.image.75fe9fc3",
+        "packaging-design.image.6888db0c",
+        "packaging-design.image.5bda7190",
+        "packaging-design.image.23439880",
+        "packaging-design.image.c66c5ff1",
+        "seo.image.8cea8e66",
+        "seo.image.64b49b48",
+        "seo.image.e3036fcd",
+        "seo.image.3b48d7d8",
+        "seo.image.39b498fa",
+        "seo.image.b9760721",
+        "social-media-marketing.image.50978c5e",
+        "social-media-marketing.image.6888db0c",
+        "social-media-marketing.image.463490ba",
+        "social-media-marketing.image.eb196b11",
+        "website-development.image.57357aa1",
+        "website-development.image.31ccc9b8",
+        "website-development.image.b24dfdcf",
+        "website-development.image.77479ae2",
+        "website-development.image.e56e10ad",
+        "website-development.image.8730ad20",
+        "brand-identity.social-image.8a267c8a",
+        "google-meta-ads.social-image.8a267c8a",
+        "packaging-design.social-image.8a267c8a",
+        "seo.social-image.8a267c8a",
+        "social-media-marketing.social-image.8a267c8a",
+        "website-development.social-image.8a267c8a",
+        "brand-identity.image.87ee4137",
+        "brand-identity.image.a7f1e2b0",
+        "brand-identity.image.24cae235",
+        "brand-identity.image.77479ae2",
+        "brand-identity.image.23439880",
+        "brand-identity.image.36722ab2",
+        "google-meta-ads.image.a10beedd",
+        "google-meta-ads.image.72c61234",
+        "google-meta-ads.image.0de9ef64",
+        "google-meta-ads.image.02028cd3",
+        "google-meta-ads.image.ef38dd55",
+        "packaging-design.image.d80c823c",
+        "packaging-design.image.6ba88976",
+        "packaging-design.image.2084946b",
+        "packaging-design.image.7223fa99",
+        "packaging-design.image.d38a3cf3",
+        "packaging-design.image.b98260c3",
+        "seo.image.54c88636",
+        "seo.image.c60f880a",
+        "seo.image.546125c3",
+        "seo.image.96523175",
+        "seo.image.c2f4813f",
+        "seo.image.22bf3424",
+        "social-media-marketing.image.c6ed74b7",
+        "social-media-marketing.image.d299903c",
+        "social-media-marketing.image.609a5fce",
+        "website-development.image.917472c9",
+        "website-development.image.ca63c1db",
+        "website-development.image.a8166f45",
+        "website-development.image.0996312a",
+        "website-development.image.671085da",
+        "website-development.image.6065bfbc"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-services2.jpg",
+      "width": 1600,
+      "height": 490,
+      "publicPath": "/media/source/2024-03-services2.webp"
+    },
+    {
+      "id": "asset-a4b278a662",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/titlebar-img1.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/titlebar-img1.jpg",
+        "https://elivatr.com/wp-content/uploads/2024/03/titlebar-img1.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 93439,
+      "sha256": "a4b278a6621847f9726f049daf7fb9c7f52d24dd4a0a26870c2f4a63ab0bb5fc",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-titlebar-img1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-titlebar-img1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-titlebar-img1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "career.image.312117d9",
+        "contact.image.312117d9",
+        "career.social-image.819052d3",
+        "contact.social-image.819052d3"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-titlebar-img1.jpg",
+      "width": 1600,
+      "height": 411,
+      "publicPath": "/media/source/2024-03-titlebar-img1.webp"
+    },
+    {
+      "id": "asset-71733eeeaa",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/elementor/thumbs/zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/elementor/thumbs/zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 109638,
+      "sha256": "71733eeeaa0372aa00b3d2b16768b69869e829e094e0dd9ef3360a3ee08975d9",
+      "derivatives": [
+        {
+          "path": "/media/source/elementor-thumbs-zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.webp",
+          "width": 700,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "case-studies.image.10a0f122",
+        "case-studies.social-image.5a8a45c3"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/elementor-thumbs-zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.jpg",
+      "width": 700,
+      "height": 500,
+      "publicPath": "/media/source/elementor-thumbs-zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.webp"
+    },
+    {
+      "id": "asset-440f51c25c",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/elementor/thumbs/imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/elementor/thumbs/imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 53847,
+      "sha256": "440f51c25cdc772561291dd08fd6513b35b6ad6dc11a0e3cedd385dc6639cc17",
+      "derivatives": [
+        {
+          "path": "/media/source/elementor-thumbs-imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.webp",
+          "width": 700,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "case-studies.image.d435d99c"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/elementor-thumbs-imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.jpg",
+      "width": 700,
+      "height": 500,
+      "publicPath": "/media/source/elementor-thumbs-imagebox4-r7q9zuz64mmnex3b89osxcala358s1f0iymucap408.webp"
+    },
+    {
+      "id": "asset-65f74b7383",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-1.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-1.jpg",
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-1.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 49109,
+      "sha256": "65f74b73834028dee03142cea89458752ae2f1ad4d03c2aeee481a70b464be69",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "case-studies.background-image.c3e12f06",
+        "portfolio-item--about-intraglobe.image.9e7d17fe"
+      ],
+      "kind": "background",
+      "originalPath": "content/source/assets-original/2024-03-Slide-1.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-1.webp"
+    },
+    {
+      "id": "asset-93d7839dc2",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/edgar-chaparro-1056818-unsplash.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/edgar-chaparro-1056818-unsplash.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 59482,
+      "sha256": "93d7839dc2d9034fbf9db7a44bc8bed7d93338bee3bde64c5f7087358d1095c2",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-edgar-chaparro-1056818-unsplash.webp",
+          "width": 1200,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-edgar-chaparro-1056818-unsplash-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "case-studies.background-image.12bcac18"
+      ],
+      "kind": "background",
+      "originalPath": "content/source/assets-original/2025-07-edgar-chaparro-1056818-unsplash.jpg",
+      "width": 1200,
+      "height": 1200,
+      "publicPath": "/media/source/2025-07-edgar-chaparro-1056818-unsplash.webp"
+    },
+    {
+      "id": "asset-dcd3b3e399",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/Chandigarh-Sweets.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/Chandigarh-Sweets.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Chandigarh-Sweets.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Chandigarh-Sweets.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 122132,
+      "sha256": "dcd3b3e3999a4cb8f0a21e14d5cadff28dc24a1eacc6c971a1954bea9976e212",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-Chandigarh-Sweets.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Chandigarh-Sweets-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Chandigarh-Sweets-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "chandigarh-sweets-packging-design.image.48c3d007",
+        "home.image.18aa4d1d",
+        "home.image.43cc4488",
+        "chandigarh-sweets-packging-design.social-image.86285029",
+        "work.image.6b12625e"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-Chandigarh-Sweets.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-07-Chandigarh-Sweets.webp"
+    },
+    {
+      "id": "asset-c67657e45b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Chandigarh-Sweets-2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Chandigarh-Sweets-2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 101088,
+      "sha256": "c67657e45b31f5f9d44d607409e33a96c5df7c455a20c512eb22228aa0eb8d0b",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-2.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "chandigarh-sweets-packging-design.image.e021e172"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Chandigarh-Sweets-2.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Chandigarh-Sweets-2.webp"
+    },
+    {
+      "id": "asset-ab2cf92a54",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Chandigarh-Sweets-3.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Chandigarh-Sweets-3.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 95004,
+      "sha256": "ab2cf92a54f06569d225afbdd072b6be6d8c3e0363538bc75e3447506a0b787e",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-3.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-3-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Chandigarh-Sweets-3-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "chandigarh-sweets-packging-design.image.278849a7"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Chandigarh-Sweets-3.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Chandigarh-Sweets-3.webp"
+    },
+    {
+      "id": "asset-be8ee64648",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 114422,
+      "sha256": "be8ee64648bf513ebd2d67666d924c58f6efc28d0b502dbba86face0d03f36e2",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-Fineart.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Fineart-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Fineart-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "fineart-packaging-design.image.dcd869ac",
+        "home.image.ea42dc1c",
+        "home.image.e35f825f",
+        "home.image.323b6375",
+        "fineart-packaging-design.social-image.e4ad3f87",
+        "home.image.9e8b7811",
+        "work.image.32010982"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-Fineart.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-07-Fineart.webp"
+    },
+    {
+      "id": "asset-930dab4fe4",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Fineart-2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Fineart-2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 117685,
+      "sha256": "930dab4fe47baf1d8985f210a11fd1cc017140ff2aabc289c4e5332ae710bf29",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Fineart-2.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "fineart-packaging-design.image.bf441147"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Fineart-2.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Fineart-2.webp"
+    },
+    {
+      "id": "asset-55c08f5c6c",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Fineart-3.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Fineart-3.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 176650,
+      "sha256": "55c08f5c6c5c533bc6d25383fd2d5deea5f5064666299aae7f1c415592734062",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Fineart-3.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-3-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-3-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "fineart-packaging-design.image.1d940809"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Fineart-3.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Fineart-3.webp"
+    },
+    {
+      "id": "asset-1ec6e2eb58",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Fineart-4.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Fineart-4.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 188340,
+      "sha256": "1ec6e2eb58bcf4e834cbd2bb35d4ecaebb1711f6531dd9f31ad1b907e700486d",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Fineart-4.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-4-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Fineart-4-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "fineart-packaging-design.image.4503e77e",
+        "home.image.71d6ef9f",
+        "home.image.bbb21622"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Fineart-4.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Fineart-4.webp"
+    },
+    {
+      "id": "asset-4729c94040",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 113678,
+      "sha256": "4729c94040532d042b93dc9570d9d065c6227f87d417d4f88eaee1136810d779",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Nasha-Nawab.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Nasha-Nawab-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Nasha-Nawab-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.62bdb4cd",
+        "nasha-nawab-whisky-packging-design.image.187606ca",
+        "home.social-image.e889c4dd",
+        "home.image.534dbac3"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Nasha-Nawab.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Nasha-Nawab.webp"
+    },
+    {
+      "id": "asset-325dac5428",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 151144,
+      "sha256": "325dac5428bfc582a54078014b7f91ae4ff8286cd51c2f7d39b971272f9380d9",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.bac49ad4",
+        "home.image.1177e25c",
+        "whisky-packging-design.image.cb1f88ef",
+        "home.image.814a4b95",
+        "whisky-packging-design.social-image.27547715",
+        "work.image.337ab1fa"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp"
+    },
+    {
+      "id": "asset-0695052517",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 94519,
+      "sha256": "0695052517ddb74d21c062529db35aca5028c75d25be4bd322fe75dc0d175216",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Saldah-AD-1.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.b0363d15",
+        "saldah-ad-whisky-packaging.image.a5a8690d",
+        "saldah-whisky-packging-design.image.a5a8690d",
+        "saldah-ad-whisky-packaging.social-image.bcbd6d65",
+        "saldah-whisky-packging-design.social-image.bcbd6d65"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Saldah-AD-1.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Saldah-AD-1.webp"
+    },
+    {
+      "id": "asset-677a07f485",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/greentek-elivatr-creative-agency-noida.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/greentek-elivatr-creative-agency-noida.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 6990,
+      "sha256": "677a07f4854e7bb82ade1e694f4578de112216a37e53a0aedbb34d5abf76cf4e",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-greentek-elivatr-creative-agency-noida.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.056e57b4",
+        "home.image.a3d95cbd",
+        "home.image.7b6d413c"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-greentek-elivatr-creative-agency-noida.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-greentek-elivatr-creative-agency-noida.webp"
+    },
+    {
+      "id": "asset-ae540febc8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/best-branding-agency-delhi-ncr-security-manpower-solutions.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2050,
+      "sha256": "ae540febc8e0f583457bf5b280fbcebc74c2267fda69c1766f84b1c3f4f93bcf",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.06623aac",
+        "home.image.445601af",
+        "home.image.dbb95ed0"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp"
+    },
+    {
+      "id": "asset-b3c5627c3e",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/careyray-marketing-agency-noida-elivatr-creative-agency.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 3340,
+      "sha256": "b3c5627c3eff8d1721d34767e206feb53174d40609d1b3882c27239e6676997e",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.57dea54e",
+        "home.image.3bdd64f0",
+        "home.image.1e6ae30f"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp"
+    },
+    {
+      "id": "asset-32120c9aba",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/best-design-agency-elivatr-creative-agency.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/best-design-agency-elivatr-creative-agency.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2320,
+      "sha256": "32120c9aba7d37273400ec562929e6de2e87aca3db84fdd9e4ce658126cfd098",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-best-design-agency-elivatr-creative-agency.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.19920ddb",
+        "home.image.cddb59a8",
+        "home.image.3cf3709d"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-best-design-agency-elivatr-creative-agency.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-best-design-agency-elivatr-creative-agency.webp"
+    },
+    {
+      "id": "asset-ce2f4c4513",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/best-branding-agencyford2c-brands-elivatr-creative-agency.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2028,
+      "sha256": "ce2f4c451363d5128afe679246220b20cabf1ee4fb1254403a883c0bb6396044",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.2b75f719",
+        "home.image.4bb0e60f",
+        "home.image.a2fe3163"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp"
+    },
+    {
+      "id": "asset-e7131a3998",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/Best-branding-agency-for-startups-in-Noida-elivatr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 4428,
+      "sha256": "e7131a3998ae3b66e8897d6e42fe1795b92171df376be18bcf5bf08353f081fd",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.397e1720",
+        "home.image.0ecd7ce1",
+        "home.image.a449db98"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp"
+    },
+    {
+      "id": "asset-913f906106",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/Best-graphic-design-agency-in-Noida-elivatr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/Best-graphic-design-agency-in-Noida-elivatr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2140,
+      "sha256": "913f90610621df4e2b154f3805cbaec7b0e963e4bf04a2894f6502e399f499f1",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.de350c0d",
+        "home.image.48265866",
+        "home.image.96d11a19"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp"
+    },
+    {
+      "id": "asset-6a9d540c3b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/Top-graphic-design-company-in-Delhi-NCR-elivatr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/Top-graphic-design-company-in-Delhi-NCR-elivatr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 7736,
+      "sha256": "6a9d540c3b7bc773ba164301096a2a25dc603904e7a87ec319c5633deb8d1721",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-Top-graphic-design-company-in-Delhi-NCR-elivatr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.7ab1c454",
+        "home.image.9a8211fa"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-Top-graphic-design-company-in-Delhi-NCR-elivatr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-Top-graphic-design-company-in-Delhi-NCR-elivatr.webp"
+    },
+    {
+      "id": "asset-26ba00b1c2",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/sfk-corporate-branding-agency-noida-elivatr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/sfk-corporate-branding-agency-noida-elivatr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1998,
+      "sha256": "26ba00b1c256a7ff597dbef4748ee220656480e9ebe014c530058d192b080c38",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-sfk-corporate-branding-agency-noida-elivatr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.8ab282ab",
+        "home.image.657c8234"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-sfk-corporate-branding-agency-noida-elivatr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-sfk-corporate-branding-agency-noida-elivatr.webp"
+    },
+    {
+      "id": "asset-a9230a522b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/motorie-elivatr-social-media-marketing-agency-noida.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/motorie-elivatr-social-media-marketing-agency-noida.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 6822,
+      "sha256": "a9230a522ba2c938f23d782b7f8d8a32682d6e97ca3ec8b7ab532c6bb9f2e505",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-motorie-elivatr-social-media-marketing-agency-noida.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.1360430b",
+        "home.image.a53a6fc6"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-motorie-elivatr-social-media-marketing-agency-noida.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-motorie-elivatr-social-media-marketing-agency-noida.webp"
+    },
+    {
+      "id": "asset-4647be22de",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/nirala-world-branding-design-agency-elivatr-noida.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/nirala-world-branding-design-agency-elivatr-noida.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 3724,
+      "sha256": "4647be22deedd1d8f0de8fba00aee0a9948d918829c1ff22f60e9748eff21f94",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-nirala-world-branding-design-agency-elivatr-noida.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.69ed18cf",
+        "home.image.d62e506c"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-nirala-world-branding-design-agency-elivatr-noida.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-nirala-world-branding-design-agency-elivatr-noida.webp"
+    },
+    {
+      "id": "asset-8b6a058dc8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1086,
+      "sha256": "8b6a058dc8011e91a08d214cd4a86ab0203e1b6c7d1a2971ee1ba87e2094ca5a",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.db6abbf0",
+        "home.image.15a64cb9"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp"
+    },
+    {
+      "id": "asset-6d363a7caa",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1984,
+      "sha256": "6d363a7caa6ca5bfe562d1c8f8ccecab5947b6b61d2e883bbd98bc81326a320d",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.d08f0113",
+        "home.image.69d47a6b"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp"
+    },
+    {
+      "id": "asset-9dc6a2291f",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-website-development.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-website-development.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1630,
+      "sha256": "9dc6a2291fbd29fb63a0408e5eb18e03feee7e75a000a1526fd643d49e7d86be",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-website-development.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.e15b1a03",
+        "home.image.97959a8d"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-elivatr-creative-agency-noida-website-development.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-elivatr-creative-agency-noida-website-development.webp"
+    },
+    {
+      "id": "asset-afd8ff8692",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-delhi-ncr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-delhi-ncr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2812,
+      "sha256": "afd8ff86929300ae9e019f5962a6f8b2993da99e4f8f4e82c75d9daea9aad324",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-delhi-ncr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.63340c60",
+        "home.image.42ffa41b"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-elivatr-creative-agency-noida-delhi-ncr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-elivatr-creative-agency-noida-delhi-ncr.webp"
+    },
+    {
+      "id": "asset-cf3864e202",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1864,
+      "sha256": "cf3864e202ac98ab64dea63b65bc4528c299a4362d30637ad15ed7f015a4c76e",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.47a3576a",
+        "home.image.f0936b00"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp"
+    },
+    {
+      "id": "asset-f29d7c8578",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-best-design-agency-noida.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency-best-design-agency-noida.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 1744,
+      "sha256": "f29d7c8578f22e57e5ef177a48f9ee55bdd6d1e77a05f4c844e2b7631636226a",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-elivatr-creative-agency-best-design-agency-noida.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.bdbd2104",
+        "home.image.826ad54d"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-elivatr-creative-agency-best-design-agency-noida.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-elivatr-creative-agency-best-design-agency-noida.webp"
+    },
+    {
+      "id": "asset-ec396c6557",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 2218,
+      "sha256": "ec396c655781bc5a083782ae3984212b8b4a80e26e6ffd01060a9608f168a8a7",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.9e57ca0d",
+        "home.image.47829ee7"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp"
+    },
+    {
+      "id": "asset-f8f1fbfb16",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency.webp",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/04/elivatr-creative-agency.webp"
+      ],
+      "mime": "image/webp",
+      "bytes": 3106,
+      "sha256": "f8f1fbfb16cd872ff2ffb0f92e29ad733dbe07e5769bea0e5efc06c621b283a8",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-04-elivatr-creative-agency.webp",
+          "width": 350,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.310ad3bb",
+        "home.image.f5be82c4"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-04-elivatr-creative-agency.webp",
+      "width": 350,
+      "height": 150,
+      "publicPath": "/media/source/2025-04-elivatr-creative-agency.webp"
+    },
+    {
+      "id": "asset-b7feba063e",
+      "sourceUrl": "https://elivatr.com/wp-content/plugins/visual-portfolio/assets/images/logo-dark.svg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/plugins/visual-portfolio/assets/images/logo-dark.svg"
+      ],
+      "mime": "image/svg+xml",
+      "bytes": 661,
+      "sha256": "b7feba063efcb1f653037e66098c845222ad4bc8e47157bba95ae126d6b66d1c",
+      "derivatives": [],
+      "usedBy": [
+        "home.image.57ae68af",
+        "work.image.d07f63b6"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/wp-content-plugins-visual-portfolio-assets-images-logo-dark.svg",
+      "publicPath": "/media/source/wp-content-plugins-visual-portfolio-assets-images-logo-dark.svg"
+    },
+    {
+      "id": "asset-587d7de12d",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 86736,
+      "sha256": "587d7de12d9dc0b5e5580d380025c9baae892ecb5c5c410973b36126a72e04ff",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Saldah-AD-3.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-3-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-3-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.46c94040",
+        "work.image.4d31e1b2",
+        "saldah-ad-whisky-packaging.image.a4fdc0d5",
+        "saldah-whisky-packging-design.image.a4fdc0d5"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Saldah-AD-3.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Saldah-AD-3.webp"
+    },
+    {
+      "id": "asset-fe7cc3f3b8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/07/Nasha-Nawab-2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/07/Nasha-Nawab-2.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Nasha-Nawab-2.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/07/Nasha-Nawab-2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 100708,
+      "sha256": "fe7cc3f3b85796594ef37f2da73996b450f3abfea51ac17b6b2cf5833c6612ab",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-07-Nasha-Nawab-2.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Nasha-Nawab-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-07-Nasha-Nawab-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "home.image.85c92d78",
+        "work.image.e11e0113",
+        "nasha-nawab-whisky-packging-design.image.84fdf99f",
+        "nasha-nawab-whisky-packging-design.social-image.8760b866"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-07-Nasha-Nawab-2.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-07-Nasha-Nawab-2.webp"
+    },
+    {
+      "id": "asset-eee9c9f61b",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-2-1.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-2-1.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 68213,
+      "sha256": "eee9c9f61bbbf350bbdb62d447d512b48a6f0aa2035d45bd0b761706f872442e",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-2-1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-2-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-2-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.8966b79e"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-2-1.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-2-1.webp"
+    },
+    {
+      "id": "asset-a31b211800",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-3.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-3.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 112124,
+      "sha256": "a31b211800e52a3356c58719b67e0352adac9ecbd0efb458870f3ad248380fbb",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-3.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-3-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-3-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.7cf48504"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-3.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-3.webp"
+    },
+    {
+      "id": "asset-3db0bc49ad",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-4.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-4.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 114622,
+      "sha256": "3db0bc49add9afaf598e63bb22325a3740e591eb1e7b5f5b008139d6442727d0",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-4.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-4-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-4-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.30b647fa"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-4.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-4.webp"
+    },
+    {
+      "id": "asset-a1c6ed32af",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-5.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-5.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 121214,
+      "sha256": "a1c6ed32af7309349b0fe76a35a1ad44a8673ad733fd1ab4070b3dae992ccd43",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-5.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-5-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-5-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.d4cb7220"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-5.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-5.webp"
+    },
+    {
+      "id": "asset-b7a6781c76",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-6.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-6.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 154097,
+      "sha256": "b7a6781c76864136995aca7b3c7d1e2e203a84ccdf65db79c4e5a429d9bb1357",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-6.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-6-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-6-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.75b460ff"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-6.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-6.webp"
+    },
+    {
+      "id": "asset-5ba84f64a4",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-7.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-7.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 89341,
+      "sha256": "5ba84f64a4e2ebd8eafafec2458429deadccc767877974830cd8ecfe254ef342",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-7.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-7-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-7-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.1f018d55"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-7.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-7.webp"
+    },
+    {
+      "id": "asset-52e72cab60",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/Slide-10.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Slide-10.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 288990,
+      "sha256": "52e72cab6008ecb7cb6a4203950fdbaf589c2bde3e298d59795ee32b04d13d41",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-Slide-10.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-10-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-Slide-10-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.2716e550"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-Slide-10.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-Slide-10.webp"
+    },
+    {
+      "id": "asset-3935ebd997",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/13-100.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/13-100.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 182296,
+      "sha256": "3935ebd997e63ce1d9fd0cc5f77d8e7f313a305d967bdb53f2f6ee8f90e91e53",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-13-100.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-13-100-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-13-100-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.image.1dc3a117"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2024-03-13-100.jpg",
+      "width": 1600,
+      "height": 900,
+      "publicPath": "/media/source/2024-03-13-100.webp"
+    },
+    {
+      "id": "asset-ee49428ee9",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 70008,
+      "sha256": "ee49428ee96ac703524be424a7dbbaee230257c097841850537d9a15de3b5f3d",
+      "derivatives": [
+        {
+          "path": "/media/source/2024-03-pf13.webp",
+          "width": 750,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2024-03-pf13-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "portfolio-item--about-intraglobe.social-image.8cf67d37"
+      ],
+      "kind": "social-image",
+      "originalPath": "content/source/assets-original/2024-03-pf13.jpg",
+      "width": 750,
+      "height": 820,
+      "publicPath": "/media/source/2024-03-pf13.webp"
+    },
+    {
+      "id": "asset-ec2f638d7d",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-2.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-2.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 117198,
+      "sha256": "ec2f638d7dfc5674e7642dd30112682d1944a54b98c9c134818c7099c7ab6262",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Saldah-AD-2.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Saldah-AD-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "saldah-ad-whisky-packaging.image.74b3a687",
+        "saldah-whisky-packging-design.image.74b3a687"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Saldah-AD-2.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Saldah-AD-2.webp"
+    },
+    {
+      "id": "asset-a527e1d000",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-2.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-2.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-2.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-2.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 161973,
+      "sha256": "a527e1d0003155f38f067e2e28234522fc2135ce6066893334a87d6f52d6b9a3",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.ded85904",
+        "social-media-marketing.image.15748956",
+        "social-media-marketing.image.9fe1ec68",
+        "social-media-marketing.image.9ba0b88f",
+        "social-media-marketing.image.7ab26327"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp"
+    },
+    {
+      "id": "asset-edaea1e792",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-1.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34-1.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 300075,
+      "sha256": "edaea1e792a6c0f18f4e82b91ec4fb1618c65404aefe12a1ffb3a119e5622bf7",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.a058234b",
+        "social-media-marketing.image.06e9c099",
+        "social-media-marketing.image.2960f31a",
+        "social-media-marketing.image.4e75ef76"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp"
+    },
+    {
+      "id": "asset-88eba893b8",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 184136,
+      "sha256": "88eba893b8d692e9d15d0a10fb30096e12b7d3bf267f5402010520c84acbb4de",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.e4eed8bc",
+        "social-media-marketing.image.00a6b219",
+        "social-media-marketing.image.3d3a186f",
+        "social-media-marketing.image.f471fa48",
+        "social-media-marketing.image.9cfcaa58"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp"
+    },
+    {
+      "id": "asset-2018bf3bac",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-2.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-2.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-2.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-2.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 180577,
+      "sha256": "2018bf3bac918d9cb55865b6659b51bea846f2b2b205b0c1ecb442a030ea0116",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.b7cb1fef",
+        "social-media-marketing.image.a66a13e5",
+        "social-media-marketing.image.9d37cd23",
+        "social-media-marketing.image.57f8b952"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp"
+    },
+    {
+      "id": "asset-8eb595a823",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-1.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-1.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.35-1.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 183192,
+      "sha256": "8eb595a823d7ce6f47502526b468eacc81777a9631d94c6b966c763e9ff772ea",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.baa1d98f",
+        "social-media-marketing.image.0ebbd8ce",
+        "social-media-marketing.image.47a84adb",
+        "social-media-marketing.image.da05cf0a"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp"
+    },
+    {
+      "id": "asset-5600a77874",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-03.57.34.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 192991,
+      "sha256": "5600a7787487988c5940d241e5577c1052a965b678e6734d20f1d63cbe18c1bd",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.827e77ff",
+        "social-media-marketing.image.72d97311",
+        "social-media-marketing.image.a06a28e9",
+        "social-media-marketing.image.d6a8e18e"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp"
+    },
+    {
+      "id": "asset-07cea35179",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-22.02.54.jpeg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-22.02.54.jpeg",
+        "https://elivatr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-22.02.54.jpeg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 192179,
+      "sha256": "07cea3517936a604a2ca400e5540f18404cd4d2832b2700a419ebcf9b53b0822",
+      "derivatives": [
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.webp",
+          "width": 1600,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "social-media-marketing.image.be97bf46",
+        "social-media-marketing.image.2e549506",
+        "social-media-marketing.image.1ba16a00"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.jpeg",
+      "width": 1600,
+      "height": 520,
+      "publicPath": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.webp"
+    },
+    {
+      "id": "asset-f4592dd7c0",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_agency_noida_delhi_ncr.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_agency_noida_delhi_ncr.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 192280,
+      "sha256": "f4592dd7c0fbceb7e3b0a4556827cac183677606ea8dac43ef760a9213673963",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_agency_noida_delhi_ncr.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_agency_noida_delhi_ncr-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_agency_noida_delhi_ncr-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "whisky-packging-design.image.854c828b"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Elivatr_creative_agency_noida_delhi_ncr.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Elivatr_creative_agency_noida_delhi_ncr.webp"
+    },
+    {
+      "id": "asset-cbb0ec5f33",
+      "sourceUrl": "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_noida_delhi_ncr.jpg",
+      "chosenFrom": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_noida_delhi_ncr.jpg"
+      ],
+      "mime": "image/jpeg",
+      "bytes": 203978,
+      "sha256": "cbb0ec5f33c77db555e1ac965101e6aeba38b640c28f1e077bb6bcfbc3bdba5d",
+      "derivatives": [
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_noida_delhi_ncr.webp",
+          "width": 1550,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_noida_delhi_ncr-1280.webp",
+          "width": 1280,
+          "format": "webp"
+        },
+        {
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_noida_delhi_ncr-640.webp",
+          "width": 640,
+          "format": "webp"
+        }
+      ],
+      "usedBy": [
+        "whisky-packging-design.image.8e9c22d0"
+      ],
+      "kind": "img",
+      "originalPath": "content/source/assets-original/2025-08-Elivatr_creative_marketing_agency_noida_delhi_ncr.jpg",
+      "width": 1550,
+      "height": 850,
+      "publicPath": "/media/source/2025-08-Elivatr_creative_marketing_agency_noida_delhi_ncr.webp"
+    }
+  ],
+  "failures": [],
+  "externalNotDownloaded": [
+    {
+      "url": "https://orbius.premiumthemes.in/wp-content/uploads/2024/03/about-author.jpg",
+      "kind": "img",
+      "usedBy": [
+        "2026--09.image.694c785f",
+        "2026--09--25.image.694c785f",
+        "2026--12.image.694c785f",
+        "2026--12--12.image.694c785f",
+        "author--elivatr.image.694c785f",
+        "author--thegauravpy.image.694c785f",
+        "category--social-media-marketing.image.694c785f",
+        "how-to-choose-the-right-social-media-marketing-agency-in-noida.image.694c785f",
+        "social-media-marketing-agency-in-noida-2.image.694c785f",
+        "tag--social-media-marketing.image.694c785f",
+        "tag--social-media-marketing-agency-in-noida.image.694c785f"
+      ]
+    },
+    {
+      "url": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=500&d=mm&r=g",
+      "kind": "social-image",
+      "usedBy": [
+        "author--elivatr.social-image.1a2efbb8"
+      ]
+    },
+    {
+      "url": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=500&d=mm&r=g",
+      "kind": "social-image",
+      "usedBy": [
+        "author--thegauravpy.social-image.248269dd"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7004.607073680169!2d77.37039569357906!3d28.620663500000013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce52c176316cb%3A0x7cd908c370dce2af!2sElivatr%20%E2%80%93%20Branding%20Design%20%26%20Digital%20Marketing%20Agency%20in%20Noida%2C%20Delhi%20NCR!5e0!3m2!1sen!2sin!4v1749707588827!5m2!1sen!2sin",
+      "kind": "embed",
+      "usedBy": [
+        "contact.embed.9fb22b51"
+      ]
+    }
+  ],
+  "oversize": []
+}

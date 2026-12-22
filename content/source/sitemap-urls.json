@@ -1,0 +1,615 @@
+{
+  "fetchedFrom": "https://elivatr.com/sitemap_index.xml",
+  "sitemaps": [
+    "https://elivatr.com/post-sitemap.xml",
+    "https://elivatr.com/page-sitemap.xml",
+    "https://elivatr.com/portfolio-sitemap.xml",
+    "https://elivatr.com/cpt_sections-sitemap.xml",
+    "https://elivatr.com/category-sitemap.xml",
+    "https://elivatr.com/post_tag-sitemap.xml",
+    "https://elivatr.com/portfolio_category-sitemap.xml",
+    "https://elivatr.com/author-sitemap.xml"
+  ],
+  "entries": [
+    {
+      "url": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "type": "post",
+      "lastmod": "2026-09-25T11:59:36+00:00"
+    },
+    {
+      "url": "https://elivatr.com/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "type": "post",
+      "lastmod": "2026-12-12T11:26:04+00:00"
+    },
+    {
+      "url": "https://elivatr.com/",
+      "type": "page",
+      "lastmod": "2026-09-24T10:33:46+00:00"
+    },
+    {
+      "url": "https://elivatr.com/work/",
+      "type": "page",
+      "lastmod": "2025-07-18T12:42:23+00:00"
+    },
+    {
+      "url": "https://elivatr.com/saldah-ad-whisky-packaging/",
+      "type": "page",
+      "lastmod": "2026-02-25T04:21:29+00:00"
+    },
+    {
+      "url": "https://elivatr.com/about/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:07:26+00:00"
+    },
+    {
+      "url": "https://elivatr.com/contact/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:08:20+00:00"
+    },
+    {
+      "url": "https://elivatr.com/career/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:11:38+00:00"
+    },
+    {
+      "url": "https://elivatr.com/brand-identity/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:15:00+00:00"
+    },
+    {
+      "url": "https://elivatr.com/packaging-design/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:18:18+00:00"
+    },
+    {
+      "url": "https://elivatr.com/google-meta-ads/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:19:09+00:00"
+    },
+    {
+      "url": "https://elivatr.com/website-development/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:21:06+00:00"
+    },
+    {
+      "url": "https://elivatr.com/seo/",
+      "type": "page",
+      "lastmod": "2026-04-03T01:21:50+00:00"
+    },
+    {
+      "url": "https://elivatr.com/privacy-policy/",
+      "type": "page",
+      "lastmod": "2026-04-04T03:52:41+00:00"
+    },
+    {
+      "url": "https://elivatr.com/nasha-nawab-whisky-packging-design/",
+      "type": "page",
+      "lastmod": "2026-04-06T08:30:57+00:00"
+    },
+    {
+      "url": "https://elivatr.com/fineart-packaging-design/",
+      "type": "page",
+      "lastmod": "2026-04-06T08:31:55+00:00"
+    },
+    {
+      "url": "https://elivatr.com/chandigarh-sweets-packging-design/",
+      "type": "page",
+      "lastmod": "2026-04-06T08:32:53+00:00"
+    },
+    {
+      "url": "https://elivatr.com/blum-ice-cream/",
+      "type": "page",
+      "lastmod": "2026-04-06T08:33:41+00:00"
+    },
+    {
+      "url": "https://elivatr.com/saldah-whisky-packging-design/",
+      "type": "page",
+      "lastmod": "2026-04-06T08:36:55+00:00"
+    },
+    {
+      "url": "https://elivatr.com/whisky-packging-design/",
+      "type": "page",
+      "lastmod": "2026-04-06T09:01:26+00:00"
+    },
+    {
+      "url": "https://elivatr.com/terms-of-service/",
+      "type": "page",
+      "lastmod": "2026-09-23T09:20:12+00:00"
+    },
+    {
+      "url": "https://elivatr.com/blog/",
+      "type": "page",
+      "lastmod": "2026-09-25T11:56:48+00:00"
+    },
+    {
+      "url": "https://elivatr.com/case-studies/",
+      "type": "page",
+      "lastmod": "2026-09-28T09:21:51+00:00"
+    },
+    {
+      "url": "https://elivatr.com/social-media-marketing/",
+      "type": "page",
+      "lastmod": "2026-11-05T13:08:12+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:12:03+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:12:24+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:12:36+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:12:49+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:13:03+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:13:16+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:13:28+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:13:41+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:13:52+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-3/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:14:03+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/angin-surga-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:14:14+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bakti-murni-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:14:27+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/yoru-hukari-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:14:39+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/blue-horizon-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:14:50+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/budi-makmur-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:01+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/vida-colorida-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:13+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/sole-alegria-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:26+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:37+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:48+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:15:59+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:16:11+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:16:22+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:16:33+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:16:45+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:16:57+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:17:09+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/nova-wade-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:17:22+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-2-2/",
+      "type": "portfolio",
+      "lastmod": "2024-03-28T14:17:34+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-2/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-2/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-2/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/sole-alegria/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/vida-colorida/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/budi-makmur/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/blue-horizon/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/yoru-hukari/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bakti-murni/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/angin-surga/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir/",
+      "type": "portfolio",
+      "lastmod": "2024-08-07T19:35:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo/",
+      "type": "portfolio",
+      "lastmod": "2025-07-03T02:33:36+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:45:27+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/nova-wade/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:45:34+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:45:43+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:45:53+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:45:59+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:46:50+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-16T10:46:56+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/brand-identity/",
+      "type": "portfolio",
+      "lastmod": "2025-07-17T10:47:25+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/brand-identity-2/",
+      "type": "portfolio",
+      "lastmod": "2025-07-17T11:59:07+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/about-intraglobe/",
+      "type": "portfolio",
+      "lastmod": "2026-09-25T06:18:20+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/popup-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:06+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/off-canvas-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:15+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/post-titlebar-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:23+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-about-me-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:31+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-large-company-name-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:47+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-alternate/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:24:54+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/full-screen-menu-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:25:03+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-without-bottom-border-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:25:12+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-all-pages-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:25:29+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-all-pages-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-28T14:26:19+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-transparent-2/",
+      "type": "cpt_sections",
+      "lastmod": "2024-03-29T18:41:27+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/full-screen-menu/",
+      "type": "cpt_sections",
+      "lastmod": "2024-08-07T19:35:53+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-transparent/",
+      "type": "cpt_sections",
+      "lastmod": "2024-08-07T19:35:53+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/popup/",
+      "type": "cpt_sections",
+      "lastmod": "2025-06-12T08:39:50+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/post-titlebar/",
+      "type": "cpt_sections",
+      "lastmod": "2025-06-30T11:14:15+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/landing-header/",
+      "type": "cpt_sections",
+      "lastmod": "2025-07-04T12:10:48+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-about-me/",
+      "type": "cpt_sections",
+      "lastmod": "2025-07-05T16:56:04+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-large-company-name/",
+      "type": "cpt_sections",
+      "lastmod": "2025-08-11T06:32:27+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/off-canvas/",
+      "type": "cpt_sections",
+      "lastmod": "2026-09-23T09:15:31+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-all-pages/",
+      "type": "cpt_sections",
+      "lastmod": "2026-09-24T07:03:05+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-without-bottom-border/",
+      "type": "cpt_sections",
+      "lastmod": "2026-09-25T06:34:32+00:00"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-all-pages/",
+      "type": "cpt_sections",
+      "lastmod": "2026-09-25T06:35:49+00:00"
+    },
+    {
+      "url": "https://elivatr.com/category/social-media-marketing/",
+      "type": "category",
+      "lastmod": "2026-12-12T11:26:04+00:00"
+    },
+    {
+      "url": "https://elivatr.com/tag/social-media-marketing/",
+      "type": "post_tag",
+      "lastmod": "2026-09-25T11:59:36+00:00"
+    },
+    {
+      "url": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "type": "post_tag",
+      "lastmod": "2026-12-12T11:26:04+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/brand-identity/",
+      "type": "portfolio_category",
+      "lastmod": "2026-09-25T06:18:20+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/branding/",
+      "type": "portfolio_category",
+      "lastmod": "2024-03-28T14:16:57+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/creative/",
+      "type": "portfolio_category",
+      "lastmod": "2024-03-28T14:14:03+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/design/",
+      "type": "portfolio_category",
+      "lastmod": "2024-03-28T14:17:22+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/google-meta-ads/",
+      "type": "portfolio_category",
+      "lastmod": "2025-07-16T10:45:43+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/branding-and-packaging-design/",
+      "type": "portfolio_category",
+      "lastmod": "2025-07-16T10:45:34+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/photography/",
+      "type": "portfolio_category",
+      "lastmod": "2024-03-28T14:17:34+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/seo/",
+      "type": "portfolio_category",
+      "lastmod": "2025-07-16T10:46:50+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/social-media-marketing/",
+      "type": "portfolio_category",
+      "lastmod": "2025-07-16T10:45:53+00:00"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/website/",
+      "type": "portfolio_category",
+      "lastmod": "2025-07-16T10:45:59+00:00"
+    },
+    {
+      "url": "https://elivatr.com/author/elivatr/",
+      "type": "author",
+      "lastmod": "2026-12-12T11:24:01+00:00"
+    },
+    {
+      "url": "https://elivatr.com/author/thegauravpy/",
+      "type": "author",
+      "lastmod": "2026-12-12T11:20:51+00:00"
+    },
+    {
+      "url": "https://elivatr.com/author/wordpress/",
+      "type": "author",
+      "lastmod": "2026-09-23T10:37:24+00:00"
+    }
+  ]
+}

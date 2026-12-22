@@ -1,0 +1,180 @@
+{
+  "url": "https://elivatr.com/saldah-ad-whisky-packaging/",
+  "title": "Whisky Packging DesignElivatr",
+  "lang": "en-US",
+  "description": null,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/saldah-ad-whisky-packaging/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Whisky Packging Design",
+    "og:description": "Whisky Label Design and Premium Liquor Packaging For the Saldah After Dark variant, we designed a premium whisky label and packaging system emphasizing dark luxury aesthetics and clear product differentiation. The design improves shelf impact, strengthens brand recall, and supports consistent alcohol branding across multiple variants and retail environments.",
+    "og:url": "https://elivatr.com/saldah-ad-whisky-packaging/",
+    "og:site_name": "Elivatr",
+    "article:publisher": "https://www.facebook.com/elivatr",
+    "article:modified_time": "2026-02-25T04:21:29+00:00",
+    "og:image": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+    "og:image:width": "1550",
+    "og:image:height": "850",
+    "og:image:type": "image/jpeg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "1 minute"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://elivatr.com/saldah-ad-whisky-packaging/",
+          "url": "https://elivatr.com/saldah-ad-whisky-packaging/",
+          "name": "Whisky Packging Design",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/saldah-ad-whisky-packaging/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/saldah-ad-whisky-packaging/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+          "datePublished": "2026-02-25T04:20:59+00:00",
+          "dateModified": "2026-02-25T04:21:29+00:00",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/saldah-ad-whisky-packaging/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/saldah-ad-whisky-packaging/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/saldah-ad-whisky-packaging/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+          "width": 1550,
+          "height": 850,
+          "caption": "Elivatr is a noida delhi ncr india based creative packaging and marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/saldah-ad-whisky-packaging/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "SALDAH AD Whisky Packaging"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/json+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fsaldah-ad-whisky-packaging%2F",
+      "title": "oEmbed (JSON)"
+    },
+    {
+      "type": "text/xml+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fsaldah-ad-whisky-packaging%2F&format=xml",
+      "title": "oEmbed (XML)"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/pages/6268",
+      "title": "JSON"
+    }
+  ],
+  "h1": [],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/saldah-ad-whisky-packaging/"
+}

@@ -1,0 +1,217 @@
+{
+  "path": "/career/",
+  "sections": [
+    {
+      "container": "4ba0b9fc",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Design your career",
+          "src": "career.heading.117dcabf"
+        }
+      ]
+    },
+    {
+      "container": "2948f941",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We works tirelessly to find the best talent in the world. We work without borders, walls, and egos.",
+          "src": "career.paragraph.3a522f6c"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "You can email your resume at hr@elivatr.com",
+          "src": "career.paragraph.a7db92ea"
+        }
+      ]
+    },
+    {
+      "container": "5392013",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Fill Job Application Form",
+          "src": "career.heading.42c35883"
+        }
+      ]
+    },
+    {
+      "container": "cc71ebb",
+      "items": [
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Upload Resume:",
+          "src": "career.label.8e419eea"
+        },
+        {
+          "role": "button",
+          "surface": "both",
+          "text": "submit",
+          "src": "career.button.f7a0c69a",
+          "textTransform": "uppercase"
+        }
+      ]
+    },
+    {
+      "container": "308e76d",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Our Belief",
+          "src": "career.heading.e2d71338"
+        }
+      ]
+    },
+    {
+      "container": "690e4f22",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Client-Centric Approach",
+          "src": "career.heading.58360d80"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Your brand is unique, and so is our approach. We listen, collaborate, and tailor every strategy to align with your vision and business goals.",
+          "src": "career.title.2bc246c5"
+        }
+      ]
+    },
+    {
+      "container": "6e99c556",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Design with Impact",
+          "src": "career.heading.b95c1af4"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Every design is rooted in strategy, ensuring that creativity isn't just visually appealing but also serves a clear business objective.",
+          "src": "career.title.25b3aee0"
+        }
+      ]
+    },
+    {
+      "container": "5491832f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Bold Ideas, Lasting Impact",
+          "src": "career.heading.875b0402"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Your brand vision is at the heart of everything we do. We collaborate closely to bring your ideas to life while adding our strategic expertise.",
+          "src": "career.title.2469cde6"
+        }
+      ]
+    },
+    {
+      "container": "1b8e8958",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Results That Matter",
+          "src": "career.heading.9a614938"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We leverage design aesthetics, strategy, technology, and AI to create solutions that drive business outcomes and sustainable growth.",
+          "src": "career.title.9bd03993"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your Name",
+          "src": "career.label.91ad40de",
+          "kind": "placeholder"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your E-mail",
+          "src": "career.label.ccc81c46",
+          "kind": "placeholder"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Phone Number",
+          "src": "career.label.8f9d168f",
+          "kind": "placeholder"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Job Profile",
+          "src": "career.label.6baf5668",
+          "kind": "placeholder"
+        }
+      ]
+    },
+    {
+      "container": "16238711",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "career.image.312117d9",
+          "path": "/media/source/2024-03-titlebar-img1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 370,
+          "surface": "both"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Careers at Elivatr | Join Our Creative Team in NoidaElivatr",
+      "src": "career.meta.95bdb922"
+    },
+    "description": {
+      "text": "Looking to join a creative agency in Noida? Explore openings for designers, marketers & interns at Elivatr and build brands with purpose.",
+      "src": "career.meta.c5b65a11"
+    },
+    "ogTitle": {
+      "text": "Careers at Elivatr | Join Our Creative Team in Noida",
+      "src": "career.meta.cc180cfd"
+    },
+    "ogDescription": {
+      "text": "Looking to join a creative agency in Noida? Explore openings for designers, marketers & interns at Elivatr and build brands with purpose.",
+      "src": "career.meta.d4a782cb"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "career.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "career.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

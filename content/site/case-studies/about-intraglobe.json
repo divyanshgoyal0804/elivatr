@@ -1,0 +1,354 @@
+{
+  "path": "/portfolio-item/about-intraglobe/",
+  "legacyPath": "/portfolio-item/project1/",
+  "sections": [
+    {
+      "container": "ff32b2b",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "About Intraglobe",
+          "src": "portfolio-item--about-intraglobe.heading.e3c1f141"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Intraglobe connects global talent with international employers through recruitment, executive search, payroll, HR, visa and immigration solutions, helping businesses build and manage their global workforce.",
+          "src": "portfolio-item--about-intraglobe.title.265cc3ca"
+        }
+      ]
+    },
+    {
+      "container": "5d2aa73",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "The Challenge",
+          "src": "portfolio-item--about-intraglobe.heading.8dffb365"
+        }
+      ]
+    },
+    {
+      "container": "d14f9e8",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "15+ years of industry expertise. A brand that didn’t show it. Inconsistent branding across their digital presence and marketing materials made the brand feel fragmented. With ambitions to grow across the Gulf and attract premium global clients, Intraglobe needed a brand that matched its expertise and ambition.",
+          "src": "portfolio-item--about-intraglobe.paragraph.2259b379"
+        }
+      ]
+    },
+    {
+      "container": "02451e9",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Our Approach",
+          "src": "portfolio-item--about-intraglobe.heading.ac24f4af"
+        }
+      ]
+    },
+    {
+      "container": "18796eb",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We turned an unprofessional identity into a globally ready brand. From strategy to execution, we built a consistent brand experience across every touchpoint.",
+          "src": "portfolio-item--about-intraglobe.paragraph.6cfa2929"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Brand Identity: Refined the logo, colour palette, typography, and brand guidelines.",
+          "src": "portfolio-item--about-intraglobe.paragraph.deb0acab"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Stationery & Collateral: Designed corporate stationery, company profile, pitch deck, marketing collateral, brochures, profiles, presentations, and flyers.",
+          "src": "portfolio-item--about-intraglobe.paragraph.2a4065d6"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Website: Our focus was clear: to align the website design with the international standards, to ensure an effortless user journey so they engage well with Intraglobe.",
+          "src": "portfolio-item--about-intraglobe.paragraph.858628c1"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Social Presence: Strengthened online visibility through social media marketing and advertising.",
+          "src": "portfolio-item--about-intraglobe.paragraph.14bbcc59"
+        }
+      ]
+    },
+    {
+      "container": "540e1c6",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "The Transformation",
+          "src": "portfolio-item--about-intraglobe.heading.c15ab253"
+        }
+      ]
+    },
+    {
+      "container": "ee5e24e",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "That helps their executives to present the Intraglobe to the top 500 Fortune companies and confidence in the team to close the high-ticket deals.",
+          "src": "portfolio-item--about-intraglobe.paragraph.db6f7558"
+        }
+      ]
+    },
+    {
+      "container": "d08a500",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "The Impact",
+          "src": "portfolio-item--about-intraglobe.heading.deb42505"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "The transformation gave Intraglobe a more professional and consistent identity that better reflected its 15+ years of expertise. A stronger brand and trustworthy, Intraglobe was better positioned to:",
+          "src": "portfolio-item--about-intraglobe.paragraph.288eb6b1"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Communicate its services more clearly across digital and offline touchpoints",
+          "src": "portfolio-item--about-intraglobe.paragraph.6bec03c6"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Build trust with international clients and partners",
+          "src": "portfolio-item--about-intraglobe.paragraph.2378ddd6"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Present itself as a credible overseas recruitment partner",
+          "src": "portfolio-item--about-intraglobe.paragraph.8efbec9a"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Create a stronger presence in the Gulf countries",
+          "src": "portfolio-item--about-intraglobe.paragraph.62954753"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Attract Fortune 500 companies",
+          "src": "portfolio-item--about-intraglobe.paragraph.44a48546"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Support long-term business growth in the recruitment and manpower industry",
+          "src": "portfolio-item--about-intraglobe.paragraph.96651ab7"
+        }
+      ]
+    },
+    {
+      "container": "6e09cdd0",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "prev project",
+          "src": "portfolio-item--about-intraglobe.link.d0d7041e",
+          "href": "/portfolio-item/casa-mondo-2-2/",
+          "hrefSrc": "portfolio-item--about-intraglobe.link.d0d7041e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "next project",
+          "src": "portfolio-item--about-intraglobe.link.a9e67db1",
+          "href": "/portfolio-item/doux-plaisir-2-2/",
+          "hrefSrc": "portfolio-item--about-intraglobe.link.a9e67db1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/standard-list/",
+          "hrefSrc": "portfolio-item--about-intraglobe.link.37568328",
+          "src": "portfolio-item--about-intraglobe.link.37568328"
+        }
+      ]
+    },
+    {
+      "container": "7fcc65d",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.9e7d17fe",
+          "path": "/media/source/2024-03-Slide-1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "73b39b2",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.8966b79e",
+          "path": "/media/source/2024-03-Slide-2-1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "4c45b38",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.7cf48504",
+          "path": "/media/source/2024-03-Slide-3.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "b1f4ef5",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.30b647fa",
+          "path": "/media/source/2024-03-Slide-4.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "423c8ed",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.d4cb7220",
+          "path": "/media/source/2024-03-Slide-5.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "6a65080",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.75b460ff",
+          "path": "/media/source/2024-03-Slide-6.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "ac31c8f",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.1f018d55",
+          "path": "/media/source/2024-03-Slide-7.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "470ce70",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.2716e550",
+          "path": "/media/source/2024-03-Slide-10.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "8b7641a",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "portfolio-item--about-intraglobe.image.1dc3a117",
+          "path": "/media/source/2024-03-13-100.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 809,
+          "surface": "both"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "About Intraglobe - ElivatrElivatr",
+      "src": "portfolio-item--about-intraglobe.meta.4b364095"
+    },
+    "description": null,
+    "ogTitle": {
+      "text": "About Intraglobe - Elivatr",
+      "src": "portfolio-item--about-intraglobe.meta.2c77e20f"
+    },
+    "ogDescription": {
+      "text": "About Intraglobe Intraglobe connects global talent with international employers through recruitment, executive search, payroll, HR, visa and immigration solutions, helping businesses build and manage their global workforce. The Challenge 15+ years of industry expertise. A brand that didn’t show it.Inconsistent branding across their digital presence and marketing materials made the […]",
+      "src": "portfolio-item--about-intraglobe.meta.f72a10c6"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "portfolio-item--about-intraglobe.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "portfolio-item--about-intraglobe.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

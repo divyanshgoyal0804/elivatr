@@ -1,0 +1,249 @@
+{
+  "path": "/contact/",
+  "form": {
+    "method": "post",
+    "action": "https://elivatr.com/contact/"
+  },
+  "sections": [
+    {
+      "container": "6189347a",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Have a project?",
+          "src": "contact.heading.a5994c4a",
+          "textTransform": "uppercase"
+        }
+      ]
+    },
+    {
+      "container": "cc68f3f",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We’d love to hear from you. Whether you have questions, inquiries, or want to discuss a potential project, drop us an email or fill out the form — we’ll get back to you soon.",
+          "src": "contact.paragraph.c26171b6"
+        }
+      ]
+    },
+    {
+      "container": "12027d6",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Business Enquiry",
+          "src": "contact.heading.9aee73a1"
+        }
+      ]
+    },
+    {
+      "container": "1321a03",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "hello@livatr.com",
+          "src": "contact.paragraph.1cc22575"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "+91 9310 766 684",
+          "src": "contact.paragraph.4d5cdafd"
+        }
+      ]
+    },
+    {
+      "container": "a87587b",
+      "items": [
+        {
+          "role": "button",
+          "surface": "both",
+          "text": "Schedule A Call",
+          "src": "contact.button.782b6e0a",
+          "textTransform": "uppercase",
+          "href": "https://calendly.com/thegauravpy",
+          "hrefSrc": "contact.button.782b6e0a"
+        }
+      ]
+    },
+    {
+      "container": "2506ac2",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Submit Your Project Inquiry",
+          "src": "contact.heading.0f274a7a"
+        }
+      ]
+    },
+    {
+      "container": "30546199",
+      "items": [
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your Name",
+          "src": "contact.label.e72a3906"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your Company",
+          "src": "contact.label.ad3387ed"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your Phone",
+          "src": "contact.label.067eecdc"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Your Email",
+          "src": "contact.label.5d7e12df"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Which Services Are You Interested In?",
+          "src": "contact.label.b903d751"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Branding & Identity Design",
+          "src": "contact.paragraph.e0aac538"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Packaging Design",
+          "src": "contact.paragraph.af59f336"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Social Media Management",
+          "src": "contact.paragraph.ade1fe42"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Performance Marketing",
+          "src": "contact.paragraph.0ca86e07"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "UI/UX Design",
+          "src": "contact.paragraph.e8711359"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Website Development",
+          "src": "contact.paragraph.e2ae1edf"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Influencer Marketing & UGC Ads",
+          "src": "contact.paragraph.dcf75e71"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "SEO",
+          "src": "contact.paragraph.a90bf47c"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Budget Range For The Project",
+          "src": "contact.label.a47a8919"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Website/Social Media Link",
+          "src": "contact.label.1c20cde9"
+        },
+        {
+          "role": "label",
+          "surface": "both",
+          "text": "Tell Us About The Project",
+          "src": "contact.label.4d3b8c75"
+        },
+        {
+          "role": "button",
+          "surface": "both",
+          "text": "Submit",
+          "src": "contact.button.6baee534",
+          "textTransform": "capitalize"
+        }
+      ]
+    },
+    {
+      "container": "16238711",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "contact.image.312117d9",
+          "path": "/media/source/2024-03-titlebar-img1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 370,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "be4b5f0",
+      "items": [
+        {
+          "role": "embed",
+          "text": "",
+          "src": "contact.embed.9fb22b51",
+          "path": null,
+          "kind": "embed",
+          "surface": "both"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Contact Elivatr | Branding & Design Agency in NoidaElivatr",
+      "src": "contact.meta.b87f156a"
+    },
+    "description": {
+      "text": "Have a project in mind? Contact Elivatr — your creative branding and marketing partner in Noida & Delhi NCR.",
+      "src": "contact.meta.c1359333"
+    },
+    "ogTitle": {
+      "text": "Contact Elivatr | Branding & Design Agency in Noida",
+      "src": "contact.meta.c7bbc035"
+    },
+    "ogDescription": {
+      "text": "Have a project in mind? Contact Elivatr — your creative branding and marketing partner in Noida & Delhi NCR.",
+      "src": "contact.meta.09ef806b"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "contact.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "contact.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "logo": {
+    "text": "",
+    "src": "home.image.2097a58a",
+    "path": "/media/source/2024-03-Elivatr-Logo-Black-1.webp",
+    "kind": "img",
+    "width": 280,
+    "height": 58,
+    "surface": "both",
+    "href": "/",
+    "hrefSrc": "home.image.2097a58a",
+    "homeHref": "/"
+  },
+  "items": [
+    {
+      "label": {
+        "text": "Work",
+        "src": "home.nav.fd503203"
+      },
+      "href": "/work/",
+      "hrefSrc": "home.nav.fd503203",
+      "hasDropdown": false
+    },
+    {
+      "label": {
+        "text": "Services",
+        "src": "home.nav.aba524f2"
+      },
+      "href": "#",
+      "hrefSrc": "home.nav.aba524f2",
+      "hasDropdown": true
+    },
+    {
+      "label": {
+        "text": "About",
+        "src": "home.nav.9f244f84"
+      },
+      "href": "/about/",
+      "hrefSrc": "home.nav.9f244f84",
+      "hasDropdown": false
+    },
+    {
+      "label": {
+        "text": "Case Studies",
+        "src": "home.nav.83fdabd2"
+      },
+      "href": "/case-studies/",
+      "hrefSrc": "home.nav.83fdabd2",
+      "hasDropdown": false
+    },
+    {
+      "label": {
+        "text": "Contact",
+        "src": "home.nav.8a5de464"
+      },
+      "href": "/contact/",
+      "hrefSrc": "home.nav.8a5de464",
+      "hasDropdown": false
+    }
+  ],
+  "services": [
+    {
+      "label": {
+        "text": "Brand Identity",
+        "src": "home.nav.0249f5d4"
+      },
+      "href": "/brand-identity/",
+      "hrefSrc": "home.nav.0249f5d4"
+    },
+    {
+      "label": {
+        "text": "Packaging Design",
+        "src": "home.nav.8e19cad5"
+      },
+      "href": "/packaging-design/",
+      "hrefSrc": "home.nav.8e19cad5"
+    },
+    {
+      "label": {
+        "text": "Social Media Marketing",
+        "src": "home.nav.4cd03a64"
+      },
+      "href": "/social-media-marketing/",
+      "hrefSrc": "home.nav.4cd03a64"
+    },
+    {
+      "label": {
+        "text": "Google/Meta ads",
+        "src": "home.nav.df345a8f"
+      },
+      "href": "/google-meta-ads/",
+      "hrefSrc": "home.nav.df345a8f"
+    },
+    {
+      "label": {
+        "text": "Website Development",
+        "src": "home.nav.1b813652"
+      },
+      "href": "/website-development/",
+      "hrefSrc": "home.nav.1b813652"
+    },
+    {
+      "label": {
+        "text": "SEO",
+        "src": "home.nav.02ff1d98"
+      },
+      "href": "/seo/",
+      "hrefSrc": "home.nav.02ff1d98"
+    }
+  ],
+  "cta": {
+    "label": {
+      "text": "Schedule a Call",
+      "src": "home.link.7bafba26"
+    },
+    "href": "https://calendly.com/thegauravpy",
+    "hrefSrc": "home.link.7bafba26"
+  },
+  "mobileMenu": {
+    "items": [
+      {
+        "label": {
+          "text": "Work",
+          "src": "home.nav.f082c5c2"
+        },
+        "href": "/work/",
+        "hrefSrc": "home.nav.f082c5c2"
+      },
+      {
+        "label": {
+          "text": "Services",
+          "src": "home.nav.9af8447f"
+        },
+        "href": "#",
+        "hrefSrc": "home.nav.9af8447f"
+      },
+      {
+        "label": {
+          "text": "About",
+          "src": "home.nav.dd77e9cb"
+        },
+        "href": "/about/",
+        "hrefSrc": "home.nav.dd77e9cb"
+      },
+      {
+        "label": {
+          "text": "Case Studies",
+          "src": "home.nav.2ecd503b"
+        },
+        "href": "/case-studies/",
+        "hrefSrc": "home.nav.2ecd503b"
+      },
+      {
+        "label": {
+          "text": "Contact",
+          "src": "home.nav.bba8457a"
+        },
+        "href": "/contact/",
+        "hrefSrc": "home.nav.bba8457a"
+      }
+    ],
+    "services": [
+      {
+        "label": {
+          "text": "Brand Identity",
+          "src": "home.nav.a7145621"
+        },
+        "href": "/brand-identity/",
+        "hrefSrc": "home.nav.a7145621"
+      },
+      {
+        "label": {
+          "text": "Packaging Design",
+          "src": "home.nav.9dd6d613"
+        },
+        "href": "/packaging-design/",
+        "hrefSrc": "home.nav.9dd6d613"
+      },
+      {
+        "label": {
+          "text": "Social Media Marketing",
+          "src": "home.nav.e5e7ae1f"
+        },
+        "href": "/social-media-marketing/",
+        "hrefSrc": "home.nav.e5e7ae1f"
+      },
+      {
+        "label": {
+          "text": "Google/Meta ads",
+          "src": "home.nav.bf4fec0f"
+        },
+        "href": "/google-meta-ads/",
+        "hrefSrc": "home.nav.bf4fec0f"
+      },
+      {
+        "label": {
+          "text": "Website Development",
+          "src": "home.nav.f819cb80"
+        },
+        "href": "/website-development/",
+        "hrefSrc": "home.nav.f819cb80"
+      },
+      {
+        "label": {
+          "text": "SEO",
+          "src": "home.nav.13e8216d"
+        },
+        "href": "/seo/",
+        "hrefSrc": "home.nav.13e8216d"
+      }
+    ],
+    "taglines": [
+      {
+        "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+        "src": "home.paragraph.36892b31"
+      },
+      {
+        "text": "+91 9310766684 hello@elivatr.com",
+        "src": "home.title.0c69df56"
+      },
+      {
+        "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+        "src": "home.title.7c9f12f1"
+      },
+      {
+        "text": "+91 9310766684 hello@elivatr.com",
+        "src": "home.title.c324fddb"
+      }
+    ]
+  },
+  "whatsappWidget": {
+    "label": {
+      "text": "WhatsApp us",
+      "src": "home.paragraph.13d10dc7"
+    }
+  }
+}

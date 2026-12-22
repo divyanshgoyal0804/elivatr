@@ -1,0 +1,189 @@
+{
+  "url": "https://elivatr.com/portfolio-item/about-intraglobe/",
+  "title": "About Intraglobe - ElivatrElivatr",
+  "lang": "en-US",
+  "description": null,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/portfolio-item/about-intraglobe/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "About Intraglobe - Elivatr",
+    "og:description": "About Intraglobe Intraglobe connects global talent with international employers through recruitment, executive search, payroll, HR, visa and immigration solutions, helping businesses build and manage their global workforce. The Challenge 15+ years of industry expertise. A brand that didn’t show it.Inconsistent branding across their digital presence and marketing materials made the […]",
+    "og:url": "https://elivatr.com/portfolio-item/about-intraglobe/",
+    "og:site_name": "Elivatr",
+    "article:publisher": "https://www.facebook.com/elivatr",
+    "article:modified_time": "2026-09-25T06:18:20+00:00",
+    "og:image": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+    "og:image:width": "750",
+    "og:image:height": "820",
+    "og:image:type": "image/jpeg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "3 minutes"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://elivatr.com/portfolio-item/about-intraglobe/",
+          "url": "https://elivatr.com/portfolio-item/about-intraglobe/",
+          "name": "About Intraglobe - Elivatr",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/portfolio-item/about-intraglobe/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/portfolio-item/about-intraglobe/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+          "datePublished": "2024-03-28T14:15:48+00:00",
+          "dateModified": "2026-09-25T06:18:20+00:00",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/portfolio-item/about-intraglobe/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/portfolio-item/about-intraglobe/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/portfolio-item/about-intraglobe/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+          "width": 750,
+          "height": 820
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/portfolio-item/about-intraglobe/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About Intraglobe"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/portfolio-item/about-intraglobe/feed/",
+      "title": "Elivatr » About Intraglobe Comments Feed"
+    },
+    {
+      "type": "application/json+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fportfolio-item%2Fabout-intraglobe%2F",
+      "title": "oEmbed (JSON)"
+    },
+    {
+      "type": "text/xml+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fportfolio-item%2Fabout-intraglobe%2F&format=xml",
+      "title": "oEmbed (XML)"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/portfolio/1331",
+      "title": "JSON"
+    }
+  ],
+  "h1": [
+    "The Challenge",
+    "Our Approach",
+    "The Transformation"
+  ],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/portfolio-item/about-intraglobe/"
+}

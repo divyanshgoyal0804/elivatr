@@ -1,0 +1,3333 @@
+{
+  "viewport": "desktop",
+  "width": 1440,
+  "status": 200,
+  "finalUrl": "https://elivatr.com/saldah-whisky-packging-design/",
+  "blocks": [
+    {
+      "order": 0,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 1,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 2,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 3,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 4,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 5,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 6,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 7,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 8,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 9,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 10,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 11,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 12,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 13,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 14,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 15,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 16,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 17,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 18,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 19,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 20,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 21,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 22,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 23,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 24,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 25,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 26,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 27,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 28,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 29,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 30,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 31,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 32,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 33,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 34,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 35,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 36,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 37,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 38,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 39,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 40,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a > span",
+      "tag": "span",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 41,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 42,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 43,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:1a65dc4a",
+      "role": "nav"
+    },
+    {
+      "order": 44,
+      "selector": "[data-id=\"07ce642\"] > div > h2",
+      "tag": "h2",
+      "text": "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand",
+      "ctx": "main",
+      "classes": "elementor-heading-title elementor-size-default",
+      "visible": true,
+      "clone": "",
+      "role": "heading"
+    },
+    {
+      "order": 45,
+      "selector": "[data-id=\"68f67b14\"] > div > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "We created a premium whisky packaging and label design for Saldah, focused on strong retail shelf presence and brand recognition. The project included bottle label design, monocarton packaging, and product visualization, delivering a cohesive alcohol branding system optimized for retail visibility, advertising creatives, and scalable product expansion.",
+      "ctx": "main",
+      "classes": "",
+      "visible": true,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 46,
+      "selector": "[data-id=\"85243fc\"] > div > div > h2",
+      "tag": "h2",
+      "text": "Let us know what's on your mind",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 47,
+      "selector": "[data-id=\"fd8c743\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "footer",
+      "classes": "mk-button-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 48,
+      "selector": "[data-id=\"50052fe\"] > div > div > div",
+      "tag": "div",
+      "text": "Phone",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 49,
+      "selector": "[data-id=\"50052fe\"] > div > div > h2",
+      "tag": "h2",
+      "text": "+919310766684",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 50,
+      "selector": "[data-id=\"56ca759\"] > div > div > div",
+      "tag": "div",
+      "text": "Email",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 51,
+      "selector": "[data-id=\"56ca759\"] > div > div > h2",
+      "tag": "h2",
+      "text": "hello@elivatr.com",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 52,
+      "selector": "[data-id=\"ab8d595\"] > div > div > div",
+      "tag": "div",
+      "text": "Address",
+      "ctx": "footer",
+      "classes": "mk-title-subtitle swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 53,
+      "selector": "[data-id=\"ab8d595\"] > div > div > h2",
+      "tag": "h2",
+      "text": "A83, First Floor, Sector 63, Noida 201301",
+      "ctx": "footer",
+      "classes": "mk-title-heading swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 54,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(1) > a > span",
+      "tag": "span",
+      "text": "Blog",
+      "href": "https://elivatr.com/blog/",
+      "hrefAbs": "https://elivatr.com/blog/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 55,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(2) > a > span",
+      "tag": "span",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 56,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(3) > a > span",
+      "tag": "span",
+      "text": "Career",
+      "href": "https://elivatr.com/career/",
+      "hrefAbs": "https://elivatr.com/career/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 57,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(4) > a > span",
+      "tag": "span",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 58,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(5) > a > span",
+      "tag": "span",
+      "text": "Privacy",
+      "href": "https://elivatr.com/privacy-policy/",
+      "hrefAbs": "https://elivatr.com/privacy-policy/",
+      "ctx": "footer",
+      "classes": "elementor-icon-list-text",
+      "visible": true,
+      "clone": "",
+      "role": "footer"
+    },
+    {
+      "order": 59,
+      "selector": "[data-id=\"fb4c3cf\"] > div > div > div",
+      "tag": "div",
+      "text": "Elivatr© 2022-2025, All Right Reserved",
+      "ctx": "footer",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": true,
+      "clone": "",
+      "role": "legal"
+    },
+    {
+      "order": 60,
+      "selector": "[data-id=\"5c689af\"] > div > p",
+      "tag": "p",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 61,
+      "selector": "[data-id=\"10f62e99\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 62,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 63,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 64,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 65,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 66,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 67,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 68,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 69,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+      "tag": "a",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 70,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 71,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 72,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "",
+      "role": "nav"
+    },
+    {
+      "order": 73,
+      "selector": "[data-id=\"39d5c41f\"] > div > div > div",
+      "tag": "div",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 74,
+      "selector": "[data-id=\"9e7baeb\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "off-canvas",
+      "classes": "mk-button-text",
+      "visible": false,
+      "clone": "",
+      "role": "link"
+    },
+    {
+      "order": 75,
+      "selector": "[data-id=\"276d74f6\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "",
+      "role": "title"
+    },
+    {
+      "order": 76,
+      "selector": "[data-id=\"5c689af\"] > div > p",
+      "tag": "p",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "paragraph"
+    },
+    {
+      "order": 77,
+      "selector": "[data-id=\"10f62e99\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "title"
+    },
+    {
+      "order": 78,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Work",
+      "href": "https://elivatr.com/work/",
+      "hrefAbs": "https://elivatr.com/work/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 79,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Services",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 80,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "Brand Identity",
+      "href": "https://elivatr.com/brand-identity/",
+      "hrefAbs": "https://elivatr.com/brand-identity/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 81,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "Packaging Design",
+      "href": "https://elivatr.com/packaging-design/",
+      "hrefAbs": "https://elivatr.com/packaging-design/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 82,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "Social Media Marketing",
+      "href": "https://elivatr.com/social-media-marketing/",
+      "hrefAbs": "https://elivatr.com/social-media-marketing/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 83,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Google/Meta ads",
+      "href": "https://elivatr.com/google-meta-ads/",
+      "hrefAbs": "https://elivatr.com/google-meta-ads/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 84,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Website Development",
+      "href": "https://elivatr.com/website-development/",
+      "hrefAbs": "https://elivatr.com/website-development/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 85,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+      "tag": "a",
+      "text": "SEO",
+      "href": "https://elivatr.com/seo/",
+      "hrefAbs": "https://elivatr.com/seo/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 86,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "About",
+      "href": "https://elivatr.com/about/",
+      "hrefAbs": "https://elivatr.com/about/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 87,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "Case Studies",
+      "href": "https://elivatr.com/case-studies/",
+      "hrefAbs": "https://elivatr.com/case-studies/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 88,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(5) > a",
+      "tag": "a",
+      "text": "Contact",
+      "href": "https://elivatr.com/contact/",
+      "hrefAbs": "https://elivatr.com/contact/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "clone": "duplicate-data-id:6be15493",
+      "role": "nav"
+    },
+    {
+      "order": 89,
+      "selector": "[data-id=\"39d5c41f\"] > div > div > div",
+      "tag": "div",
+      "text": "Elevating Startups and Businesses to Build Brands and Unlock Growth.",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "title"
+    },
+    {
+      "order": 90,
+      "selector": "[data-id=\"9e7baeb\"] > div > a > span:nth-of-type(2)",
+      "tag": "span",
+      "text": "Schedule a Call",
+      "href": "https://calendly.com/thegauravpy",
+      "hrefAbs": "https://calendly.com/thegauravpy",
+      "ctx": "off-canvas",
+      "classes": "mk-button-text",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "link"
+    },
+    {
+      "order": 91,
+      "selector": "[data-id=\"276d74f6\"] > div > div > div",
+      "tag": "div",
+      "text": "+91 9310766684 hello@elivatr.com",
+      "ctx": "off-canvas",
+      "classes": "mk-title-desc swm-hide-none",
+      "visible": false,
+      "clone": "duplicate-data-id:5455a342",
+      "role": "title"
+    },
+    {
+      "order": 92,
+      "selector": "#ht-ctc-chat > div > div > p",
+      "tag": "p",
+      "text": "WhatsApp us",
+      "ctx": "whatsapp-widget",
+      "classes": "ctc-analytics ctc_cta ctc_cta_stick ht-ctc-cta ht-ctc-cta-hover",
+      "visible": false,
+      "clone": "",
+      "role": "paragraph"
+    },
+    {
+      "order": 93,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 94,
+      "selector": "[data-id=\"52b554d7\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "ctx": "header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "52b554d7",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 95,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:3b43e6a3",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 96,
+      "selector": "[data-id=\"52b554d7\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "ctx": "header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:52b554d7",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "52b554d7",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 97,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:3b43e6a3",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 98,
+      "selector": "[data-id=\"52b554d7\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "ctx": "sticky-header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:52b554d7",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "52b554d7",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 99,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:3b43e6a3",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 100,
+      "selector": "[data-id=\"52b554d7\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "#offcanvas-custom-1389",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "ctx": "sticky-header",
+      "classes": "swm-off-canvas-icon mk-hamburger-icon mk_off_canvas_link offcanvas_inited",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:52b554d7",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "52b554d7",
+        "64c8f580",
+        "1a65dc4a"
+      ]
+    },
+    {
+      "order": 101,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 102,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 103,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 104,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "footer",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "bb040bb",
+        "bbe1b08",
+        "94b70e3"
+      ]
+    },
+    {
+      "order": 105,
+      "selector": "#swm-page > div:nth-of-type(4) > div > div:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 106,
+      "selector": "[data-id=\"6f4facf8\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 107,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 108,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 109,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 110,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 111,
+      "selector": "[data-id=\"7ac392e\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 112,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 113,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 114,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 115,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 116,
+      "selector": "#swm-page > div:nth-of-type(6) > div > div:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "#",
+      "hrefAbs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": []
+    },
+    {
+      "order": 117,
+      "selector": "[data-id=\"6f4facf8\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:6f4facf8",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 118,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 119,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 120,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 121,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": false,
+      "role": "link",
+      "clone": "duplicate-data-id:2942f901",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "2942f901",
+        "6be15493"
+      ]
+    },
+    {
+      "order": 122,
+      "selector": "[data-id=\"7ac392e\"] > div > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:7ac392e",
+      "emptyLink": true,
+      "hasImage": true,
+      "host": "elivatr.com",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 123,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.facebook.com/elivatr",
+      "hrefAbs": "https://www.facebook.com/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.facebook.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 124,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.instagram.com/elivatr_/",
+      "hrefAbs": "https://www.instagram.com/elivatr_/",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.instagram.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 125,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "hrefAbs": "https://www.linkedin.com/company/elivatrs",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.linkedin.com",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    },
+    {
+      "order": 126,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a",
+      "tag": "a",
+      "text": "",
+      "href": "https://www.behance.net/elivatr",
+      "hrefAbs": "https://www.behance.net/elivatr",
+      "ctx": "off-canvas",
+      "classes": "",
+      "visible": true,
+      "role": "link",
+      "clone": "duplicate-data-id:cf6193d",
+      "emptyLink": true,
+      "hasImage": false,
+      "host": "www.behance.net",
+      "ancestorDataIds": [
+        "cf6193d",
+        "5455a342"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "kind": "img",
+      "selector": "[data-id=\"3b43e6a3\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 0
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"3b43e6a3\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "header",
+      "visible": false,
+      "clone": "duplicate-data-id:3b43e6a3",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 1
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"3b43e6a3\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "visible": true,
+      "clone": "duplicate-data-id:3b43e6a3",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 2
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"3b43e6a3\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-1.png"
+      ],
+      "srcsetBest": null,
+      "alt": "",
+      "width": 280,
+      "height": 58,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "sticky-header",
+      "visible": false,
+      "clone": "duplicate-data-id:3b43e6a3",
+      "ancestorDataIds": [
+        "3b43e6a3",
+        "64c8f580",
+        "1a65dc4a"
+      ],
+      "classes": "attachment-full size-full wp-image-4048",
+      "order": 3
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"29a45304\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1-1536x842.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+        "w": 1550
+      },
+      "alt": "Elivatr is a noida delhi ncr india based creative packaging and marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert. packaging design, product design, product label design, product design and development, product packaging, food packaging, food packaging design",
+      "width": 1439,
+      "height": 789,
+      "ctx": "main",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "29a45304",
+        "49e4b865",
+        "172b5e52"
+      ],
+      "classes": "attachment-2048x2048 size-2048x2048 wp-image-5872",
+      "order": 4
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"6796d44\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-2.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-2-1536x842.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-2.jpg",
+        "w": 1550
+      },
+      "alt": "",
+      "width": 1439,
+      "height": 789,
+      "ctx": "main",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "6796d44",
+        "f75f84b",
+        "b5f0d41"
+      ],
+      "classes": "attachment-full size-full wp-image-5873",
+      "order": 5
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"2844b2f\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3.jpg",
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3-1536x842.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-3.jpg",
+        "w": 1550
+      },
+      "alt": "",
+      "width": 1439,
+      "height": 789,
+      "ctx": "main",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "2844b2f",
+        "19d67d4",
+        "4fc1387"
+      ],
+      "classes": "attachment-full size-full wp-image-5874",
+      "order": 6
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5d17c69\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 580,
+      "height": 120,
+      "ctx": "footer",
+      "visible": true,
+      "clone": "",
+      "ancestorDataIds": [
+        "5d17c69",
+        "bbe1b08",
+        "94b70e3"
+      ],
+      "classes": "attachment-large size-large wp-image-4055",
+      "order": 7
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"6f4facf8\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 580,
+      "height": 120,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 8
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"7ac392e\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 580,
+      "height": 120,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 9
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5e0ec20c\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg",
+        "w": 319
+      },
+      "alt": "",
+      "width": 319,
+      "height": 217,
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "",
+      "ancestorDataIds": [
+        "5e0ec20c",
+        "5455a342"
+      ],
+      "classes": "attachment-large size-large wp-image-1206",
+      "order": 10
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"6f4facf8\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 580,
+      "height": 120,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:6f4facf8",
+      "ancestorDataIds": [
+        "6f4facf8",
+        "6be15493"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 11
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"7ac392e\"] > div > a > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+        "w": 580
+      },
+      "alt": "",
+      "width": 580,
+      "height": 120,
+      "href": "https://elivatr.com/",
+      "hrefAbs": "https://elivatr.com/",
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:7ac392e",
+      "ancestorDataIds": [
+        "7ac392e",
+        "5455a342"
+      ],
+      "classes": "attachment-full size-full wp-image-4055",
+      "order": 12
+    },
+    {
+      "kind": "img",
+      "selector": "[data-id=\"5e0ec20c\"] > div > img",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg"
+      ],
+      "srcsetBest": {
+        "url": "https://elivatr.com/wp-content/uploads/2024/03/off-canvas.jpg",
+        "w": 319
+      },
+      "alt": "",
+      "width": 319,
+      "height": 217,
+      "ctx": "off-canvas",
+      "visible": false,
+      "clone": "duplicate-data-id:5e0ec20c",
+      "ancestorDataIds": [
+        "5e0ec20c",
+        "5455a342"
+      ],
+      "classes": "attachment-large size-large wp-image-1206",
+      "order": 13
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-32x32.png"
+      ],
+      "alt": null,
+      "sizes": "32x32",
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 14
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-192x192.png"
+      ],
+      "alt": null,
+      "sizes": "192x192",
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 15
+    },
+    {
+      "kind": "icon",
+      "selector": "head > link[rel=\"apple-touch-icon\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-180x180.png"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 16
+    },
+    {
+      "kind": "social-image",
+      "selector": "head > meta[property=\"og:image\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 17
+    },
+    {
+      "kind": "icon",
+      "selector": "head > meta[name=\"msapplication-TileImage\"]",
+      "candidates": [
+        "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+      ],
+      "alt": null,
+      "ctx": "head",
+      "visible": false,
+      "clone": "",
+      "order": 18
+    }
+  ],
+  "links": [
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "header",
+      "visible": true,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "header",
+      "visible": true,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "header",
+      "visible": true,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "header",
+      "visible": true,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "header",
+      "visible": true,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "header",
+      "visible": true,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "header",
+      "visible": true,
+      "selector": "[data-id=\"52b554d7\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "header",
+      "visible": false,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "header",
+      "visible": false,
+      "selector": "#menu-main-navigation > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "header",
+      "visible": false,
+      "selector": "[data-id=\"52b554d7\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": true,
+      "selector": "[data-id=\"52b554d7\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "[data-id=\"3b43e6a3\"] > div > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "#menu-main-navigation-2 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#offcanvas-custom-1389",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#offcanvas-custom-1389",
+      "text": "",
+      "ctx": "sticky-header",
+      "visible": false,
+      "selector": "[data-id=\"52b554d7\"] > div > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"fd8c743\"] > div > a"
+    },
+    {
+      "href": "tel:+18884567890",
+      "abs": "tel:+18884567890",
+      "text": "+919310766684",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"50052fe\"] > div > div > h2 > span > a"
+    },
+    {
+      "href": "mailto:info@loremips.com",
+      "abs": "mailto:info@loremips.com",
+      "text": "hello@elivatr.com",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"56ca759\"] > div > div > h2 > span > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"bb040bb\"] > div > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/blog/",
+      "abs": "https://elivatr.com/blog/",
+      "text": "Blog",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/career/",
+      "abs": "https://elivatr.com/career/",
+      "text": "Career",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/privacy-policy/",
+      "abs": "https://elivatr.com/privacy-policy/",
+      "text": "Privacy",
+      "ctx": "footer",
+      "visible": true,
+      "selector": "[data-id=\"a22a666\"] > div > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#swm-page > div:nth-of-type(4) > div > div:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"6f4facf8\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-1 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"7ac392e\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"9e7baeb\"] > div > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#swm-page > div:nth-of-type(6) > div > div:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"6f4facf8\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"2942f901\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/work/",
+      "abs": "https://elivatr.com/work/",
+      "text": "Work",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "#",
+      "abs": "https://elivatr.com/saldah-whisky-packging-design/#",
+      "text": "Services",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/brand-identity/",
+      "abs": "https://elivatr.com/brand-identity/",
+      "text": "Brand Identity",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://elivatr.com/packaging-design/",
+      "abs": "https://elivatr.com/packaging-design/",
+      "text": "Packaging Design",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://elivatr.com/social-media-marketing/",
+      "abs": "https://elivatr.com/social-media-marketing/",
+      "text": "Social Media Marketing",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/google-meta-ads/",
+      "abs": "https://elivatr.com/google-meta-ads/",
+      "text": "Google/Meta ads",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/website-development/",
+      "abs": "https://elivatr.com/website-development/",
+      "text": "Website Development",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/seo/",
+      "abs": "https://elivatr.com/seo/",
+      "text": "SEO",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(2) > ul > li:nth-of-type(6) > a"
+    },
+    {
+      "href": "https://elivatr.com/about/",
+      "abs": "https://elivatr.com/about/",
+      "text": "About",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://elivatr.com/case-studies/",
+      "abs": "https://elivatr.com/case-studies/",
+      "text": "Case Studies",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://elivatr.com/contact/",
+      "abs": "https://elivatr.com/contact/",
+      "text": "Contact",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "#menu-main-navigation-3 > li:nth-of-type(5) > a"
+    },
+    {
+      "href": "https://elivatr.com/",
+      "abs": "https://elivatr.com/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"7ac392e\"] > div > a"
+    },
+    {
+      "href": "https://www.facebook.com/elivatr",
+      "abs": "https://www.facebook.com/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "href": "https://www.instagram.com/elivatr_/",
+      "abs": "https://www.instagram.com/elivatr_/",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "href": "https://www.linkedin.com/company/elivatrs",
+      "abs": "https://www.linkedin.com/company/elivatrs",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "href": "https://www.behance.net/elivatr",
+      "abs": "https://www.behance.net/elivatr",
+      "text": "",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"cf6193d\"] > div > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "href": "https://calendly.com/thegauravpy",
+      "abs": "https://calendly.com/thegauravpy",
+      "text": "Schedule a Call",
+      "ctx": "off-canvas",
+      "visible": false,
+      "selector": "[data-id=\"9e7baeb\"] > div > a"
+    }
+  ],
+  "forms": [],
+  "seo": {
+    "url": "https://elivatr.com/saldah-whisky-packging-design/",
+    "title": "Whisky Packging DesignElivatr",
+    "lang": "en-US",
+    "description": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://elivatr.com/saldah-whisky-packging-design/",
+    "themeColor": null,
+    "og": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Whisky Packging Design",
+      "og:description": "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand We created a premium whisky packaging and label design for Saldah, focused on strong retail shelf presence and brand recognition. The project included bottle label design, monocarton packaging, and product visualization, delivering a cohesive alcohol branding system optimized for […]",
+      "og:url": "https://elivatr.com/saldah-whisky-packging-design/",
+      "og:site_name": "Elivatr",
+      "article:publisher": "https://www.facebook.com/elivatr",
+      "article:modified_time": "2026-04-06T08:36:55+00:00",
+      "og:image": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+      "og:image:width": "1550",
+      "og:image:height": "850",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "1 minute"
+    },
+    "other": {
+      "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+      "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://elivatr.com/saldah-whisky-packging-design/",
+            "url": "https://elivatr.com/saldah-whisky-packging-design/",
+            "name": "Whisky Packging Design",
+            "isPartOf": {
+              "@id": "https://elivatr.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://elivatr.com/saldah-whisky-packging-design/#primaryimage"
+            },
+            "image": {
+              "@id": "https://elivatr.com/saldah-whisky-packging-design/#primaryimage"
+            },
+            "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+            "datePublished": "2025-08-02T09:42:49+00:00",
+            "dateModified": "2026-04-06T08:36:55+00:00",
+            "breadcrumb": {
+              "@id": "https://elivatr.com/saldah-whisky-packging-design/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://elivatr.com/saldah-whisky-packging-design/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/saldah-whisky-packging-design/#primaryimage",
+            "url": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+            "width": 1550,
+            "height": 850,
+            "caption": "Elivatr is a noida delhi ncr india based creative packaging and marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://elivatr.com/saldah-whisky-packging-design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://elivatr.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Saldah-Whisky-Packging-Design"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://elivatr.com/#website",
+            "url": "https://elivatr.com/",
+            "name": "Elivatr",
+            "description": "Creative Agency in Noida, Delhi NCR",
+            "publisher": {
+              "@id": "https://elivatr.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://elivatr.com/#organization",
+            "name": "Elivatr",
+            "url": "https://elivatr.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://elivatr.com/#/schema/logo/image/",
+              "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+              "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+              "width": 580,
+              "height": 120,
+              "caption": "Elivatr"
+            },
+            "image": {
+              "@id": "https://elivatr.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/elivatr",
+              "https://www.instagram.com/elivatr_/",
+              "https://www.linkedin.com/company/elivatrs"
+            ]
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "type": "application/rss+xml",
+        "hreflang": null,
+        "href": "https://elivatr.com/feed/",
+        "title": "Elivatr » Feed"
+      },
+      {
+        "type": "application/rss+xml",
+        "hreflang": null,
+        "href": "https://elivatr.com/comments/feed/",
+        "title": "Elivatr » Comments Feed"
+      },
+      {
+        "type": "application/json+oembed",
+        "hreflang": null,
+        "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fsaldah-whisky-packging-design%2F",
+        "title": "oEmbed (JSON)"
+      },
+      {
+        "type": "text/xml+oembed",
+        "hreflang": null,
+        "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2Fsaldah-whisky-packging-design%2F&format=xml",
+        "title": "oEmbed (XML)"
+      },
+      {
+        "type": "application/json",
+        "hreflang": null,
+        "href": "https://elivatr.com/wp-json/wp/v2/pages/5870",
+        "title": "JSON"
+      }
+    ],
+    "h1": [],
+    "status": 200,
+    "finalUrl": "https://elivatr.com/saldah-whisky-packging-design/"
+  },
+  "reveals": [],
+  "innerTextLength": 978,
+  "documentHeight": 3386,
+  "errors": []
+}

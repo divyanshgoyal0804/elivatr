@@ -1,0 +1,845 @@
+{
+  "path": "/brand-identity/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Strategic Brand Identity That Builds Brands People Remember",
+          "src": "brand-identity.heading.92b6d0f7"
+        }
+      ]
+    },
+    {
+      "container": "fcf7adf",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Logo Design",
+          "src": "brand-identity.heading.d0dc412b",
+          "href": "#logo-design",
+          "hrefSrc": "brand-identity.heading.d0dc412b"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#logo-design",
+          "hrefSrc": "brand-identity.link.583fbc7f",
+          "src": "brand-identity.link.583fbc7f"
+        }
+      ]
+    },
+    {
+      "container": "74fa8af",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Color Pallette & Typography",
+          "src": "brand-identity.heading.17fc09ab",
+          "href": "#color",
+          "hrefSrc": "brand-identity.heading.17fc09ab"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#color",
+          "hrefSrc": "brand-identity.link.f2c0b3db",
+          "src": "brand-identity.link.f2c0b3db"
+        }
+      ]
+    },
+    {
+      "container": "78d462b",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Brand Stratigy",
+          "src": "brand-identity.heading.765912cd",
+          "href": "#Brand-stratigy",
+          "hrefSrc": "brand-identity.heading.765912cd"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#Brand-stratigy",
+          "hrefSrc": "brand-identity.link.b5d85bfd",
+          "src": "brand-identity.link.b5d85bfd"
+        }
+      ]
+    },
+    {
+      "container": "c1cda63",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Visual Language System",
+          "src": "brand-identity.heading.24d96dde",
+          "href": "#Visual-Language",
+          "hrefSrc": "brand-identity.heading.24d96dde"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#Visual-Language",
+          "hrefSrc": "brand-identity.link.84a2432f",
+          "src": "brand-identity.link.84a2432f"
+        }
+      ]
+    },
+    {
+      "container": "246395f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Stationery Design",
+          "src": "brand-identity.heading.6779c3c7",
+          "href": "#stationery",
+          "hrefSrc": "brand-identity.heading.6779c3c7"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#stationery",
+          "hrefSrc": "brand-identity.link.1fc58af9",
+          "src": "brand-identity.link.1fc58af9"
+        }
+      ]
+    },
+    {
+      "container": "90c406e",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Brand Guidlines",
+          "src": "brand-identity.heading.69c2ef3b",
+          "href": "#Brand",
+          "hrefSrc": "brand-identity.heading.69c2ef3b"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#Brand",
+          "hrefSrc": "brand-identity.link.0f8e6577",
+          "src": "brand-identity.link.0f8e6577"
+        }
+      ]
+    },
+    {
+      "container": "8701e4a",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Logo Design",
+          "src": "brand-identity.heading.6cda9f84",
+          "href": "#digital-printing",
+          "hrefSrc": "brand-identity.heading.6cda9f84"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A distinct, memorable logo that captures the soul of your brand. Designed to work seamlessly across digital and print formats.",
+          "src": "brand-identity.title.c5a11df1"
+        }
+      ]
+    },
+    {
+      "container": "b34120f",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Wordmark Logo Design",
+          "src": "brand-identity.link.eb143aa0",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.eb143aa0"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brandmark Icon Design",
+          "src": "brand-identity.link.45afe1a8",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.45afe1a8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Logo Redesign",
+          "src": "brand-identity.link.181c3aee",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.181c3aee"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Monogram and Symbolic Logos",
+          "src": "brand-identity.link.159624ce",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.159624ce"
+        }
+      ]
+    },
+    {
+      "container": "1fe69e0",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Your logo is often the first impression of your business. We design timeless, scalable logos that represent your brand across digital platforms, packaging, websites, and more.",
+          "src": "brand-identity.title.549c0ecf"
+        }
+      ]
+    },
+    {
+      "container": "d6ecc2d",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Color Palette & Typography",
+          "src": "brand-identity.heading.6b6fa2d4",
+          "href": "#clor",
+          "hrefSrc": "brand-identity.heading.6b6fa2d4"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A well-defined color scheme and font system that reflects your tone and creates visual consistency across all communication.",
+          "src": "brand-identity.title.5bdf11cc"
+        }
+      ]
+    },
+    {
+      "container": "a614a29",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brand Color System",
+          "src": "brand-identity.link.af73bf42",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.af73bf42"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Typography Style Guide",
+          "src": "brand-identity.link.cbe43c88",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.cbe43c88"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "UI/UX Font Pairing",
+          "src": "brand-identity.link.a359fa55",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.a359fa55"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Visual Identity Optimization",
+          "src": "brand-identity.link.4b1524c6",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.4b1524c6"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Colors and typography play a key role in how your brand is perceived. We build a color palette and type system that communicates your energy and improves visual brand recognition across all media.",
+          "src": "brand-identity.title.93357213"
+        }
+      ]
+    },
+    {
+      "container": "f37ad8f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Brand Strategy",
+          "src": "brand-identity.heading.6e93ed38",
+          "href": "#clor",
+          "hrefSrc": "brand-identity.heading.6e93ed38"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We help you define your brand voice, story, and positioning so you can stand out and connect with your ideal customers.",
+          "src": "brand-identity.title.95372adb"
+        }
+      ]
+    },
+    {
+      "container": "2f34b72",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brand Naming",
+          "src": "brand-identity.link.6e00c7d6",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.6e00c7d6"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brand Voice & Messaging",
+          "src": "brand-identity.link.97e1e1b1",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.97e1e1b1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Target Audience Mapping",
+          "src": "brand-identity.link.f7e3be31",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.f7e3be31"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Competitor Analysis",
+          "src": "brand-identity.link.c1b6cc16",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.c1b6cc16"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Clarity in strategy drives growth. We define your purpose, values, voice, and position in the market to ensure your brand stands out, especially in competitive markets like Delhi NCR and beyond.",
+          "src": "brand-identity.title.969e0247"
+        }
+      ]
+    },
+    {
+      "container": "4ad1943",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Visual Language System",
+          "src": "brand-identity.heading.580630f2"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A complete set of supporting elements like icons, shapes, and graphics that give your brand depth and recognizability",
+          "src": "brand-identity.title.ff0381b4"
+        }
+      ]
+    },
+    {
+      "container": "524fa50",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Custom Icon Set",
+          "src": "brand-identity.link.e16dc867",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.e16dc867"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brand Illustrations",
+          "src": "brand-identity.link.3927c477",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.3927c477"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "UI Visual System",
+          "src": "brand-identity.link.1a4e00ba",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.1a4e00ba"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Pattern and Motif Design",
+          "src": "brand-identity.link.c0711c2a",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.c0711c2a"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We go beyond logos to build flexible, scalable visual systems. Custom icons, shapes, and design motifs help make your brand instantly recognizable across social media, packaging, and presentations.",
+          "src": "brand-identity.title.389d2f9a"
+        }
+      ]
+    },
+    {
+      "container": "01f0c99",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Stationery Design",
+          "src": "brand-identity.heading.190586b6"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Custom-designed business cards, letterheads, and other essentials that leave a professional impression at every touchpoint.",
+          "src": "brand-identity.title.61c951aa"
+        }
+      ]
+    },
+    {
+      "container": "13a4788",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Business Card Design",
+          "src": "brand-identity.link.fd06ddbd",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.fd06ddbd"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Letterhead Design",
+          "src": "brand-identity.link.a7c3cc6d",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.a7c3cc6d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Envelope Design",
+          "src": "brand-identity.link.54b1ada8",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.54b1ada8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Email Signature Design",
+          "src": "brand-identity.link.70893a43",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.70893a43"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "First impressions matter. Our stationery design ensures your business card, letterhead, and communication collateral reflect trust and credibility across client meetings and documentation.",
+          "src": "brand-identity.title.2cfbc853"
+        }
+      ]
+    },
+    {
+      "container": "5a9bbc0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Brand Guidelines",
+          "src": "brand-identity.heading.972cb0a8"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A practical guide that ensures consistency in how your brand looks, sounds, and behaves as your business grows.",
+          "src": "brand-identity.title.733aba77"
+        }
+      ]
+    },
+    {
+      "container": "cbcc528",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Brand Book Design",
+          "src": "brand-identity.link.8a602ed9",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.8a602ed9"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Logo Usage Guide",
+          "src": "brand-identity.link.e1723fae",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.e1723fae"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Style Guide for Teams",
+          "src": "brand-identity.link.a3f8a351",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.a3f8a351"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Internal Brand Training Materials",
+          "src": "brand-identity.link.e0cd6ecb",
+          "href": "/contact/",
+          "hrefSrc": "brand-identity.link.e0cd6ecb"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A brand manual keeps your identity intact as your business scales. From logo usage to colors and tone, we provide a document your team and partners can follow with ease.",
+          "src": "brand-identity.title.09b1870a"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.bb399ee0",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.e1740f70",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.a5d292c6",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.4e82e348",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.a9402a80",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.6888db0c",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.6156e69e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.cbaea2e5",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.770e2fbc",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.e72139df",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.d00454b9",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.353a3efe",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.62569306",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.87ee4137",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.f10c94a5",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.a7f1e2b0",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.9c24af8e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.24cae235",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.4932d4da",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.77479ae2",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.4a085d2c",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.23439880",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.c74d9d46",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.36722ab2",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "brand-identity.image.ca1e9a02",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Brand Identity Design Agency in Noida | ElivatrElivatr",
+      "src": "brand-identity.meta.ed31cd17"
+    },
+    "description": {
+      "text": "Get a powerful brand identity for your business. Elivatr offers logo, color system, and brand guidelines for startups in Noida & Delhi NCR.",
+      "src": "brand-identity.meta.c8e0ab5a"
+    },
+    "ogTitle": {
+      "text": "Brand Identity Design Agency in Noida | Elivatr",
+      "src": "brand-identity.meta.79427e46"
+    },
+    "ogDescription": {
+      "text": "Get a powerful brand identity for your business. Elivatr offers logo, color system, and brand guidelines for startups in Noida & Delhi NCR.",
+      "src": "brand-identity.meta.7c700455"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "brand-identity.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "brand-identity.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

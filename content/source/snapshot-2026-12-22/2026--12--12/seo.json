@@ -1,0 +1,143 @@
+{
+  "url": "https://elivatr.com/2026/12/12/",
+  "title": "December 12, 2026 - ElivatrElivatr",
+  "lang": "en-US",
+  "description": null,
+  "robots": "noindex, follow",
+  "canonical": null,
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "website",
+    "og:title": "December 12, 2026 - Elivatr",
+    "og:url": "https://elivatr.com/2026/12/12/",
+    "og:site_name": "Elivatr"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://elivatr.com/2026/12/12/",
+          "url": "https://elivatr.com/2026/12/12/",
+          "name": "December 12, 2026 - Elivatr",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/2026/12/12/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/2026/12/12/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/2026/12/12/#breadcrumb"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/2026/12/12/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "width": 1600,
+          "height": 975,
+          "caption": "Social Media Marekting Agency in Noida, Delhi NCR"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/2026/12/12/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Archives for December 12, 2026"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    }
+  ],
+  "h1": [],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/2026/12/12/"
+}

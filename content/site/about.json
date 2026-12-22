@@ -1,0 +1,1172 @@
+{
+  "path": "/about/",
+  "sections": [
+    {
+      "container": "174ce416",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Elevating Brands!",
+          "src": "about.heading.09538f17"
+        }
+      ]
+    },
+    {
+      "container": "89a9d15",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "We are a creative agency in Noida, Delhi NCR. We transform startups and businesses through strategic branding, design, and marketing.",
+          "src": "about.paragraph.a590f4d3"
+        }
+      ]
+    },
+    {
+      "container": "ff0d7f0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Our Beliefs",
+          "src": "about.heading.bcbcc6d5"
+        }
+      ]
+    },
+    {
+      "container": "3eed1fa",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Client-Centric Approach",
+          "src": "about.heading.dfd0f159"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Your brand is unique, and so is our approach. We listen, collaborate, and tailor every strategy to align with your vision and business goals.",
+          "src": "about.title.7568adae"
+        }
+      ]
+    },
+    {
+      "container": "4de62ed",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Design with Impact",
+          "src": "about.heading.80ea8379"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Every design is rooted in strategy, ensuring that creativity isn't just visually appealing but also serves a clear business objective.",
+          "src": "about.title.0433ec25"
+        }
+      ]
+    },
+    {
+      "container": "852ae15",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Bold Ideas, Lasting Impact",
+          "src": "about.heading.fd4fb80d"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Your brand vision is at the heart of everything we do. We collaborate closely to bring your ideas to life while adding our strategic expertise.",
+          "src": "about.title.3a47b31e"
+        }
+      ]
+    },
+    {
+      "container": "9c2f2e8",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Results That Matter",
+          "src": "about.heading.860853df"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We leverage design aesthetics, strategy, technology, and AI to create solutions that drive business outcomes and sustainable growth.",
+          "src": "about.title.b17c3fe2"
+        }
+      ]
+    },
+    {
+      "container": "cf08e6d",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Why Elivatr?",
+          "src": "about.heading.171acd75"
+        }
+      ]
+    },
+    {
+      "container": "9fb7b18",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Your Growth, Our Mission",
+          "src": "about.heading.0dce8fa1",
+          "href": "#image",
+          "hrefSrc": "about.heading.0dce8fa1"
+        }
+      ]
+    },
+    {
+      "container": "7b4de80",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Your success is our success. We align strategies with your goals, ensuring measurable and sustainable growth.",
+          "src": "about.paragraph.aa8376b9"
+        }
+      ]
+    },
+    {
+      "container": "d3f79d5",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "End-to-End Brand Solutions",
+          "src": "about.heading.d7cb444f"
+        }
+      ]
+    },
+    {
+      "container": "cca92f9",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "From strategy to execution, we handle everything—branding, marketing, and digital growth—so you can focus on running your business.",
+          "src": "about.paragraph.e319f485"
+        }
+      ]
+    },
+    {
+      "container": "25af24a",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Reasonable Pricing",
+          "src": "about.heading.06005fd9"
+        }
+      ]
+    },
+    {
+      "container": "7e217f2",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "High-quality branding shouldn’t be out of reach. We offer competitive pricing to ensure businesses of all sizes can access premium brand solutions.",
+          "src": "about.paragraph.9e61b007"
+        }
+      ]
+    },
+    {
+      "container": "4800a77",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Unleashing Digital Growth Potential",
+          "src": "about.heading.08e02383"
+        }
+      ]
+    },
+    {
+      "container": "1c178ea",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "The digital space offers limitless opportunities. Digital branding and marketing empower businesses to build a strong online presence, win customers, and drive sustainable business growth.",
+          "src": "about.paragraph.44888f7c"
+        }
+      ]
+    },
+    {
+      "container": "9815fb1",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Growth Stats",
+          "src": "about.heading.d280074e"
+        }
+      ]
+    },
+    {
+      "container": "364c5cc",
+      "items": [
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "Projects",
+          "src": "about.stat.d48cb152"
+        },
+        {
+          "role": "stat",
+          "surface": "mobile",
+          "text": "0",
+          "src": "about.stat.0f59fbb2"
+        },
+        {
+          "role": "stat",
+          "surface": "desktop",
+          "text": "250",
+          "src": "about.stat.f068e038"
+        },
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "+",
+          "src": "about.stat.1588ae3d"
+        }
+      ]
+    },
+    {
+      "container": "5ebaebf",
+      "items": [
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "Industry",
+          "src": "about.stat.053c88cc"
+        },
+        {
+          "role": "stat",
+          "surface": "mobile",
+          "text": "0",
+          "src": "about.stat.520c7c90"
+        },
+        {
+          "role": "stat",
+          "surface": "desktop",
+          "text": "7",
+          "src": "about.stat.3a674fff"
+        },
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "+",
+          "src": "about.stat.9b512502"
+        }
+      ]
+    },
+    {
+      "container": "e51328d",
+      "items": [
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "Brands",
+          "src": "about.stat.8170dc48"
+        },
+        {
+          "role": "stat",
+          "surface": "mobile",
+          "text": "0",
+          "src": "about.stat.7386aa34"
+        },
+        {
+          "role": "stat",
+          "surface": "desktop",
+          "text": "50",
+          "src": "about.stat.a00a412b"
+        },
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "+",
+          "src": "about.stat.bcd9a855"
+        }
+      ]
+    },
+    {
+      "container": "2af3d45",
+      "items": [
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "Team",
+          "src": "about.stat.3fee2805"
+        },
+        {
+          "role": "stat",
+          "surface": "mobile",
+          "text": "0",
+          "src": "about.stat.c505af65"
+        },
+        {
+          "role": "stat",
+          "surface": "desktop",
+          "text": "20",
+          "src": "about.stat.4cc9e26e"
+        },
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "+",
+          "src": "about.stat.62c81ae7"
+        }
+      ]
+    },
+    {
+      "container": "d932eb1",
+      "items": [
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "Client Satisfaction",
+          "src": "about.stat.3b15b9a9"
+        },
+        {
+          "role": "stat",
+          "surface": "mobile",
+          "text": "0",
+          "src": "about.stat.47168876"
+        },
+        {
+          "role": "stat",
+          "surface": "desktop",
+          "text": "4.9",
+          "src": "about.stat.9c8324e1"
+        },
+        {
+          "role": "stat",
+          "surface": "both",
+          "text": "/5",
+          "src": "about.stat.23a9c3ec"
+        }
+      ]
+    },
+    {
+      "container": "cf77c0b",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "desktop",
+          "text": "Testimonials",
+          "src": "about.heading.ed636977"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "We have been working with Elivatr on our branding projects & the team has been more than helpful. They are professional & have a good turnaround time.",
+          "src": "about.testimonial.2465e20c"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Shruti Negi",
+          "src": "about.attribution.82cd8c5d",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Marketing Head",
+          "src": "about.attribution.dfc173fb"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "From concept to final design, the team at Elivatr was responsive and ensured every element was aligned with our expectations. If you’re looking for high-quality logo design and branding solutions, we highly recommend Elivatr!",
+          "src": "about.testimonial.54cc8ced"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Aman kumar",
+          "src": "about.attribution.8042fcb3",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "We worked with Mr. Gaurav for brand identity and pitch deck. It was an amazing experience with a totally committed and professional team.",
+          "src": "about.testimonial.3dd34bd9"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Amit Kumar",
+          "src": "about.attribution.bc5ad858",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.2b445150"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Very personalized and professional design quality service. Gaurav's skilled design aptitude is highly recommended.",
+          "src": "about.testimonial.32a65440"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Rome Mele",
+          "src": "about.attribution.918a8aef",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Great people, Really enjoyed working with them.",
+          "src": "about.testimonial.f96b0007"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Jaidev Kohli",
+          "src": "about.attribution.34c48a5d",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Elivatr is the go-to for all my creative graphic design requirements. I can rely on them because their work is creative and commendable. Getting the creatives delivered on time and getting constant support for my preferences in the designs makes my things easier. I'd highly recommend their branding design services.",
+          "src": "about.testimonial.ea17f70d"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Manshi",
+          "src": "about.attribution.2f3c91cc",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Great experience working with the Elivatr creative team and the best packaging design service in Noida. Highly recommend for branding services.",
+          "src": "about.testimonial.5726cbb8"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Devan",
+          "src": "about.attribution.e7213a95",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "One of the finest graphic designers has a creative mindset and will provide the best unless you get satisfied. Good Luck!",
+          "src": "about.testimonial.cfca4493"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Miilind Survey",
+          "src": "about.attribution.a9a246db",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "image",
+          "text": "aaron-burden-25846-unsplash.jpg",
+          "src": "about.image.7a3214c7",
+          "path": "/media/source/2025-07-aaron-burden-25846-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Brand Identity",
+          "src": "about.image.6d589e93",
+          "path": "/media/source/2025-07-caroline-grondin-95056-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "about.image.75676729",
+          "path": "/media/source/2025-07-zz-newsletter-2.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Social Media Marketing",
+          "src": "about.image.214cfe63",
+          "path": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "aaron-burden-25846-unsplash.jpg",
+          "src": "about.image.37bfe75c",
+          "path": "/media/source/2025-07-aaron-burden-25846-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Shruti Negi",
+          "src": "about.image.2dbc3ee5",
+          "path": "/media/source/2025-08-Shruti-Negi.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Aman kumar ",
+          "src": "about.image.ca76300c",
+          "path": "/media/source/2025-08-Aman.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Amit Kumar",
+          "src": "about.image.76f9f417",
+          "path": "/media/source/2025-08-Amit.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Rome Mele",
+          "src": "about.image.fc6926cf",
+          "path": "/media/source/2025-08-Rome-mele.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Bilal Rehman",
+          "src": "about.image.65bb6e02",
+          "path": "/media/source/2025-08-Bilal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Kaushal Goyal",
+          "src": "about.image.986fcef3",
+          "path": "/media/source/2025-08-Kaushal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "O.P Singh",
+          "src": "about.image.831ae0df",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Jaidev Kohli",
+          "src": "about.image.7159522b",
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Manshi",
+          "src": "about.image.412ed892",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Devan",
+          "src": "about.image.a1980c77",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Miilind Survey",
+          "src": "about.image.aa5ee773",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        }
+      ]
+    },
+    {
+      "container": "3f67767f",
+      "items": [
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "We have been working with Elivatr on our branding projects & the team has been more than helpful. They are professional & have a good turnaround time.",
+          "src": "about.testimonial.08c4f785"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Shruti Negi",
+          "src": "about.attribution.e35346d7",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Marketing Head",
+          "src": "about.attribution.74ac2a36"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "From concept to final design, the team at Elivatr was responsive and ensured every element was aligned with our expectations. If you’re looking for high-quality logo design and branding solutions, we highly recommend Elivatr!",
+          "src": "about.testimonial.2188c496"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Aman kumar",
+          "src": "about.attribution.862c72cd",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Marketing Head",
+          "src": "about.attribution.2f4c41ba"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "We worked with Mr. Gaurav for brand identity and pitch deck. It was an amazing experience with a totally committed and professional team.",
+          "src": "about.testimonial.6ba2b454"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Amit Kumar",
+          "src": "about.attribution.84c7a90e",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.c7336da5"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "Very personalized and professional design quality service. Gaurav's skilled design aptitude is highly recommended.",
+          "src": "about.testimonial.41a0ec0c"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Rome Mele",
+          "src": "about.attribution.3cb66105",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.11ac81c9"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Elivatr creative agency delivered exceptional results for our social media marketing needs. Their strategies & creativity boosted our company online presence, engagement, and conversions significantly. Highly recommend for anyone looking effective social media marketing solutions.",
+          "src": "about.testimonial.607dfa85"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Bilal Rehman",
+          "src": "about.attribution.b3081d07",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Director",
+          "src": "about.attribution.bd7cdbfb"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Elivatr have been extremely professional and timely in their services to us. We requested their help in complete re-branding of our corporate identity and we are more than pleased with the results. They did our logo, colours, fonts, business cards, letterheads, stationery and other items - complete suite. It has given our organisation a completely refreshed and professional look. Thanks again to Gaurav and team for their services.",
+          "src": "about.testimonial.cbe53adf"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Kaushal Goyal",
+          "src": "about.attribution.aaaff389",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Director",
+          "src": "about.attribution.5ddd368a"
+        },
+        {
+          "role": "testimonial",
+          "surface": "both",
+          "text": "Great work. A real nice team to understand designs and fuse creativity in the artwork.",
+          "src": "about.testimonial.89a587eb"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "O.P Singh",
+          "src": "about.attribution.daee066f",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Manager",
+          "src": "about.attribution.30cb23db"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "Great people, Really enjoyed working with them.",
+          "src": "about.testimonial.b133d410"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Jaidev Kohli",
+          "src": "about.attribution.81e48ae7",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.ce7e337b"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "Elivatr is the go-to for all my creative graphic design requirements. I can rely on them because their work is creative and commendable. Getting the creatives delivered on time and getting constant support for my preferences in the designs makes my things easier. I'd highly recommend their branding design services.",
+          "src": "about.testimonial.2eaf4a35"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Manshi",
+          "src": "about.attribution.9d9c6fad",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.52b1783b"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "Great experience working with the Elivatr creative team and the best packaging design service in Noida. Highly recommend for branding services.",
+          "src": "about.testimonial.0582d5f5"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Devan",
+          "src": "about.attribution.903e2264",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "both",
+          "text": "Founder",
+          "src": "about.attribution.9ffd5171"
+        },
+        {
+          "role": "testimonial",
+          "surface": "desktop",
+          "text": "One of the finest graphic designers has a creative mindset and will provide the best unless you get satisfied. Good Luck!",
+          "src": "about.testimonial.104a622a"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Miilind Survey",
+          "src": "about.attribution.2d28b651",
+          "textTransform": "uppercase"
+        },
+        {
+          "role": "attribution",
+          "surface": "desktop",
+          "text": "Founder",
+          "src": "about.attribution.158041ac"
+        },
+        {
+          "role": "image",
+          "text": "Jaidev Kohli",
+          "src": "about.image.c245b5e2",
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Manshi",
+          "src": "about.image.951b03a9",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Devan",
+          "src": "about.image.7b97383e",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Miilind Survey",
+          "src": "about.image.70bcc503",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Shruti Negi",
+          "src": "about.image.8b18abf9",
+          "path": "/media/source/2025-08-Shruti-Negi.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Aman kumar ",
+          "src": "about.image.cc0ba23d",
+          "path": "/media/source/2025-08-Aman.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Amit Kumar",
+          "src": "about.image.72541b63",
+          "path": "/media/source/2025-08-Amit.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Rome Mele",
+          "src": "about.image.d7ab69c9",
+          "path": "/media/source/2025-08-Rome-mele.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Bilal Rehman",
+          "src": "about.image.74305912",
+          "path": "/media/source/2025-08-Bilal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Kaushal Goyal",
+          "src": "about.image.34bd1bab",
+          "path": "/media/source/2025-08-Kaushal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "O.P Singh",
+          "src": "about.image.be1e8cfd",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Jaidev Kohli",
+          "src": "about.image.a4692271",
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Manshi",
+          "src": "about.image.6f67e3b9",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Devan",
+          "src": "about.image.26ce5b6b",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Miilind Survey",
+          "src": "about.image.efc380d0",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        }
+      ]
+    },
+    {
+      "container": "32cf6fc4",
+      "items": [
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.93334dd4"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.f711144b"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.979cfd3f"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.1354e28a"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.799f5799"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.30568c1c"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.b0c09333"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "let's talk",
+          "src": "about.paragraph.a727b26b"
+        }
+      ]
+    },
+    {
+      "container": "33d918b",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/contact/",
+          "hrefSrc": "about.link.d330fdd3",
+          "src": "about.link.d330fdd3"
+        }
+      ]
+    },
+    {
+      "container": "3a9622dc",
+      "items": [
+        {
+          "role": "background-image",
+          "text": "",
+          "src": "about.background-image.07514145",
+          "path": "/media/source/2025-06-robin-spielmann-591331-unsplash.webp",
+          "kind": "background",
+          "width": 1000,
+          "height": 1000,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "e07be15",
+      "items": [
+        {
+          "role": "image",
+          "text": "Brand Identity",
+          "src": "about.image.88999c3b",
+          "path": "/media/source/2025-07-caroline-grondin-95056-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "about.image.e48f3a7f",
+          "path": "/media/source/2025-07-zz-newsletter-2.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Social Media Marketing",
+          "src": "about.image.46bb8636",
+          "path": "/media/source/2025-07-ricardo-gomez-angel-223077-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "aaron-burden-25846-unsplash.jpg",
+          "src": "about.image.ac3a67f4",
+          "path": "/media/source/2025-07-aaron-burden-25846-unsplash.webp",
+          "kind": "img",
+          "width": 150,
+          "height": 150,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "About Elivatr | Creative Branding Agency in NoidaElivatr",
+      "src": "about.meta.00371c83"
+    },
+    "description": {
+      "text": "Get to know Elivatr — a bold creative agency from Noida helping startups build powerful brands across Delhi NCR and India.",
+      "src": "about.meta.dab57ed0"
+    },
+    "ogTitle": {
+      "text": "About Elivatr | Creative Branding Agency in Noida",
+      "src": "about.meta.988b96f4"
+    },
+    "ogDescription": {
+      "text": "Get to know Elivatr — a bold creative agency from Noida helping startups build powerful brands across Delhi NCR and India.",
+      "src": "about.meta.a5dae456"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "about.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "about.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

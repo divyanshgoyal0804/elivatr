@@ -1,0 +1,856 @@
+{
+  "path": "/seo/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Boost Visibility and Rank Higher on Google",
+          "src": "seo.heading.9c220a63"
+        }
+      ]
+    },
+    {
+      "container": "5174d56",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "On-Page SEO",
+          "src": "seo.heading.cf6854e1",
+          "href": "#onpage",
+          "hrefSrc": "seo.heading.cf6854e1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#onpage",
+          "hrefSrc": "seo.link.a9a94d12",
+          "src": "seo.link.a9a94d12"
+        }
+      ]
+    },
+    {
+      "container": "bb13021",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Technical SEO",
+          "src": "seo.heading.dfe04acd",
+          "href": "#technical",
+          "hrefSrc": "seo.heading.dfe04acd"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#technical",
+          "hrefSrc": "seo.link.fc05de54",
+          "src": "seo.link.fc05de54"
+        }
+      ]
+    },
+    {
+      "container": "b1a02eb",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Local SEO",
+          "src": "seo.heading.aa20bc27",
+          "href": "#local",
+          "hrefSrc": "seo.heading.aa20bc27"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#local",
+          "hrefSrc": "seo.link.0650cbcb",
+          "src": "seo.link.0650cbcb"
+        }
+      ]
+    },
+    {
+      "container": "57ae806",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Keyword Research & Strategy",
+          "src": "seo.heading.f50768d8",
+          "href": "#keyword",
+          "hrefSrc": "seo.heading.f50768d8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#keyword",
+          "hrefSrc": "seo.link.e4cde3df",
+          "src": "seo.link.e4cde3df"
+        }
+      ]
+    },
+    {
+      "container": "b32d206",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Content SEO & Blogging",
+          "src": "seo.heading.3d333cce",
+          "href": "#blogging",
+          "hrefSrc": "seo.heading.3d333cce"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#blogging",
+          "hrefSrc": "seo.link.19327e97",
+          "src": "seo.link.19327e97"
+        }
+      ]
+    },
+    {
+      "container": "2862919",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "SEO Reporting & Monitoring",
+          "src": "seo.heading.2b63546f",
+          "href": "#seo",
+          "hrefSrc": "seo.heading.2b63546f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#seo",
+          "hrefSrc": "seo.link.27dd80b9",
+          "src": "seo.link.27dd80b9"
+        }
+      ]
+    },
+    {
+      "container": "c544c63",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "On-Page SEO",
+          "src": "seo.heading.d4fb7771",
+          "href": "",
+          "hrefSrc": "seo.heading.d4fb7771"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Optimizing individual web pages to rank higher and earn more relevant traffic.",
+          "src": "seo.title.53fcf48a"
+        }
+      ]
+    },
+    {
+      "container": "01eaa08",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Meta Tags",
+          "src": "seo.link.0ffb7c23",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.0ffb7c23"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Content Optimization",
+          "src": "seo.link.802ab9d4",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.802ab9d4"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Heading Structure",
+          "src": "seo.link.29a9349e",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.29a9349e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Internal Linking",
+          "src": "seo.link.20acd11b",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.20acd11b"
+        }
+      ]
+    },
+    {
+      "container": "2411a249",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We enhance title tags, URLs, content, and internal linking for each page to improve visibility and relevance in search engines.",
+          "src": "seo.title.a3f6f21d"
+        }
+      ]
+    },
+    {
+      "container": "9fe8439",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Technical SEO",
+          "src": "seo.heading.bae051a8",
+          "href": "",
+          "hrefSrc": "seo.heading.bae051a8"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Ensuring your site is crawlable, fast, and mobile-friendly.",
+          "src": "seo.title.251315b3"
+        }
+      ]
+    },
+    {
+      "container": "5919094",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Sitemap Submission",
+          "src": "seo.link.8695c7e6",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.8695c7e6"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Schema Markup",
+          "src": "seo.link.a0ef9692",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.a0ef9692"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "404 Fixes",
+          "src": "seo.link.0f1d9a15",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.0f1d9a15"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Mobile Optimization",
+          "src": "seo.link.af5ce980",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.af5ce980"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We fix back-end issues like speed, indexing, broken links, and mobile UX that affect SEO performance.",
+          "src": "seo.title.fe1ba8ae"
+        }
+      ]
+    },
+    {
+      "container": "cf5b7f6",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Local SEO",
+          "src": "seo.heading.d5a0b0fa",
+          "href": "",
+          "hrefSrc": "seo.heading.d5a0b0fa"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Targeting regional keywords and maps to dominate location-based searches.",
+          "src": "seo.title.ac1eb5eb"
+        }
+      ]
+    },
+    {
+      "container": "0e04ce0",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "GMB Optimization",
+          "src": "seo.link.a7dcaa35",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.a7dcaa35"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Location Pages",
+          "src": "seo.link.d58ae3a9",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.d58ae3a9"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Local Listings",
+          "src": "seo.link.712b598d",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.712b598d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "NAP Consistency",
+          "src": "seo.link.7191a7a0",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.7191a7a0"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We optimize your Google Business Profile and citations to help you rank in local searches across Delhi NCR and beyond.",
+          "src": "seo.title.bb81ce11"
+        }
+      ]
+    },
+    {
+      "container": "50a2fdd",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Keyword Research & Strategy",
+          "src": "seo.heading.eb4a6abd",
+          "href": "",
+          "hrefSrc": "seo.heading.eb4a6abd"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Identifying high-intent keywords that match your target customer’s search habits",
+          "src": "seo.title.fb255ccf"
+        }
+      ]
+    },
+    {
+      "container": "fd03ca7",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Keyword Mapping",
+          "src": "seo.link.a2cdace9",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.a2cdace9"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Long-Tail Strategy",
+          "src": "seo.link.62273a8d",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.62273a8d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Competitor Keywords",
+          "src": "seo.link.219b6cbd",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.219b6cbd"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Keyword Volume Analysis",
+          "src": "seo.link.ec94d848",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.ec94d848"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We find and cluster keywords your potential clients use, then build an SEO plan focused on conversions",
+          "src": "seo.title.85e9b6fc"
+        }
+      ]
+    },
+    {
+      "container": "d879228",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Content SEO & Blogging",
+          "src": "seo.heading.a0414058",
+          "href": "",
+          "hrefSrc": "seo.heading.a0414058"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Publishing optimized articles to build authority and bring in organic traffic.",
+          "src": "seo.title.4eebdfcb"
+        }
+      ]
+    },
+    {
+      "container": "571eada",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Monthly Blog Calendar",
+          "src": "seo.link.ffaff4e0",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.ffaff4e0"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Article Writing",
+          "src": "seo.link.53b5b222",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.53b5b222"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Internal Link Building",
+          "src": "seo.link.615440b5",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.615440b5"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Topic Research",
+          "src": "seo.link.17e33652",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.17e33652"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We write value-driven blog posts and service content that improve your domain authority and search presence.",
+          "src": "seo.title.98929003"
+        }
+      ]
+    },
+    {
+      "container": "8eefa68",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "SEO Reporting & Monitoring",
+          "src": "seo.heading.d30ff7ac",
+          "href": "",
+          "hrefSrc": "seo.heading.d30ff7ac"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Monthly SEO reports and continuous performance tracking.",
+          "src": "seo.title.f8243280"
+        }
+      ]
+    },
+    {
+      "container": "427069f",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Rank Tracker Setup",
+          "src": "seo.link.e1b9593f",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.e1b9593f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "GA4 Integration",
+          "src": "seo.link.02607f70",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.02607f70"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Keyword Reports",
+          "src": "seo.link.01adf123",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.01adf123"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Site Health Monitoring",
+          "src": "seo.link.14b416da",
+          "href": "/contact/",
+          "hrefSrc": "seo.link.14b416da"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We track rankings, traffic, and technical health, sending reports and insights that guide ongoing SEO improvement.",
+          "src": "seo.title.8cfb0b81"
+        }
+      ]
+    },
+    {
+      "container": "22283164",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.95ef8811",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.8cea8e66",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.20d23f83",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.64b49b48",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.df89a1b7",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.e3036fcd",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.0b4a595f",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.3b48d7d8",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.7739a12c",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.39b498fa",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.3661e88f",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.b9760721",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.07cf1e6f",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.54c88636",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.facc2d57",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.c60f880a",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.17408d0b",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.546125c3",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.e7db1417",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.96523175",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.7f481ee3",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.c2f4813f",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.3c85be07",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.22bf3424",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "seo.image.bc863fbf",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "SEO Services Company in Noida | Elivatr MarketingElivatr",
+      "src": "seo.meta.05cdae50"
+    },
+    "description": {
+      "text": "Rank higher with Elivatr’s SEO services. We offer on-page, local & technical SEO for startups and businesses across Noida & Delhi NCR.",
+      "src": "seo.meta.0d249dd5"
+    },
+    "ogTitle": {
+      "text": "SEO Services Company in Noida | Elivatr Marketing",
+      "src": "seo.meta.97c4124e"
+    },
+    "ogDescription": {
+      "text": "Rank higher with Elivatr’s SEO services. We offer on-page, local & technical SEO for startups and businesses across Noida & Delhi NCR.",
+      "src": "seo.meta.4ef3e85a"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "seo.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "seo.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

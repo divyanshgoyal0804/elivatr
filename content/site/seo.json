@@ -1,0 +1,1036 @@
+{
+  "pages": {
+    "/2026/09/": {
+      "title": {
+        "text": "September 2026 - ElivatrElivatr",
+        "src": "2026--09.meta.636b5695"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "September 2026 - Elivatr",
+        "src": "2026--09.meta.6210e0bf"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "2026--09.meta.a775209b"
+      },
+      "ogType": {
+        "text": "website",
+        "src": "2026--09.meta.1175eb61"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": null,
+      "robots": "noindex, follow",
+      "ogImage": null,
+      "slug": "2026--09",
+      "classification": "archive-reachable"
+    },
+    "/2026/09/25/": {
+      "title": {
+        "text": "September 25, 2026 - ElivatrElivatr",
+        "src": "2026--09--25.meta.e0889876"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "September 25, 2026 - Elivatr",
+        "src": "2026--09--25.meta.eaa122c9"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "2026--09--25.meta.a775209b"
+      },
+      "ogType": {
+        "text": "website",
+        "src": "2026--09--25.meta.1175eb61"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": null,
+      "robots": "noindex, follow",
+      "ogImage": null,
+      "slug": "2026--09--25",
+      "classification": "public-page"
+    },
+    "/2026/12/": {
+      "title": {
+        "text": "December 2026 - ElivatrElivatr",
+        "src": "2026--12.meta.60c21523"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "December 2026 - Elivatr",
+        "src": "2026--12.meta.3ac360b7"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "2026--12.meta.a775209b"
+      },
+      "ogType": {
+        "text": "website",
+        "src": "2026--12.meta.1175eb61"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": null,
+      "robots": "noindex, follow",
+      "ogImage": null,
+      "slug": "2026--12",
+      "classification": "archive-reachable"
+    },
+    "/2026/12/12/": {
+      "title": {
+        "text": "December 12, 2026 - ElivatrElivatr",
+        "src": "2026--12--12.meta.569cf287"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "December 12, 2026 - Elivatr",
+        "src": "2026--12--12.meta.93fb8806"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "2026--12--12.meta.a775209b"
+      },
+      "ogType": {
+        "text": "website",
+        "src": "2026--12--12.meta.1175eb61"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": null,
+      "robots": "noindex, follow",
+      "ogImage": null,
+      "slug": "2026--12--12",
+      "classification": "public-page"
+    },
+    "/about/": {
+      "title": {
+        "text": "About Elivatr | Creative Branding Agency in NoidaElivatr",
+        "src": "about.meta.00371c83"
+      },
+      "description": {
+        "text": "Get to know Elivatr — a bold creative agency from Noida helping startups build powerful brands across Delhi NCR and India.",
+        "src": "about.meta.dab57ed0"
+      },
+      "ogTitle": {
+        "text": "About Elivatr | Creative Branding Agency in Noida",
+        "src": "about.meta.988b96f4"
+      },
+      "ogDescription": {
+        "text": "Get to know Elivatr — a bold creative agency from Noida helping startups build powerful brands across Delhi NCR and India.",
+        "src": "about.meta.a5dae456"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "about.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "about.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/about/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/07/caroline-grondin-95056-unsplash-150x150.jpg",
+      "slug": "about",
+      "classification": "public-page"
+    },
+    "/author/elivatr/": {
+      "title": {
+        "text": "Elivatr, Author at ElivatrElivatr",
+        "src": "author--elivatr.meta.c7856336"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Elivatr, Author at Elivatr",
+        "src": "author--elivatr.meta.6764487d"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "author--elivatr.meta.a775209b"
+      },
+      "ogType": {
+        "text": "profile",
+        "src": "author--elivatr.meta.2a6e7913"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/author/elivatr/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=500&d=mm&r=g",
+      "slug": "author--elivatr",
+      "classification": "archive-reachable"
+    },
+    "/author/thegauravpy/": {
+      "title": {
+        "text": "Elivatr Creative Agency, Author at ElivatrElivatr",
+        "src": "author--thegauravpy.meta.e18de999"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Elivatr Creative Agency, Author at Elivatr",
+        "src": "author--thegauravpy.meta.5d9c93e8"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "author--thegauravpy.meta.a775209b"
+      },
+      "ogType": {
+        "text": "profile",
+        "src": "author--thegauravpy.meta.2a6e7913"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/author/thegauravpy/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=500&d=mm&r=g",
+      "slug": "author--thegauravpy",
+      "classification": "archive-reachable"
+    },
+    "/blog/": {
+      "title": {
+        "text": "Branding & Marketing Blog | Elivatr InsightsElivatr",
+        "src": "blog.meta.478bb69a"
+      },
+      "description": {
+        "text": "Read branding, design & digital marketing insights from Elivatr — a creative agency in Noida helping startups scale smarter.",
+        "src": "blog.meta.e8441a2f"
+      },
+      "ogTitle": {
+        "text": "Branding & Marketing Blog | Elivatr Insights",
+        "src": "blog.meta.b8c5311f"
+      },
+      "ogDescription": {
+        "text": "Read branding, design & digital marketing insights from Elivatr — a creative agency in Noida helping startups scale smarter.",
+        "src": "blog.meta.112bcd53"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "blog.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "blog.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/blog/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+      "slug": "blog",
+      "classification": "public-page"
+    },
+    "/blum-ice-cream/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "blum-ice-cream.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "blum-ice-cream.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Ice Cream Packaging Design & Branding Project in India Premium ice cream packaging designed for strong retail shelf impact and digital use. The project included flavor-based color systems and 3D product visualization for multiple variants like blueberry, chocolate, and strawberry, ensuring brand consistency and clear differentiation across FMCG retail and […]",
+        "src": "blum-ice-cream.meta.e9c95fcb"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "blum-ice-cream.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "blum-ice-cream.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/blum-ice-cream/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2026/02/Blum_Ice_cream_Blueberry_Packaging_Design-Branding_Project_in_delhincr_India-1024x683.png",
+      "slug": "blum-ice-cream",
+      "classification": "public-page"
+    },
+    "/brand-identity/": {
+      "title": {
+        "text": "Brand Identity Design Agency in Noida | ElivatrElivatr",
+        "src": "brand-identity.meta.ed31cd17"
+      },
+      "description": {
+        "text": "Get a powerful brand identity for your business. Elivatr offers logo, color system, and brand guidelines for startups in Noida & Delhi NCR.",
+        "src": "brand-identity.meta.c8e0ab5a"
+      },
+      "ogTitle": {
+        "text": "Brand Identity Design Agency in Noida | Elivatr",
+        "src": "brand-identity.meta.79427e46"
+      },
+      "ogDescription": {
+        "text": "Get a powerful brand identity for your business. Elivatr offers logo, color system, and brand guidelines for startups in Noida & Delhi NCR.",
+        "src": "brand-identity.meta.7c700455"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "brand-identity.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "brand-identity.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/brand-identity/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "brand-identity",
+      "classification": "public-page"
+    },
+    "/career/": {
+      "title": {
+        "text": "Careers at Elivatr | Join Our Creative Team in NoidaElivatr",
+        "src": "career.meta.95bdb922"
+      },
+      "description": {
+        "text": "Looking to join a creative agency in Noida? Explore openings for designers, marketers & interns at Elivatr and build brands with purpose.",
+        "src": "career.meta.c5b65a11"
+      },
+      "ogTitle": {
+        "text": "Careers at Elivatr | Join Our Creative Team in Noida",
+        "src": "career.meta.cc180cfd"
+      },
+      "ogDescription": {
+        "text": "Looking to join a creative agency in Noida? Explore openings for designers, marketers & interns at Elivatr and build brands with purpose.",
+        "src": "career.meta.d4a782cb"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "career.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "career.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/career/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/titlebar-img1.jpg",
+      "slug": "career",
+      "classification": "public-page"
+    },
+    "/case-studies/": {
+      "title": {
+        "text": "Branding & Design Case Studies | Elivatr NoidaElivatr",
+        "src": "case-studies.meta.202039ce"
+      },
+      "description": {
+        "text": "Explore real-world branding and marketing transformations by Elivatr. See how we’ve helped businesses in Noida & Delhi NCR grow.",
+        "src": "case-studies.meta.aa576bde"
+      },
+      "ogTitle": {
+        "text": "Branding & Design Case Studies | Elivatr Noida",
+        "src": "case-studies.meta.bdda2397"
+      },
+      "ogDescription": {
+        "text": "Explore real-world branding and marketing transformations by Elivatr. See how we’ve helped businesses in Noida & Delhi NCR grow.",
+        "src": "case-studies.meta.1131d84c"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "case-studies.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "case-studies.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/case-studies/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/elementor/thumbs/zz-newsletter-2-r8s82fd0k0dn1qhaxz3jnauw5s931owza9jrkl5aq0.jpg",
+      "slug": "case-studies",
+      "classification": "public-page"
+    },
+    "/category/social-media-marketing/": {
+      "title": {
+        "text": "Social Media Marketing Archives - ElivatrElivatr",
+        "src": "category--social-media-marketing.meta.78920898"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Social Media Marketing Archives - Elivatr",
+        "src": "category--social-media-marketing.meta.91bc5a20"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "category--social-media-marketing.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "category--social-media-marketing.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/category/social-media-marketing/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "category--social-media-marketing",
+      "classification": "archive-reachable"
+    },
+    "/chandigarh-sweets-packging-design/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "chandigarh-sweets-packging-design.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "chandigarh-sweets-packging-design.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design High-visibility snack packaging designed for bhujia variants with bold typography, flavor differentiation, and retail-ready pouch layout. Focused on FMCG packaging standards and kirana shelf competition. Supports food brands in Delhi NCR looking for professional packaging design and scalable branding […]",
+        "src": "chandigarh-sweets-packging-design.meta.982efac0"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "chandigarh-sweets-packging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "chandigarh-sweets-packging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/chandigarh-sweets-packging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/07/Chandigarh-Sweets.jpg",
+      "slug": "chandigarh-sweets-packging-design",
+      "classification": "public-page"
+    },
+    "/contact/": {
+      "title": {
+        "text": "Contact Elivatr | Branding & Design Agency in NoidaElivatr",
+        "src": "contact.meta.b87f156a"
+      },
+      "description": {
+        "text": "Have a project in mind? Contact Elivatr — your creative branding and marketing partner in Noida & Delhi NCR.",
+        "src": "contact.meta.c1359333"
+      },
+      "ogTitle": {
+        "text": "Contact Elivatr | Branding & Design Agency in Noida",
+        "src": "contact.meta.c7bbc035"
+      },
+      "ogDescription": {
+        "text": "Have a project in mind? Contact Elivatr — your creative branding and marketing partner in Noida & Delhi NCR.",
+        "src": "contact.meta.09ef806b"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "contact.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "contact.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/contact/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/titlebar-img1.jpg",
+      "slug": "contact",
+      "classification": "public-page"
+    },
+    "/fineart-packaging-design/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "fineart-packaging-design.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "fineart-packaging-design.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency Retail packaging design created for a 12 & 24 shade acrylic color set with structured information hierarchy and clear product specification display. The box design improves retail shelf appeal and stationery market positioning. Suitable for manufacturers in Delhi […]",
+        "src": "fineart-packaging-design.meta.5f4ff521"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "fineart-packaging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "fineart-packaging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/fineart-packaging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/07/Fineart.jpg",
+      "slug": "fineart-packaging-design",
+      "classification": "public-page"
+    },
+    "/google-meta-ads/": {
+      "title": {
+        "text": "Google & Meta Ads Management Noida | ElivatrElivatr",
+        "src": "google-meta-ads.meta.a8fe39ac"
+      },
+      "description": {
+        "text": "Maximize your ROI with performance-driven Google & Meta ads. Elivatr helps Noida brands grow faster through targeted paid marketing.",
+        "src": "google-meta-ads.meta.0a2d29a2"
+      },
+      "ogTitle": {
+        "text": "Google & Meta Ads Management Noida | Elivatr",
+        "src": "google-meta-ads.meta.d536d578"
+      },
+      "ogDescription": {
+        "text": "Maximize your ROI with performance-driven Google & Meta ads. Elivatr helps Noida brands grow faster through targeted paid marketing.",
+        "src": "google-meta-ads.meta.0ed0c487"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "google-meta-ads.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "google-meta-ads.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/google-meta-ads/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "google-meta-ads",
+      "classification": "public-page"
+    },
+    "/": {
+      "title": {
+        "text": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCRElivatr",
+        "src": "home.meta.b309bf53"
+      },
+      "description": {
+        "text": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+        "src": "home.meta.a6bd1b91"
+      },
+      "ogTitle": {
+        "text": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCR",
+        "src": "home.meta.ea4e2c94"
+      },
+      "ogDescription": {
+        "text": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+        "src": "home.meta.211688b3"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "home.meta.a775209b"
+      },
+      "ogType": {
+        "text": "website",
+        "src": "home.meta.1175eb61"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+      "slug": "home",
+      "classification": "public-page"
+    },
+    "/how-to-choose-the-right-social-media-marketing-agency-in-noida/": {
+      "title": {
+        "text": "How to Choose the Right Social Media Marketing Agency in Noida - ElivatrElivatr",
+        "src": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.667830d5"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "How to Choose the Right Social Media Marketing Agency in Noida - Elivatr",
+        "src": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.3f2ab478"
+      },
+      "ogDescription": {
+        "text": "In 2026, having a social media presence is no longer optional for businesses. Whether you run a startup, a local business or an established company, platforms like Instagram, Facebook and LinkedIn play an important role in how customers discover, evaluate and connect with your brand. But building a strong social […]",
+        "src": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.76b60d71"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+      "slug": "how-to-choose-the-right-social-media-marketing-agency-in-noida",
+      "classification": "public-page"
+    },
+    "/nasha-nawab-whisky-packging-design/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "nasha-nawab-whisky-packging-design.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "nasha-nawab-whisky-packging-design.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR Complete whisky label design and premium bottle packaging developed for Nasha Nawab. This project covers alcohol label compliance layout, heritage illustration styling, and premium print-ready artwork. Ideal for liquor brands looking for packaging design services in Delhi NCR for […]",
+        "src": "nasha-nawab-whisky-packging-design.meta.f8d1c5b4"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "nasha-nawab-whisky-packging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "nasha-nawab-whisky-packging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/nasha-nawab-whisky-packging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/07/Nasha-Nawab-2.jpg",
+      "slug": "nasha-nawab-whisky-packging-design",
+      "classification": "public-page"
+    },
+    "/packaging-design/": {
+      "title": {
+        "text": "Packaging Design Services in Noida | Elivatr AgencyElivatr",
+        "src": "packaging-design.meta.4c62dd09"
+      },
+      "description": {
+        "text": "Stand out on shelves with impactful packaging design. Elivatr offers creative label and box packaging solutions for Noida & Delhi NCR brands.",
+        "src": "packaging-design.meta.3231d20d"
+      },
+      "ogTitle": {
+        "text": "Packaging Design Services in Noida | Elivatr Agency",
+        "src": "packaging-design.meta.48873c3d"
+      },
+      "ogDescription": {
+        "text": "Stand out on shelves with impactful packaging design. Elivatr offers creative label and box packaging solutions for Noida & Delhi NCR brands.",
+        "src": "packaging-design.meta.c24ccbd4"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "packaging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "packaging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/packaging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "packaging-design",
+      "classification": "public-page"
+    },
+    "/portfolio-item/about-intraglobe/": {
+      "title": {
+        "text": "About Intraglobe - ElivatrElivatr",
+        "src": "portfolio-item--about-intraglobe.meta.4b364095"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "About Intraglobe - Elivatr",
+        "src": "portfolio-item--about-intraglobe.meta.2c77e20f"
+      },
+      "ogDescription": {
+        "text": "About Intraglobe Intraglobe connects global talent with international employers through recruitment, executive search, payroll, HR, visa and immigration solutions, helping businesses build and manage their global workforce. The Challenge 15+ years of industry expertise. A brand that didn’t show it.Inconsistent branding across their digital presence and marketing materials made the […]",
+        "src": "portfolio-item--about-intraglobe.meta.f72a10c6"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "portfolio-item--about-intraglobe.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "portfolio-item--about-intraglobe.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/portfolio-item/about-intraglobe/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/pf13.jpg",
+      "slug": "portfolio-item--about-intraglobe",
+      "classification": "portfolio-item-reachable"
+    },
+    "/privacy-policy/": {
+      "title": {
+        "text": "Privacy Policy - ElivatrElivatr",
+        "src": "privacy-policy.meta.b175c11e"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Privacy Policy - Elivatr",
+        "src": "privacy-policy.meta.b6c4837d"
+      },
+      "ogDescription": {
+        "text": "Who we are Suggested text: Our website address is: https://elivatr.com. Comments Suggested text: When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection. An anonymized string created from your […]",
+        "src": "privacy-policy.meta.17239ebf"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "privacy-policy.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "privacy-policy.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/privacy-policy/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "privacy-policy",
+      "classification": "public-page"
+    },
+    "/saldah-ad-whisky-packaging/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "saldah-ad-whisky-packaging.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "saldah-ad-whisky-packaging.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Whisky Label Design and Premium Liquor Packaging For the Saldah After Dark variant, we designed a premium whisky label and packaging system emphasizing dark luxury aesthetics and clear product differentiation. The design improves shelf impact, strengthens brand recall, and supports consistent alcohol branding across multiple variants and retail environments.",
+        "src": "saldah-ad-whisky-packaging.meta.59132896"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "saldah-ad-whisky-packaging.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "saldah-ad-whisky-packaging.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/saldah-ad-whisky-packaging/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+      "slug": "saldah-ad-whisky-packaging",
+      "classification": "orphan-not-linked"
+    },
+    "/saldah-whisky-packging-design/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "saldah-whisky-packging-design.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "saldah-whisky-packging-design.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand We created a premium whisky packaging and label design for Saldah, focused on strong retail shelf presence and brand recognition. The project included bottle label design, monocarton packaging, and product visualization, delivering a cohesive alcohol branding system optimized for […]",
+        "src": "saldah-whisky-packging-design.meta.19a49577"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "saldah-whisky-packging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "saldah-whisky-packging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/saldah-whisky-packging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/08/Saldah-AD-1.jpg",
+      "slug": "saldah-whisky-packging-design",
+      "classification": "public-page"
+    },
+    "/seo/": {
+      "title": {
+        "text": "SEO Services Company in Noida | Elivatr MarketingElivatr",
+        "src": "seo.meta.05cdae50"
+      },
+      "description": {
+        "text": "Rank higher with Elivatr’s SEO services. We offer on-page, local & technical SEO for startups and businesses across Noida & Delhi NCR.",
+        "src": "seo.meta.0d249dd5"
+      },
+      "ogTitle": {
+        "text": "SEO Services Company in Noida | Elivatr Marketing",
+        "src": "seo.meta.97c4124e"
+      },
+      "ogDescription": {
+        "text": "Rank higher with Elivatr’s SEO services. We offer on-page, local & technical SEO for startups and businesses across Noida & Delhi NCR.",
+        "src": "seo.meta.4ef3e85a"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "seo.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "seo.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/seo/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "seo",
+      "classification": "public-page"
+    },
+    "/social-media-marketing/": {
+      "title": {
+        "text": "Social Media Marketing Services Noida | ElivatrElivatr",
+        "src": "social-media-marketing.meta.1a4d949b"
+      },
+      "description": {
+        "text": "Grow your brand online with Elivatr’s social media marketing services in Noida. Content, ads & strategy for Delhi NCR startups.",
+        "src": "social-media-marketing.meta.417064e6"
+      },
+      "ogTitle": {
+        "text": "Social Media Marketing Services Noida | Elivatr",
+        "src": "social-media-marketing.meta.236b53f8"
+      },
+      "ogDescription": {
+        "text": "Grow your brand online with Elivatr’s social media marketing services in Noida. Content, ads & strategy for Delhi NCR startups.",
+        "src": "social-media-marketing.meta.49a8eeeb"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "social-media-marketing.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "social-media-marketing.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/social-media-marketing/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "social-media-marketing",
+      "classification": "public-page"
+    },
+    "/social-media-marketing-agency-in-noida-2/": {
+      "title": {
+        "text": "Social Media Marketing Agency in Noida - ElivatrElivatr",
+        "src": "social-media-marketing-agency-in-noida-2.meta.d9792f17"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Social Media Marketing Agency in Noida - Elivatr",
+        "src": "social-media-marketing-agency-in-noida-2.meta.4db957b3"
+      },
+      "ogDescription": {
+        "text": "Social Media Marketing might look simple. But, only until you actually invest time and money. Social Media Marketing goes beyond creating and publishing posts.",
+        "src": "social-media-marketing-agency-in-noida-2.meta.e8b608d7"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "social-media-marketing-agency-in-noida-2.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "social-media-marketing-agency-in-noida-2.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/social-media-marketing-agency-in-noida-2/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+      "slug": "social-media-marketing-agency-in-noida-2",
+      "classification": "public-page"
+    },
+    "/tag/social-media-marketing/": {
+      "title": {
+        "text": "Social Media Marketing Archives - ElivatrElivatr",
+        "src": "tag--social-media-marketing.meta.78920898"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Social Media Marketing Archives - Elivatr",
+        "src": "tag--social-media-marketing.meta.91bc5a20"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "tag--social-media-marketing.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "tag--social-media-marketing.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/tag/social-media-marketing/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "tag--social-media-marketing",
+      "classification": "archive-reachable"
+    },
+    "/tag/social-media-marketing-agency-in-noida/": {
+      "title": {
+        "text": "Social Media Marketing Agency in Noida Archives - ElivatrElivatr",
+        "src": "tag--social-media-marketing-agency-in-noida.meta.52438970"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Social Media Marketing Agency in Noida Archives - Elivatr",
+        "src": "tag--social-media-marketing-agency-in-noida.meta.9a54dfc1"
+      },
+      "ogDescription": null,
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "tag--social-media-marketing-agency-in-noida.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "tag--social-media-marketing-agency-in-noida.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/tag/social-media-marketing-agency-in-noida/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "tag--social-media-marketing-agency-in-noida",
+      "classification": "archive-reachable"
+    },
+    "/terms-of-service/": {
+      "title": {
+        "text": "Terms of Service - ElivatrElivatr",
+        "src": "terms-of-service.meta.c5592fea"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Terms of Service - Elivatr",
+        "src": "terms-of-service.meta.cb602817"
+      },
+      "ogDescription": {
+        "text": "Terms of Service 1. Scope of Work All projects will be executed according to the agreed scope, deliverables, timelines, and revisions. Any additional requirements outside the agreed scope may be charged separately. 2. Payment Terms A 100% advance payment is required before work begins, unless otherwise agreed in writing. Work […]",
+        "src": "terms-of-service.meta.5a4485f9"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "terms-of-service.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "terms-of-service.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/terms-of-service/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "terms-of-service",
+      "classification": "orphan-not-linked"
+    },
+    "/website-development/": {
+      "title": {
+        "text": "Website Design & Development in Noida | ElivatrElivatr",
+        "src": "website-development.meta.ffef393e"
+      },
+      "description": {
+        "text": "Professional website development for startups & businesses. Elivatr builds fast, SEO-friendly websites in Noida and Delhi NCR.",
+        "src": "website-development.meta.035af82e"
+      },
+      "ogTitle": {
+        "text": "Website Design & Development in Noida | Elivatr",
+        "src": "website-development.meta.e948116b"
+      },
+      "ogDescription": {
+        "text": "Professional website development for startups & businesses. Elivatr builds fast, SEO-friendly websites in Noida and Delhi NCR.",
+        "src": "website-development.meta.07634047"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "website-development.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "website-development.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/website-development/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2024/03/services2.jpg",
+      "slug": "website-development",
+      "classification": "public-page"
+    },
+    "/whisky-packging-design/": {
+      "title": {
+        "text": "Whisky Packging DesignElivatr",
+        "src": "whisky-packging-design.meta.b6300f01"
+      },
+      "description": null,
+      "ogTitle": {
+        "text": "Whisky Packging Design",
+        "src": "whisky-packging-design.meta.4eab26eb"
+      },
+      "ogDescription": {
+        "text": "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand We created a premium whisky packaging and label design for Saldah, focused on strong retail shelf presence and brand recognition. The project included bottle label design, monocarton packaging, and product visualization, delivering a cohesive alcohol branding system optimized for […]",
+        "src": "whisky-packging-design.meta.19a49577"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "whisky-packging-design.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "whisky-packging-design.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/whisky-packging-design/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": "https://elivatr.com/wp-content/uploads/2025/08/Elivatr_creative_marketing_agency_delhi_ncr.jpg",
+      "slug": "whisky-packging-design",
+      "classification": "public-page"
+    },
+    "/work/": {
+      "title": {
+        "text": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCRElivatr",
+        "src": "work.meta.5dbf5840"
+      },
+      "description": {
+        "text": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+        "src": "work.meta.817ea2e2"
+      },
+      "ogTitle": {
+        "text": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCR",
+        "src": "work.meta.9fe2ebfc"
+      },
+      "ogDescription": {
+        "text": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+        "src": "work.meta.84699dc0"
+      },
+      "ogSiteName": {
+        "text": "Elivatr",
+        "src": "work.meta.a775209b"
+      },
+      "ogType": {
+        "text": "article",
+        "src": "work.meta.6579d9ba"
+      },
+      "twitterTitle": null,
+      "twitterDescription": null,
+      "canonical": "https://elivatr.com/work/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "ogImage": null,
+      "slug": "work",
+      "classification": "public-page"
+    }
+  }
+}

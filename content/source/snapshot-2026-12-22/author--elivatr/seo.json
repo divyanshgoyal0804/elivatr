@@ -1,0 +1,180 @@
+{
+  "url": "https://elivatr.com/author/elivatr/",
+  "title": "Elivatr, Author at ElivatrElivatr",
+  "lang": "en-US",
+  "description": null,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/author/elivatr/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "profile",
+    "og:title": "Elivatr, Author at Elivatr",
+    "og:url": "https://elivatr.com/author/elivatr/",
+    "og:site_name": "Elivatr",
+    "og:image": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=500&d=mm&r=g"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://elivatr.com/author/elivatr/",
+          "url": "https://elivatr.com/author/elivatr/",
+          "name": "Elivatr, Author at Elivatr",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/author/elivatr/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/author/elivatr/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/author/elivatr/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/author/elivatr/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/author/elivatr/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-1.15.40-PM.jpeg",
+          "width": 1600,
+          "height": 975,
+          "caption": "Social Media Marekting Agency in Noida, Delhi NCR"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/author/elivatr/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Archives for Elivatr"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://elivatr.com/#/schema/person/a7a6edc00271e46f66c7105b5423861b",
+          "name": "Elivatr",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=96&d=mm&r=g",
+            "url": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=96&d=mm&r=g",
+            "contentUrl": "https://secure.gravatar.com/avatar/77567b441995f9469772d141e540b6e6ffc4b40c3d96c287c312175c72ff4d62?s=96&d=mm&r=g",
+            "caption": "Elivatr"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://elivatr.com/author/elivatr/"
+          }
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/author/elivatr/feed/",
+      "title": "Elivatr » Posts by Elivatr Feed"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/users/4",
+      "title": "JSON"
+    }
+  ],
+  "h1": [],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/author/elivatr/"
+}

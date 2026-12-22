@@ -1,0 +1,1184 @@
+{
+  "path": "/social-media-marketing/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Content That Connects, Strategy That Converts",
+          "src": "social-media-marketing.heading.31b88906"
+        }
+      ]
+    },
+    {
+      "container": "eef7f74",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Content Calendar & Planning",
+          "src": "social-media-marketing.heading.469eb916",
+          "href": "#content",
+          "hrefSrc": "social-media-marketing.heading.469eb916"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#content",
+          "hrefSrc": "social-media-marketing.link.e1d6cae6",
+          "src": "social-media-marketing.link.e1d6cae6"
+        }
+      ]
+    },
+    {
+      "container": "aa5c678",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Creative Post Design",
+          "src": "social-media-marketing.heading.2f7ab5c4",
+          "href": "#creative",
+          "hrefSrc": "social-media-marketing.heading.2f7ab5c4"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#creative",
+          "hrefSrc": "social-media-marketing.link.0c6143f8",
+          "src": "social-media-marketing.link.0c6143f8"
+        }
+      ]
+    },
+    {
+      "container": "92cb6fa",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Copywriting For Captions",
+          "src": "social-media-marketing.heading.5e03e79f",
+          "href": "#copywriting",
+          "hrefSrc": "social-media-marketing.heading.5e03e79f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#copywriting",
+          "hrefSrc": "social-media-marketing.link.9583201d",
+          "src": "social-media-marketing.link.9583201d"
+        }
+      ]
+    },
+    {
+      "container": "3917686",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Reel & Motion Design",
+          "src": "social-media-marketing.heading.faa11392",
+          "href": "#reel",
+          "hrefSrc": "social-media-marketing.heading.faa11392"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#reel",
+          "hrefSrc": "social-media-marketing.link.0a756f86",
+          "src": "social-media-marketing.link.0a756f86"
+        }
+      ]
+    },
+    {
+      "container": "e8f4629",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Platform Management",
+          "src": "social-media-marketing.heading.b318b31c",
+          "href": "#platform",
+          "hrefSrc": "social-media-marketing.heading.b318b31c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#platform",
+          "hrefSrc": "social-media-marketing.link.c8df34f1",
+          "src": "social-media-marketing.link.c8df34f1"
+        }
+      ]
+    },
+    {
+      "container": "6184396",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Influencer Integration & Collaboration Posts",
+          "src": "social-media-marketing.heading.ead0a0d2",
+          "href": "#influencer",
+          "hrefSrc": "social-media-marketing.heading.ead0a0d2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#influencer",
+          "hrefSrc": "social-media-marketing.link.c15b9180",
+          "src": "social-media-marketing.link.c15b9180"
+        }
+      ]
+    },
+    {
+      "container": "13685a5",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Content Calendar & Planning",
+          "src": "social-media-marketing.heading.33e5751f",
+          "href": "#digital-printing",
+          "hrefSrc": "social-media-marketing.heading.33e5751f"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "A clear monthly posting strategy with content buckets, themes, and goals.",
+          "src": "social-media-marketing.title.cd141287"
+        }
+      ]
+    },
+    {
+      "container": "6accfa5",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Campaign Planning",
+          "src": "social-media-marketing.link.a5f9d85a",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.a5f9d85a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Seasonal Calendar",
+          "src": "social-media-marketing.link.81ac8fe3",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.81ac8fe3"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Post Scheduling",
+          "src": "social-media-marketing.link.504b79be",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.504b79be"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Story Integration",
+          "src": "social-media-marketing.link.e2b90ed2",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.e2b90ed2"
+        }
+      ]
+    },
+    {
+      "container": "2411a249",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We plan ahead with monthly calendars that align your brand goals with high-performing content styles, holidays, and audience habits.",
+          "src": "social-media-marketing.title.4d42eee9"
+        }
+      ]
+    },
+    {
+      "container": "d0fe495",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Creative Post Design",
+          "src": "social-media-marketing.heading.cf177f18",
+          "href": "#digital-printing",
+          "hrefSrc": "social-media-marketing.heading.cf177f18"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Visually engaging static and carousel creatives optimized for each platform.",
+          "src": "social-media-marketing.title.e25f5046"
+        }
+      ]
+    },
+    {
+      "container": "50c6def",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Carousel Creatives",
+          "src": "social-media-marketing.link.8306a28d",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.8306a28d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Platform-Specific Sizes",
+          "src": "social-media-marketing.link.275189c7",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.275189c7"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Product Promos",
+          "src": "social-media-marketing.link.c1a4c3ac",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.c1a4c3ac"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Announcement Posts",
+          "src": "social-media-marketing.link.d19cfa39",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.d19cfa39"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "From bold visuals to clean design, we create graphics that grab attention and express your brand clearly in-feed.",
+          "src": "social-media-marketing.title.173d382d"
+        }
+      ]
+    },
+    {
+      "container": "c06f16f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Copywriting For Caption",
+          "src": "social-media-marketing.heading.3bfffcfd",
+          "href": "",
+          "hrefSrc": "social-media-marketing.heading.3bfffcfd"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Impactful, on-brand text that educates, entertains, or sells.",
+          "src": "social-media-marketing.title.9adb677e"
+        }
+      ]
+    },
+    {
+      "container": "e46aff7",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Hook-based Captions",
+          "src": "social-media-marketing.link.7b2a2c07",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.7b2a2c07"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Call-to-Actions",
+          "src": "social-media-marketing.link.c17576c9",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.c17576c9"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Hashtag Strategy",
+          "src": "social-media-marketing.link.344182e8",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.344182e8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Story Copy",
+          "src": "social-media-marketing.link.89b71835",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.89b71835"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We write captions that feel human, build emotion, and drive action—fitting your audience, tone, and platform.",
+          "src": "social-media-marketing.title.d2063e8c"
+        }
+      ]
+    },
+    {
+      "container": "50dd0ff",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Reel & Motion Design",
+          "src": "social-media-marketing.heading.ea8ef864",
+          "href": "#digital-printing",
+          "hrefSrc": "social-media-marketing.heading.ea8ef864"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Short-form video content that helps you go viral and stay memorable.",
+          "src": "social-media-marketing.title.7d982577"
+        }
+      ]
+    },
+    {
+      "container": "550d650",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Branded Reels",
+          "src": "social-media-marketing.link.c7881100",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.c7881100"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Animation for Posts",
+          "src": "social-media-marketing.link.be8a97fc",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.be8a97fc"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Before/After Videos",
+          "src": "social-media-marketing.link.8e111657",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.8e111657"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Trending Audio Integration",
+          "src": "social-media-marketing.link.a206fa54",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.a206fa54"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We produce Reels, animated posts, and motion graphics that stop the scroll and keep your content fresh and algorithm-friendly.",
+          "src": "social-media-marketing.title.ec5b10c0"
+        }
+      ]
+    },
+    {
+      "container": "18e7a16",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Platform management",
+          "src": "social-media-marketing.heading.0d5198e6",
+          "href": "",
+          "hrefSrc": "social-media-marketing.heading.0d5198e6"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "From posting to community response, we handle your platforms end-to-end.",
+          "src": "social-media-marketing.title.1225e880"
+        }
+      ]
+    },
+    {
+      "container": "7a2e7d2",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Scheduling Tools Setup",
+          "src": "social-media-marketing.link.cc61fc4a",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.cc61fc4a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Reporting",
+          "src": "social-media-marketing.link.ef0855d2",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.ef0855d2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Comment Replies",
+          "src": "social-media-marketing.link.f91d7a14",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.f91d7a14"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "DMs Support",
+          "src": "social-media-marketing.link.4eb2847f",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.4eb2847f"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We publish content, track performance, respond to comments, and keep your online presence alive and engaging.",
+          "src": "social-media-marketing.title.6e0c123d"
+        }
+      ]
+    },
+    {
+      "container": "b6572c1",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Influencer Integration & Collaboration Posts",
+          "src": "social-media-marketing.heading.84661775",
+          "href": "",
+          "hrefSrc": "social-media-marketing.heading.84661775"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We help you team up with creators and amplify branded content.",
+          "src": "social-media-marketing.title.bcd475cf"
+        }
+      ]
+    },
+    {
+      "container": "6df7e09",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Creator Sourcing",
+          "src": "social-media-marketing.link.36e59a7e",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.36e59a7e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Reel Collabs",
+          "src": "social-media-marketing.link.42bf67e1",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.42bf67e1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Product Reviews",
+          "src": "social-media-marketing.link.d9fc3582",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.d9fc3582"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Regional Creator Tie-Ups",
+          "src": "social-media-marketing.link.9df3f19d",
+          "href": "/contact/",
+          "hrefSrc": "social-media-marketing.link.9df3f19d"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We coordinate with influencers to co-create content that builds trust and expands your reach through credible voices.",
+          "src": "social-media-marketing.title.3707f1d2"
+        }
+      ]
+    },
+    {
+      "container": "c2b4d41",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Frequently Asked Questions",
+          "src": "social-media-marketing.heading.ab600d3e",
+          "href": "",
+          "hrefSrc": "social-media-marketing.heading.ab600d3e"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "1. What does a social media marketing agency do?",
+          "src": "social-media-marketing.title.63ead959"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "A social media marketing agency helps businesses plan, create and manage content across platforms like Instagram, Facebook, LinkedIn and YouTube. This typically includes content strategy, graphic design, reels, captions, publishing, audience engagement and paid advertising. The goal is to build a consistent online presence, reach the right audience and support business objectives.",
+          "src": "social-media-marketing.paragraph.234c89d1",
+          "hiddenState": "revealed-by:tab(desktop+phone)"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "2. What is included in a monthly social media marketing package?",
+          "src": "social-media-marketing.title.16011f6e"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "A monthly package generally includes social media strategy, content calendar planning, graphic design, reels, captions, post scheduling, account management and performance reports. Depending on the agency and package, it may also include community management, video shoots, influencer collaborations and Meta Ads management. The exact deliverables should be agreed upon before starting.",
+          "src": "social-media-marketing.paragraph.a988319c",
+          "hiddenState": "revealed-by:tab(desktop+phone)"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "3. How much does social media marketing cost in Noida?",
+          "src": "social-media-marketing.title.d6d0845f"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "The cost depends on the number of platforms, content requirements, posting frequency, video production and advertising needs. Basic social media management packages in Noida may start at a few thousand rupees per month, while comprehensive services involving professional reels, shoots and paid campaigns cost more. Businesses should compare the actual deliverables and quality of work rather than choosing an agency based only on price.",
+          "src": "social-media-marketing.paragraph.67b33ec9",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "4. How long does it take to see results from social media marketing?",
+          "src": "social-media-marketing.title.105512d5"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Social media marketing is an ongoing process, and results depend on the business, industry, content quality, audience and consistency. Improvements in content reach and engagement may become visible within the first few months, while building brand recognition and generating consistent enquiries generally takes longer. Paid advertising can generate quicker reach and leads, but performance still depends on the offer, targeting and campaign execution.",
+          "src": "social-media-marketing.paragraph.b2903010",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "5. How often should my business post on social media?",
+          "src": "social-media-marketing.title.df4fac71"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "There is no fixed posting frequency that works for every business. It depends on your audience, platform and available content resources. For many businesses, 3–5 quality posts or Reels per week can be a reasonable starting point. Consistency, relevance and original content matter more than posting every day just to stay active.",
+          "src": "social-media-marketing.paragraph.a8a29064",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "6. Is the advertising budget included in social media marketing packages?",
+          "src": "social-media-marketing.title.4c4d2557"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Not always. Most agencies charge separately for social media management and advertising expenses. For example, Meta Ads management may be part of your package, but the actual advertising budget paid to Meta is usually additional. Always confirm the agency fee, ad spend and any additional production costs before starting a campaign.",
+          "src": "social-media-marketing.paragraph.8b10e30e",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "7. Can a social media marketing agency in Noida help generate B2B leads?",
+          "src": "social-media-marketing.title.06c9df5c"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Yes. Social media can help B2B businesses reach decision-makers, build industry credibility and generate business enquiries. LinkedIn is useful for professional networking and industry-focused content, while Instagram and Facebook can support brand awareness and targeted advertising. The right platform depends on your target customers and sales process.",
+          "src": "social-media-marketing.paragraph.495bb078",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "8. Can I hire a social media marketing agency for a short-term campaign in Noida (Delhi NCR)?",
+          "src": "social-media-marketing.title.fe76ad75"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "Yes. Businesses can hire a marketing agency in Delhi NCR for short-term requirements such as product launches, festive promotions, seasonal offers, influencer campaigns or brand awareness activities. The scope, campaign duration, content requirements and advertising budget should be decided in advance. For businesses looking to build a consistent online presence, ongoing monthly management may be more suitable.",
+          "src": "social-media-marketing.paragraph.a1fb0807",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "9. Should I hire an Instagram marketing agency in Noida for my business?",
+          "src": "social-media-marketing.title.fd340395"
+        },
+        {
+          "role": "paragraph",
+          "surface": "both",
+          "text": "An Instagram marketing agency in Noida can help your business build visibility, connect with the right audience and create engaging content through Reels, Stories, creative posts and targeted campaigns.",
+          "src": "social-media-marketing.paragraph.1fa6c434",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.be90723f",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.50978c5e",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.9ca953b8",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34 (2)",
+          "src": "social-media-marketing.image.ded85904",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34 (1)",
+          "src": "social-media-marketing.image.a058234b",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35",
+          "src": "social-media-marketing.image.e4eed8bc",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35 (2)",
+          "src": "social-media-marketing.image.b7cb1fef",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35 (1)",
+          "src": "social-media-marketing.image.baa1d98f",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34",
+          "src": "social-media-marketing.image.827e77ff",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34 (2)",
+          "src": "social-media-marketing.image.15748956",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.3d3a186f",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 249,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.2960f31a",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.9ba0b88f",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.a06a28e9",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.47a84adb",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.9d37cd23",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.f471fa48",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "kind": "img",
+          "width": 768,
+          "height": 250,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.6888db0c",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "both"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.6156e69e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "both"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.463490ba",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.b7294f86",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.eb196b11",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.881f0834",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.be97bf46",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 467,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.2e549506",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 467,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.c6ed74b7",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.8dde1099",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34 (1)",
+          "src": "social-media-marketing.image.06e9c099",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35",
+          "src": "social-media-marketing.image.00a6b219",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35 (2)",
+          "src": "social-media-marketing.image.a66a13e5",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.35 (1)",
+          "src": "social-media-marketing.image.0ebbd8ce",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34",
+          "src": "social-media-marketing.image.72d97311",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "WhatsApp Image 2026-11-04 at 03.57.34 (2)",
+          "src": "social-media-marketing.image.9fe1ec68",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "kind": "img",
+          "width": 1600,
+          "height": 520,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.4e75ef76",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.7ab26327",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34-2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.d6a8e18e",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.34.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.da05cf0a",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.57f8b952",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35-2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.9cfcaa58",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-03.57.35.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.d299903c",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.5f08f014",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.609a5fce",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.8b5b82b8",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "social-media-marketing.image.1ba16a00",
+          "path": "/media/source/2026-11-WhatsApp-Image-2026-11-04-at-22.02.54.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 127,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Social Media Marketing Services Noida | ElivatrElivatr",
+      "src": "social-media-marketing.meta.1a4d949b"
+    },
+    "description": {
+      "text": "Grow your brand online with Elivatr’s social media marketing services in Noida. Content, ads & strategy for Delhi NCR startups.",
+      "src": "social-media-marketing.meta.417064e6"
+    },
+    "ogTitle": {
+      "text": "Social Media Marketing Services Noida | Elivatr",
+      "src": "social-media-marketing.meta.236b53f8"
+    },
+    "ogDescription": {
+      "text": "Grow your brand online with Elivatr’s social media marketing services in Noida. Content, ads & strategy for Delhi NCR startups.",
+      "src": "social-media-marketing.meta.49a8eeeb"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "social-media-marketing.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "social-media-marketing.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "path": "/work/",
+  "tiles": [
+    {
+      "text": "Elivatr is a noida delhi ncr india based creative marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert.",
+      "src": "work.image.337ab1fa",
+      "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp",
+      "kind": "img",
+      "width": 800,
+      "height": 439,
+      "surface": "both",
+      "href": "/whisky-packging-design/",
+      "hrefSrc": "work.image.337ab1fa"
+    },
+    {
+      "text": "",
+      "src": "work.image.4d31e1b2",
+      "path": "/media/source/2025-08-Saldah-AD-3.webp",
+      "kind": "img",
+      "width": 1209,
+      "height": 663,
+      "surface": "both",
+      "href": "/saldah-whisky-packging-design/",
+      "hrefSrc": "work.image.4d31e1b2"
+    },
+    {
+      "text": "",
+      "src": "work.image.e11e0113",
+      "path": "/media/source/2025-07-Nasha-Nawab-2.webp",
+      "kind": "img",
+      "width": 1209,
+      "height": 663,
+      "surface": "both",
+      "href": "/nasha-nawab-whisky-packging-design/",
+      "hrefSrc": "work.image.e11e0113"
+    },
+    {
+      "text": "professional and creative acrylic colors packaging design project by Elivatr Packaging Design Company in Noida Delhi NCR",
+      "src": "work.image.32010982",
+      "path": "/media/source/2025-07-Fineart.webp",
+      "kind": "img",
+      "width": 1209,
+      "height": 663,
+      "surface": "both",
+      "href": "/fineart-packaging-design/",
+      "hrefSrc": "work.image.32010982"
+    },
+    {
+      "text": "Elivatr is a noida delhi ncr india based Creative-marketing-agency. We did this snacks packaging deisgn and complete branding for fmcg products",
+      "src": "work.image.6b12625e",
+      "path": "/media/source/2025-07-Chandigarh-Sweets.webp",
+      "kind": "img",
+      "width": 1209,
+      "height": 663,
+      "surface": "both",
+      "href": "/chandigarh-sweets-packging-design/",
+      "hrefSrc": "work.image.6b12625e"
+    },
+    {
+      "text": "",
+      "src": "work.image.7aef59b1",
+      "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+      "kind": "img",
+      "width": 662,
+      "height": 441,
+      "surface": "both",
+      "href": "/blum-ice-cream/",
+      "hrefSrc": "work.image.7aef59b1"
+    }
+  ],
+  "projects": [
+    {
+      "path": "/whisky-packging-design/",
+      "file": "work/whisky-packging-design.json"
+    },
+    {
+      "path": "/saldah-whisky-packging-design/",
+      "file": "work/saldah-whisky-packging-design.json"
+    },
+    {
+      "path": "/nasha-nawab-whisky-packging-design/",
+      "file": "work/nasha-nawab-whisky-packging-design.json"
+    },
+    {
+      "path": "/fineart-packaging-design/",
+      "file": "work/fineart-packaging-design.json"
+    },
+    {
+      "path": "/chandigarh-sweets-packging-design/",
+      "file": "work/chandigarh-sweets-packging-design.json"
+    },
+    {
+      "path": "/blum-ice-cream/",
+      "file": "work/blum-ice-cream.json"
+    }
+  ],
+  "filters": [],
+  "sections": [
+    {
+      "container": "b469350",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/whisky-packging-design/",
+          "hrefSrc": "work.link.cbe9aa0b",
+          "src": "work.link.cbe9aa0b",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/whisky-packging-design/",
+          "hrefSrc": "work.link.62f0abbd",
+          "src": "work.link.62f0abbd"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/saldah-whisky-packging-design/",
+          "hrefSrc": "work.link.9c0e19b5",
+          "src": "work.link.9c0e19b5",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/saldah-whisky-packging-design/",
+          "hrefSrc": "work.link.2396a79c",
+          "src": "work.link.2396a79c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/nasha-nawab-whisky-packging-design/",
+          "hrefSrc": "work.link.deb460f6",
+          "src": "work.link.deb460f6",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/nasha-nawab-whisky-packging-design/",
+          "hrefSrc": "work.link.b67f5d35",
+          "src": "work.link.b67f5d35"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/fineart-packaging-design/",
+          "hrefSrc": "work.link.628df9a9",
+          "src": "work.link.628df9a9",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/fineart-packaging-design/",
+          "hrefSrc": "work.link.b38df1d8",
+          "src": "work.link.b38df1d8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/chandigarh-sweets-packging-design/",
+          "hrefSrc": "work.link.ec32aab3",
+          "src": "work.link.ec32aab3",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/chandigarh-sweets-packging-design/",
+          "hrefSrc": "work.link.213d1798",
+          "src": "work.link.213d1798"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/blum-ice-cream/",
+          "hrefSrc": "work.link.b7877baf",
+          "src": "work.link.b7877baf",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/blum-ice-cream/",
+          "hrefSrc": "work.link.d7ced057",
+          "src": "work.link.d7ced057"
+        },
+        {
+          "role": "image",
+          "text": "Visual Portfolio, Posts & Image Gallery for WordPress",
+          "src": "work.image.d07f63b6",
+          "path": "/media/source/wp-content-plugins-visual-portfolio-assets-images-logo-dark.svg",
+          "kind": "img",
+          "width": 20,
+          "height": 20,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCRElivatr",
+      "src": "work.meta.5dbf5840"
+    },
+    "description": {
+      "text": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+      "src": "work.meta.817ea2e2"
+    },
+    "ogTitle": {
+      "text": "Creative Design & Marketing Portfolio | Elivatr Noida Delhi NCR",
+      "src": "work.meta.9fe2ebfc"
+    },
+    "ogDescription": {
+      "text": "Explore Elivatr’s branding, packaging, social media marketing and website design portfolio. See how we help businesses grow.",
+      "src": "work.meta.84699dc0"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "work.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "work.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

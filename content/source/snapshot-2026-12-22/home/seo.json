@@ -1,0 +1,177 @@
+{
+  "url": "https://elivatr.com/",
+  "title": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCRElivatr",
+  "lang": "en-US",
+  "description": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "website",
+    "og:title": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCR",
+    "og:description": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+    "og:url": "https://elivatr.com/",
+    "og:site_name": "Elivatr",
+    "article:publisher": "https://www.facebook.com/elivatr",
+    "article:modified_time": "2026-09-24T10:33:46+00:00",
+    "og:image": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other": {
+    "google-site-verification": "iJWauUKumLwXSCGNpWer8r2uXfDxBxDo2v3j21lQW_k",
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://elivatr.com/",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCR",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "about": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+          "datePublished": "2024-03-28T14:04:31+00:00",
+          "dateModified": "2026-09-24T10:33:46+00:00",
+          "description": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2025/08/Nasha-Nawab.jpg",
+          "width": 1550,
+          "height": 850,
+          "caption": "whisky-packaging-design-agency-noida-delhi-ncr-elivatr-creative-marketing-agency"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/json+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2F",
+      "title": "oEmbed (JSON)"
+    },
+    {
+      "type": "text/xml+oembed",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felivatr.com%2F&format=xml",
+      "title": "oEmbed (XML)"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/pages/1255",
+      "title": "JSON"
+    }
+  ],
+  "h1": [
+    "Elevating startups and growing businesses",
+    "Testimonials"
+  ],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/"
+}

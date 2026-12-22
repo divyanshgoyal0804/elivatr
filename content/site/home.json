@@ -1,0 +1,1573 @@
+{
+  "hero": {
+    "heading": {
+      "text": "Elevating startups and growing businesses",
+      "src": "home.heading.9fbc82b5"
+    },
+    "subheading": {
+      "text": "We build brands that win attention, create demand, and deliver measurable revenue growth.",
+      "src": "home.heading.c73b5a88"
+    },
+    "slider": [
+      {
+        "text": "Finearts acrylic colors packaging design by Elivatr – packaging design company in Noida Delhi NCR",
+        "src": "home.image.71d6ef9f",
+        "path": "/media/source/2025-08-Fineart-4.webp",
+        "kind": "img",
+        "width": 1439,
+        "height": 789,
+        "surface": "both",
+        "href": "/work/",
+        "hrefSrc": "home.image.71d6ef9f"
+      },
+      {
+        "text": "Elivatr is a noida delhi ncr india based Creative-marketing-agency. We did this snacks packaging deisgn and complete branding for fmcg products",
+        "src": "home.image.18aa4d1d",
+        "path": "/media/source/2025-07-Chandigarh-Sweets.webp",
+        "kind": "img",
+        "width": 1439,
+        "height": 789,
+        "surface": "both",
+        "href": "/work/",
+        "hrefSrc": "home.image.18aa4d1d"
+      },
+      {
+        "text": "Elivatr is a noida delhi ncr india based creative packaging and marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert. packaging design, product design, product label design, product design and development, product packaging, food packaging, food packaging design",
+        "src": "home.image.b0363d15",
+        "path": "/media/source/2025-08-Saldah-AD-1.webp",
+        "kind": "img",
+        "width": 1439,
+        "height": 789,
+        "surface": "both",
+        "href": "/work/",
+        "hrefSrc": "home.image.b0363d15"
+      },
+      {
+        "text": "Finearts acrylic colors packaging design by Elivatr – packaging design company in Noida Delhi NCR",
+        "src": "home.image.bbb21622",
+        "path": "/media/source/2025-08-Fineart-4.webp",
+        "kind": "img",
+        "width": 1439,
+        "height": 789,
+        "surface": "both",
+        "href": "/work/",
+        "hrefSrc": "home.image.bbb21622"
+      }
+    ]
+  },
+  "core": {
+    "label": {
+      "text": "At Core",
+      "src": "home.heading.203416d0"
+    },
+    "text": {
+      "text": "We’re passionate brand builders, with a team of strategists, designers, and problem-solvers focused on elevating business growth.",
+      "src": "home.heading.0fd6251a"
+    },
+    "link": {
+      "label": {
+        "text": "Know Our Culture",
+        "src": "home.link.bcce9914"
+      },
+      "href": "/contact/",
+      "hrefSrc": "home.link.bcce9914"
+    }
+  },
+  "servicesHeading": [
+    {
+      "text": "Services",
+      "src": "home.heading.143d183d",
+      "surface": "both"
+    },
+    {
+      "text": "Services",
+      "src": "home.heading.6dd28923",
+      "surface": "desktop"
+    }
+  ],
+  "servicesSequence": [
+    {
+      "number": {
+        "text": "01",
+        "src": "home.stat.9ff0c881"
+      },
+      "title": {
+        "text": "Brand Identity",
+        "src": "home.heading.83354b63"
+      },
+      "text": {
+        "text": "We create brand identity systems that help businesses build a clear and consistent market presence. Our process includes brand strategy, positioning, logo design, visual identity, typography, color systems, and brand guidelines to ensure your brand communicates professionally across all platforms and customer touchpoints.",
+        "src": "home.paragraph.deccb9f1"
+      },
+      "href": "/brand-identity/",
+      "hrefSrc": "home.link.e9393bef"
+    },
+    {
+      "number": {
+        "text": "02",
+        "src": "home.stat.904c2eb4"
+      },
+      "title": {
+        "text": "Packaging Design",
+        "src": "home.heading.6395fbaa"
+      },
+      "text": {
+        "text": "We design product packaging that improves shelf visibility and supports purchase decisions. Our packaging design services include label design, monocarton design, product packaging systems, and print-ready artwork created to meet retail, e-commerce, and manufacturing requirements.",
+        "src": "home.paragraph.9500218c"
+      },
+      "href": "/packaging-design/",
+      "hrefSrc": "home.link.2333a3cc"
+    },
+    {
+      "number": {
+        "text": "03",
+        "src": "home.stat.b6008838"
+      },
+      "title": {
+        "text": "Social Media",
+        "src": "home.heading.c35c093e"
+      },
+      "text": {
+        "text": "We manage social media to help businesses build consistent brand presence and customer engagement. Services include marketing strategy, content strategy, content creation, high-end AI creative visuals, audience targeting, and performance tracking to generate leads and improve brand visibility across platforms.",
+        "src": "home.paragraph.c9b0e836"
+      },
+      "href": "/social-media-marketing/",
+      "hrefSrc": "home.link.ea33ea9a"
+    },
+    {
+      "number": {
+        "text": "04",
+        "src": "home.stat.370c4510"
+      },
+      "title": {
+        "text": "Website Development",
+        "src": "home.heading.34d9fb38"
+      },
+      "text": {
+        "text": "We design and develop websites with professional design and UI/UX focused on conversion-focused user journeys. Services include custom development, Shopify stores, mobile optimization, landing pages, and layouts built to enhance the user experience.",
+        "src": "home.paragraph.17ecd649"
+      },
+      "href": "/website-development/",
+      "hrefSrc": "home.link.bcad9087"
+    },
+    {
+      "number": {
+        "text": "05",
+        "src": "home.stat.a2c9dcab"
+      },
+      "title": {
+        "text": "Advertising",
+        "src": "home.heading.7646ae28"
+      },
+      "text": {
+        "text": "We plan and manage paid ad campaigns built for measurable ROI and targeted reach. Services include Meta and Google ads, audience research, and conversion tracking, driving brand awareness and engagement for D2C brands and local service businesses across Delhi NCR.",
+        "src": "home.paragraph.4b6377a9"
+      },
+      "href": "/google-meta-ads/",
+      "hrefSrc": "home.link.6a0d8ab1"
+    }
+  ],
+  "clients": {
+    "heading": {
+      "text": "Our Clients",
+      "src": "home.heading.b2cbb25c"
+    },
+    "logos": [
+      {
+        "text": "Elivatr | Social Media Graphics & Ad Banner Design for Lagan - Wedding Studio, Best Ethnic Wear Brand",
+        "src": "home.image.9a8211fa",
+        "path": "/media/source/2025-04-Top-graphic-design-company-in-Delhi-NCR-elivatr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Elivatr | Logo Design & Corporate Branding for SFK | Best Design Agency in Noida & Delhi NCR",
+        "src": "home.image.657c8234",
+        "path": "/media/source/2025-04-sfk-corporate-branding-agency-noida-elivatr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Social media marketing and management for Motorie – Boosting brand visibility with Elivatr",
+        "src": "home.image.a53a6fc6",
+        "path": "/media/source/2025-04-motorie-elivatr-social-media-marketing-agency-noida.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Custom logo design and branding kit for Nirala World, a real estate company – Designed by Elivatr",
+        "src": "home.image.d62e506c",
+        "path": "/media/source/2025-04-nirala-world-branding-design-agency-elivatr-noida.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Elivatr | Logo & Branding Design for SGRE | Best Branding Agency in Noida & Delhi NCR",
+        "src": "home.image.15a64cb9",
+        "path": "/media/source/2025-04-real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Elivatr | Website Design, premium Whisky Packaging design & Social Media Marketing for Samvid | Best Packaging & Design Agency in Noida & Delhi NCR",
+        "src": "home.image.69d47a6b",
+        "path": "/media/source/2025-04-samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Catalog design & website for Inficold – Designed by Elivatr creative agency",
+        "src": "home.image.97959a8d",
+        "path": "/media/source/2025-04-elivatr-creative-agency-noida-website-development.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Print collateral design & social media marketing for Phoebus Laser – delivered by Elivatr creative agency",
+        "src": "home.image.42ffa41b",
+        "path": "/media/source/2025-04-elivatr-creative-agency-noida-delhi-ncr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Best graphic design agency in Noida",
+        "src": "home.image.f0936b00",
+        "path": "/media/source/2025-04-elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      },
+      {
+        "text": "Creative graphic design studio in Noida​",
+        "src": "home.image.826ad54d",
+        "path": "/media/source/2025-04-elivatr-creative-agency-best-design-agency-noida.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Best graphic design agency in Noida​-elivatr creative agency",
+        "src": "home.image.47829ee7",
+        "path": "/media/source/2025-04-education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Print collateral design & social media marketing",
+        "src": "home.image.f5be82c4",
+        "path": "/media/source/2025-04-elivatr-creative-agency.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Catalog design for Greentek – Professionally designed by Elivatr",
+        "src": "home.image.7b6d413c",
+        "path": "/media/source/2025-04-greentek-elivatr-creative-agency-noida.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Top graphic design company in Delhi NCR elivatr",
+        "src": "home.image.dbb95ed0",
+        "path": "/media/source/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Professional graphic design services in Delhi NCR",
+        "src": "home.image.1e6ae30f",
+        "path": "/media/source/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Expert logo designers in Noida​",
+        "src": "home.image.3cf3709d",
+        "path": "/media/source/2025-04-best-design-agency-elivatr-creative-agency.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Best graphic design agency in Noida​ elivatr",
+        "src": "home.image.a2fe3163",
+        "path": "/media/source/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "Best website design company in Noida",
+        "src": "home.image.a449db98",
+        "path": "/media/source/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+        "kind": "img",
+        "width": 350,
+        "height": 150,
+        "surface": "mobile"
+      },
+      {
+        "text": "best Whisky packaging design for Swals Global whisky product – designed by Elivatr creative agency based innoida delhi ncr",
+        "src": "home.image.96d11a19",
+        "path": "/media/source/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp",
+        "kind": "img",
+        "width": 300,
+        "height": 129,
+        "surface": "mobile"
+      }
+    ]
+  },
+  "testimonialsHeading": {
+    "text": "Testimonials",
+    "src": "home.heading.ff82d057"
+  },
+  "testimonials": [
+    {
+      "quote": {
+        "text": "We have been working with Elivatr on our branding projects & the team has been more than helpful. They are professional & have a good turnaround time.",
+        "src": "home.testimonial.68c06361"
+      },
+      "name": {
+        "text": "Shruti Negi",
+        "src": "home.attribution.596c6074",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Marketing Head",
+        "src": "home.attribution.6193e284"
+      },
+      "image": {
+        "text": "Shruti Negi",
+        "src": "home.image.c30396fb",
+        "path": "/media/source/2025-08-Shruti-Negi.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "From concept to final design, the team at Elivatr was responsive and ensured every element was aligned with our expectations. If you’re looking for high-quality logo design and branding solutions, we highly recommend Elivatr!",
+        "src": "home.testimonial.755ea365"
+      },
+      "name": {
+        "text": "Aman kumar",
+        "src": "home.attribution.d3fd69de",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Marketing Head",
+        "src": "home.attribution.ec450c6d"
+      },
+      "image": {
+        "text": "Aman kumar ",
+        "src": "home.image.2b96a3da",
+        "path": "/media/source/2025-08-Aman.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "We worked with Mr. Gaurav for brand identity and pitch deck. It was an amazing experience with a totally committed and professional team.",
+        "src": "home.testimonial.4db9e43b"
+      },
+      "name": {
+        "text": "Amit Kumar",
+        "src": "home.attribution.eb3af848",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.98b626d2"
+      },
+      "image": {
+        "text": "Amit Kumar",
+        "src": "home.image.7bf2b633",
+        "path": "/media/source/2025-08-Amit.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Very personalized and professional design quality service. Gaurav's skilled design aptitude is highly recommended.",
+        "src": "home.testimonial.4cda098a"
+      },
+      "name": {
+        "text": "Rome Mele",
+        "src": "home.attribution.3cd32a3d",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.fc26e0fd"
+      },
+      "image": {
+        "text": "Rome Mele",
+        "src": "home.image.d582fe65",
+        "path": "/media/source/2025-08-Rome-mele.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Elivatr creative agency delivered exceptional results for our social media marketing needs. Their strategies & creativity boosted our company online presence, engagement, and conversions significantly. Highly recommend for anyone looking effective social media marketing solutions.",
+        "src": "home.testimonial.f6c2cd74"
+      },
+      "name": {
+        "text": "Bilal Rehman",
+        "src": "home.attribution.0452a54c",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Director",
+        "src": "home.attribution.a8dea11d"
+      },
+      "image": {
+        "text": "Bilal Rehman",
+        "src": "home.image.c13e3eb7",
+        "path": "/media/source/2025-08-Bilal.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Elivatr have been extremely professional and timely in their services to us. We requested their help in complete re-branding of our corporate identity and we are more than pleased with the results. They did our logo, colours, fonts, business cards, letterheads, stationery and other items - complete suite. It has given our organisation a completely refreshed and professional look. Thanks again to Gaurav and team for their services.",
+        "src": "home.testimonial.ab5298c1"
+      },
+      "name": {
+        "text": "Kaushal Goyal",
+        "src": "home.attribution.eedee25e",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Director",
+        "src": "home.attribution.3796f358"
+      },
+      "image": {
+        "text": "Kaushal Goyal",
+        "src": "home.image.fed0612d",
+        "path": "/media/source/2025-08-Kaushal.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Great work. A real nice team to understand designs and fuse creativity in the artwork.",
+        "src": "home.testimonial.7efbbd0d"
+      },
+      "name": {
+        "text": "O.P Singh",
+        "src": "home.attribution.0b1326fa",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Manager",
+        "src": "home.attribution.d27c2f5d"
+      },
+      "image": {
+        "text": "O.P Singh",
+        "src": "home.image.747d4115",
+        "path": "/media/source/2025-08-Default-profile.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Great people, Really enjoyed working with them.",
+        "src": "home.testimonial.a3902118"
+      },
+      "name": {
+        "text": "Jaidev Kohli",
+        "src": "home.attribution.669bcc3e",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.41123bb6"
+      },
+      "image": {
+        "text": "Jaidev Kohli",
+        "src": "home.image.51a966ae",
+        "path": "/media/source/2025-08-Jaidev.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Elivatr is the go-to for all my creative graphic design requirements. I can rely on them because their work is creative and commendable. Getting the creatives delivered on time and getting constant support for my preferences in the designs makes my things easier. I'd highly recommend their branding design services.",
+        "src": "home.testimonial.c7f99118"
+      },
+      "name": {
+        "text": "Manshi",
+        "src": "home.attribution.166c57d3",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.8ea53bc8"
+      },
+      "image": {
+        "text": "Manshi",
+        "src": "home.image.d130f677",
+        "path": "/media/source/2025-08-Default-profile.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "Great experience working with the Elivatr creative team and the best packaging design service in Noida. Highly recommend for branding services.",
+        "src": "home.testimonial.6db20dd2"
+      },
+      "name": {
+        "text": "Devan",
+        "src": "home.attribution.92cee4ec",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.1d3874a2"
+      },
+      "image": {
+        "text": "Devan",
+        "src": "home.image.eebf511d",
+        "path": "/media/source/2025-08-Default-profile.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    },
+    {
+      "quote": {
+        "text": "One of the finest graphic designers has a creative mindset and will provide the best unless you get satisfied. Good Luck!",
+        "src": "home.testimonial.f7594306"
+      },
+      "name": {
+        "text": "Miilind Survey",
+        "src": "home.attribution.3971e771",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "text": "Founder",
+        "src": "home.attribution.f7627a2c"
+      },
+      "image": {
+        "text": "Miilind Survey",
+        "src": "home.image.dcbe9b0d",
+        "path": "/media/source/2025-08-Default-profile.webp",
+        "kind": "img",
+        "width": 200,
+        "height": 200,
+        "surface": "desktop"
+      }
+    }
+  ],
+  "process": {
+    "heading": {
+      "text": "How we work",
+      "src": "home.heading.39967a52"
+    },
+    "steps": [
+      {
+        "number": {
+          "text": "01",
+          "src": "home.heading.513436f7"
+        },
+        "title": {
+          "text": "Discover",
+          "src": "home.title.194d3850"
+        },
+        "text": {
+          "text": "We ask questions, listen, and take time to understand your business and what you actually need. This helps us get a real sense of your brand and the challenges you're facing.",
+          "src": "home.title.c5b2bbd0"
+        }
+      },
+      {
+        "number": {
+          "text": "02",
+          "src": "home.heading.5e86c3c5"
+        },
+        "title": {
+          "text": "Strategy",
+          "src": "home.title.6bd91844"
+        },
+        "text": {
+          "text": "We turn that into a strategy that fits your budget, timeline, and goals. Just a clear direction we know we can deliver on.",
+          "src": "home.title.43560c1f"
+        }
+      },
+      {
+        "number": {
+          "text": "03",
+          "src": "home.heading.a6d1f720"
+        },
+        "title": {
+          "text": "Create",
+          "src": "home.title.2944dc58"
+        },
+        "text": {
+          "text": "This is where the team gets to work designing, building, and creating. You see the work as it comes together, not just the final version.",
+          "src": "home.title.ac358ee7"
+        }
+      },
+      {
+        "number": {
+          "text": "04",
+          "src": "home.heading.48f4aa62"
+        },
+        "title": {
+          "text": "Deliver",
+          "src": "home.title.a4d7a950"
+        },
+        "text": {
+          "text": "You get what was promised, on time, every cycle. We stay close even after delivery, because this is a long-term relationship, not a one-off job.",
+          "src": "home.title.aa2919fa"
+        }
+      }
+    ]
+  },
+  "work": {
+    "heading": {
+      "text": "Our Work",
+      "src": "home.heading.f547242e"
+    },
+    "tiles": [
+      {
+        "text": "Elivatr is a noida delhi ncr india based creative marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert.",
+        "src": "home.image.1177e25c",
+        "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp",
+        "kind": "img",
+        "width": 813,
+        "height": 445,
+        "surface": "both",
+        "href": "/whisky-packging-design/",
+        "hrefSrc": "home.image.1177e25c"
+      },
+      {
+        "text": "",
+        "src": "home.image.46c94040",
+        "path": "/media/source/2025-08-Saldah-AD-3.webp",
+        "kind": "img",
+        "width": 1227,
+        "height": 672,
+        "surface": "both",
+        "href": "/saldah-whisky-packging-design/",
+        "hrefSrc": "home.image.46c94040"
+      },
+      {
+        "text": "",
+        "src": "home.image.85c92d78",
+        "path": "/media/source/2025-07-Nasha-Nawab-2.webp",
+        "kind": "img",
+        "width": 1227,
+        "height": 672,
+        "surface": "both",
+        "href": "/nasha-nawab-whisky-packging-design/",
+        "hrefSrc": "home.image.85c92d78"
+      },
+      {
+        "text": "professional and creative acrylic colors packaging design project by Elivatr Packaging Design Company in Noida Delhi NCR",
+        "src": "home.image.323b6375",
+        "path": "/media/source/2025-07-Fineart.webp",
+        "kind": "img",
+        "width": 1226,
+        "height": 672,
+        "surface": "both",
+        "href": "/fineart-packaging-design/",
+        "hrefSrc": "home.image.323b6375"
+      },
+      {
+        "text": "Elivatr is a noida delhi ncr india based Creative-marketing-agency. We did this snacks packaging deisgn and complete branding for fmcg products",
+        "src": "home.image.43cc4488",
+        "path": "/media/source/2025-07-Chandigarh-Sweets.webp",
+        "kind": "img",
+        "width": 1226,
+        "height": 672,
+        "surface": "both",
+        "href": "/chandigarh-sweets-packging-design/",
+        "hrefSrc": "home.image.43cc4488"
+      },
+      {
+        "text": "",
+        "src": "home.image.a5a2379b",
+        "path": "/media/source/2026-02-Blum_strawberry_Ice_cream_Packaging_Design_company_in_delhincr_India.webp",
+        "kind": "img",
+        "width": 673,
+        "height": 448,
+        "surface": "both",
+        "href": "/blum-ice-cream/",
+        "hrefSrc": "home.image.a5a2379b"
+      }
+    ]
+  },
+  "contactCta": {
+    "heading": {
+      "text": "Let’s get in touch",
+      "src": "home.heading.86945fcc"
+    },
+    "subheading": {
+      "text": "HAVE A PROJECT!",
+      "src": "home.heading.1b135506"
+    },
+    "text": {
+      "text": "You’re one step closer to elevate your brand. Let’s talk about where your brand is—and where it can go.",
+      "src": "home.paragraph.bca814a8"
+    },
+    "button": {
+      "label": {
+        "text": "Schedule a Call",
+        "src": "home.link.7b3e7dc3"
+      },
+      "href": "https://calendly.com/thegauravpy",
+      "hrefSrc": "home.link.7b3e7dc3"
+    }
+  },
+  "blogHeading": {
+    "text": "From Our Blog",
+    "src": "home.heading.0fa47795"
+  },
+  "blogCard": [
+    {
+      "role": "meta",
+      "surface": "both",
+      "text": "December 12, 2026Social Media Marketing",
+      "src": "home.meta.20d1fd98",
+      "textTransform": "lowercase"
+    },
+    {
+      "role": "heading",
+      "surface": "both",
+      "text": "How to Choose the Right Social Media Marketing Agency in Noida",
+      "src": "home.heading.83d7d97b",
+      "textTransform": "lowercase",
+      "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "hrefSrc": "home.heading.83d7d97b"
+    },
+    {
+      "role": "excerpt",
+      "surface": "both",
+      "text": "In 2026, having a social media presence is no longer optional for businesses. Whether you run a startup, a",
+      "src": "home.excerpt.4b5d9fac"
+    },
+    {
+      "role": "meta",
+      "surface": "both",
+      "text": "Read More",
+      "src": "home.meta.c1e72ac8",
+      "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "hrefSrc": "home.meta.c1e72ac8"
+    },
+    {
+      "role": "link",
+      "surface": "both",
+      "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "hrefSrc": "home.link.e27f33ff",
+      "src": "home.link.e27f33ff"
+    },
+    {
+      "role": "image",
+      "text": "Social Media Marekting Agency in Noida, Delhi NCR",
+      "src": "home.image.26f0eca0",
+      "path": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.webp",
+      "kind": "img",
+      "width": 1439,
+      "height": 877,
+      "surface": "both",
+      "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+      "hrefSrc": "home.image.26f0eca0"
+    }
+  ],
+  "sections": [
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.fce89c71",
+          "src": "home.link.fce89c71"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.bc5d6641",
+          "src": "home.link.bc5d6641"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.74d4b8ab",
+          "src": "home.link.74d4b8ab"
+        },
+        {
+          "role": "link",
+          "surface": "desktop",
+          "href": "/work/",
+          "hrefSrc": "home.link.fbd4d45e",
+          "src": "home.link.fbd4d45e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/brand-identity/",
+          "hrefSrc": "home.link.e9393bef",
+          "src": "home.link.e9393bef"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/packaging-design/",
+          "hrefSrc": "home.link.2333a3cc",
+          "src": "home.link.2333a3cc"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/social-media-marketing/",
+          "hrefSrc": "home.link.ea33ea9a",
+          "src": "home.link.ea33ea9a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/website-development/",
+          "hrefSrc": "home.link.bcad9087",
+          "src": "home.link.bcad9087"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/google-meta-ads/",
+          "hrefSrc": "home.link.6a0d8ab1",
+          "src": "home.link.6a0d8ab1"
+        },
+        {
+          "role": "image",
+          "text": "professional and creative acrylic colors packaging design project by Elivatr Packaging Design Company in Noida Delhi NCR",
+          "src": "home.image.ea42dc1c",
+          "path": "/media/source/2025-07-Fineart.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 789,
+          "surface": "desktop",
+          "href": "/work/",
+          "hrefSrc": "home.image.ea42dc1c"
+        },
+        {
+          "role": "image",
+          "text": "whisky-packaging-design-agency-noida-delhi-ncr-elivatr-creative-marketing-agency",
+          "src": "home.image.62bdb4cd",
+          "path": "/media/source/2025-08-Nasha-Nawab.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 789,
+          "surface": "desktop",
+          "href": "/work/",
+          "hrefSrc": "home.image.62bdb4cd"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr is a noida delhi ncr india based creative marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert.",
+          "src": "home.image.bac49ad4",
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 789,
+          "surface": "desktop",
+          "href": "/work/",
+          "hrefSrc": "home.image.bac49ad4"
+        },
+        {
+          "role": "image",
+          "text": "professional and creative acrylic colors packaging design project by Elivatr Packaging Design Company in Noida Delhi NCR",
+          "src": "home.image.e35f825f",
+          "path": "/media/source/2025-07-Fineart.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 789,
+          "surface": "desktop",
+          "href": "/work/",
+          "hrefSrc": "home.image.e35f825f"
+        },
+        {
+          "role": "image",
+          "text": "Catalog design for Greentek – Professionally designed by Elivatr",
+          "src": "home.image.056e57b4",
+          "path": "/media/source/2025-04-greentek-elivatr-creative-agency-noida.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Top graphic design company in Delhi NCR elivatr",
+          "src": "home.image.06623aac",
+          "path": "/media/source/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Professional graphic design services in Delhi NCR",
+          "src": "home.image.57dea54e",
+          "path": "/media/source/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Expert logo designers in Noida​",
+          "src": "home.image.19920ddb",
+          "path": "/media/source/2025-04-best-design-agency-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best graphic design agency in Noida​ elivatr",
+          "src": "home.image.2b75f719",
+          "path": "/media/source/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best website design company in Noida",
+          "src": "home.image.397e1720",
+          "path": "/media/source/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "best Whisky packaging design for Swals Global whisky product – designed by Elivatr creative agency based innoida delhi ncr",
+          "src": "home.image.de350c0d",
+          "path": "/media/source/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr | Social Media Graphics & Ad Banner Design for Lagan - Wedding Studio, Best Ethnic Wear Brand",
+          "src": "home.image.7ab1c454",
+          "path": "/media/source/2025-04-Top-graphic-design-company-in-Delhi-NCR-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr | Logo Design & Corporate Branding for SFK | Best Design Agency in Noida & Delhi NCR",
+          "src": "home.image.8ab282ab",
+          "path": "/media/source/2025-04-sfk-corporate-branding-agency-noida-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Social media marketing and management for Motorie – Boosting brand visibility with Elivatr",
+          "src": "home.image.1360430b",
+          "path": "/media/source/2025-04-motorie-elivatr-social-media-marketing-agency-noida.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Custom logo design and branding kit for Nirala World, a real estate company – Designed by Elivatr",
+          "src": "home.image.69ed18cf",
+          "path": "/media/source/2025-04-nirala-world-branding-design-agency-elivatr-noida.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr | Logo & Branding Design for SGRE | Best Branding Agency in Noida & Delhi NCR",
+          "src": "home.image.db6abbf0",
+          "path": "/media/source/2025-04-real-estate-marketing-agency-best-branding-agency-delhi-ncr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr | Website Design, premium Whisky Packaging design & Social Media Marketing for Samvid | Best Packaging & Design Agency in Noida & Delhi NCR",
+          "src": "home.image.d08f0113",
+          "path": "/media/source/2025-04-samvid-best-spirits-packaging-design-agency-india-noida-delhi-ncr-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Catalog design & website for Inficold – Designed by Elivatr creative agency",
+          "src": "home.image.e15b1a03",
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-website-development.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Print collateral design & social media marketing for Phoebus Laser – delivered by Elivatr creative agency",
+          "src": "home.image.63340c60",
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-delhi-ncr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best graphic design agency in Noida",
+          "src": "home.image.47a3576a",
+          "path": "/media/source/2025-04-elivatr-creative-agency-noida-best-branding-agency-delhi-ncr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Creative graphic design studio in Noida​",
+          "src": "home.image.bdbd2104",
+          "path": "/media/source/2025-04-elivatr-creative-agency-best-design-agency-noida.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best graphic design agency in Noida​-elivatr creative agency",
+          "src": "home.image.9e57ca0d",
+          "path": "/media/source/2025-04-education-business-branding-marketing-agency-elivatr-noida-delhi-ncr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Print collateral design & social media marketing",
+          "src": "home.image.310ad3bb",
+          "path": "/media/source/2025-04-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Catalog design for Greentek – Professionally designed by Elivatr",
+          "src": "home.image.a3d95cbd",
+          "path": "/media/source/2025-04-greentek-elivatr-creative-agency-noida.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Top graphic design company in Delhi NCR elivatr",
+          "src": "home.image.445601af",
+          "path": "/media/source/2025-04-best-branding-agency-delhi-ncr-security-manpower-solutions.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Professional graphic design services in Delhi NCR",
+          "src": "home.image.3bdd64f0",
+          "path": "/media/source/2025-04-careyray-marketing-agency-noida-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Expert logo designers in Noida​",
+          "src": "home.image.cddb59a8",
+          "path": "/media/source/2025-04-best-design-agency-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best graphic design agency in Noida​ elivatr",
+          "src": "home.image.4bb0e60f",
+          "path": "/media/source/2025-04-best-branding-agencyford2c-brands-elivatr-creative-agency.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Best website design company in Noida",
+          "src": "home.image.0ecd7ce1",
+          "path": "/media/source/2025-04-Best-branding-agency-for-startups-in-Noida-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "best Whisky packaging design for Swals Global whisky product – designed by Elivatr creative agency based innoida delhi ncr",
+          "src": "home.image.48265866",
+          "path": "/media/source/2025-04-Best-graphic-design-agency-in-Noida-elivatr.webp",
+          "kind": "img",
+          "width": 300,
+          "height": 129,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Jaidev Kohli",
+          "src": "home.image.139bf7ca",
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Manshi",
+          "src": "home.image.ee5a9b2f",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Devan",
+          "src": "home.image.cb111585",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "Miilind Survey",
+          "src": "home.image.2b845de4",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "whisky-packaging-design-agency-noida-delhi-ncr-elivatr-creative-marketing-agency",
+          "src": "home.image.534dbac3",
+          "path": "/media/source/2025-08-Nasha-Nawab.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 213,
+          "surface": "mobile",
+          "href": "/work/",
+          "hrefSrc": "home.image.534dbac3"
+        },
+        {
+          "role": "image",
+          "text": "Elivatr is a noida delhi ncr india based creative marketing agency. we did the complete branding design for alchoal beverage brand Saldah which includes whicky label design, packaging design, product 3D renders. we have team expert creative packaging designer and branding expert.",
+          "src": "home.image.814a4b95",
+          "path": "/media/source/2025-08-Elivatr_creative_marketing_agency_delhi_ncr.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 213,
+          "surface": "mobile",
+          "href": "/work/",
+          "hrefSrc": "home.image.814a4b95"
+        },
+        {
+          "role": "image",
+          "text": "professional and creative acrylic colors packaging design project by Elivatr Packaging Design Company in Noida Delhi NCR",
+          "src": "home.image.9e8b7811",
+          "path": "/media/source/2025-07-Fineart.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 213,
+          "surface": "mobile",
+          "href": "/work/",
+          "hrefSrc": "home.image.9e8b7811"
+        },
+        {
+          "role": "image",
+          "text": "Shruti Negi",
+          "src": "home.image.98d0f6f6",
+          "path": "/media/source/2025-08-Shruti-Negi.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Aman kumar ",
+          "src": "home.image.a28ac9a9",
+          "path": "/media/source/2025-08-Aman.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Amit Kumar",
+          "src": "home.image.03948250",
+          "path": "/media/source/2025-08-Amit.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Rome Mele",
+          "src": "home.image.ef4a9b34",
+          "path": "/media/source/2025-08-Rome-mele.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Bilal Rehman",
+          "src": "home.image.a935a7a9",
+          "path": "/media/source/2025-08-Bilal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Kaushal Goyal",
+          "src": "home.image.11818d36",
+          "path": "/media/source/2025-08-Kaushal.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "O.P Singh",
+          "src": "home.image.2bf3ede2",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Jaidev Kohli",
+          "src": "home.image.ae490053",
+          "path": "/media/source/2025-08-Jaidev.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Manshi",
+          "src": "home.image.7e2787d1",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Devan",
+          "src": "home.image.2d9b8d71",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "Miilind Survey",
+          "src": "home.image.9fe70a66",
+          "path": "/media/source/2025-08-Default-profile.webp",
+          "kind": "img",
+          "width": 200,
+          "height": 200,
+          "surface": "mobile"
+        }
+      ]
+    },
+    {
+      "container": "66c26bca",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.a7a07220",
+          "src": "home.link.a7a07220"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.018bc36d",
+          "src": "home.link.018bc36d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/work/",
+          "hrefSrc": "home.link.41a99568",
+          "src": "home.link.41a99568"
+        }
+      ]
+    },
+    {
+      "container": "385d0de",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/whisky-packging-design/",
+          "hrefSrc": "home.link.2902db80",
+          "src": "home.link.2902db80",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/whisky-packging-design/",
+          "hrefSrc": "home.link.d3fccb06",
+          "src": "home.link.d3fccb06"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/saldah-whisky-packging-design/",
+          "hrefSrc": "home.link.a5f0fd6c",
+          "src": "home.link.a5f0fd6c",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/saldah-whisky-packging-design/",
+          "hrefSrc": "home.link.05f1b322",
+          "src": "home.link.05f1b322"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/nasha-nawab-whisky-packging-design/",
+          "hrefSrc": "home.link.b9a341e4",
+          "src": "home.link.b9a341e4",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/nasha-nawab-whisky-packging-design/",
+          "hrefSrc": "home.link.50896ea2",
+          "src": "home.link.50896ea2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/fineart-packaging-design/",
+          "hrefSrc": "home.link.a07a5b60",
+          "src": "home.link.a07a5b60",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/fineart-packaging-design/",
+          "hrefSrc": "home.link.31b1daf2",
+          "src": "home.link.31b1daf2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/chandigarh-sweets-packging-design/",
+          "hrefSrc": "home.link.f4e1a97b",
+          "src": "home.link.f4e1a97b",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/chandigarh-sweets-packging-design/",
+          "hrefSrc": "home.link.3c9af899",
+          "src": "home.link.3c9af899"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/blum-ice-cream/",
+          "hrefSrc": "home.link.5efbf41d",
+          "src": "home.link.5efbf41d",
+          "hiddenState": "css-hidden"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/blum-ice-cream/",
+          "hrefSrc": "home.link.f22c5ab6",
+          "src": "home.link.f22c5ab6"
+        },
+        {
+          "role": "image",
+          "text": "Visual Portfolio, Posts & Image Gallery for WordPress",
+          "src": "home.image.57ae68af",
+          "path": "/media/source/wp-content-plugins-visual-portfolio-assets-images-logo-dark.svg",
+          "kind": "img",
+          "width": 20,
+          "height": 20,
+          "surface": "both",
+          "hiddenState": "css-hidden"
+        }
+      ]
+    },
+    {
+      "container": "5da93dd",
+      "items": [
+        {
+          "role": "background-image",
+          "text": "",
+          "src": "home.background-image.da14ab9b",
+          "path": "/media/source/2025-06-robin-spielmann-591331-unsplash.webp",
+          "kind": "background",
+          "width": 1000,
+          "height": 1000,
+          "surface": "both"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCRElivatr",
+      "src": "home.meta.b309bf53"
+    },
+    "description": {
+      "text": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+      "src": "home.meta.a6bd1b91"
+    },
+    "ogTitle": {
+      "text": "Elivatr | Best Creative Marketing Agency in Noida Delhi NCR",
+      "src": "home.meta.ea4e2c94"
+    },
+    "ogDescription": {
+      "text": "Elivatr is a full-service creative agency in Noida Delhi NCR helping businesses with strategic branding, creative design & marketing services.",
+      "src": "home.meta.211688b3"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "home.meta.a775209b"
+    },
+    "ogType": {
+      "text": "website",
+      "src": "home.meta.1175eb61"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

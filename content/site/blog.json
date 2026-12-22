@@ -1,0 +1,117 @@
+{
+  "path": "/blog/",
+  "sections": [
+    {
+      "container": "1d2792e",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Discover The Industry Insights",
+          "src": "blog.heading.8e3818ce"
+        }
+      ]
+    },
+    {
+      "container": "48c8b4e0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "How to Choose the Right Social Media Marketing Agency in Noida",
+          "src": "blog.heading.667469af",
+          "textTransform": "capitalize",
+          "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+          "hrefSrc": "blog.heading.667469af"
+        },
+        {
+          "role": "excerpt",
+          "surface": "both",
+          "text": "In 2026, having a social media presence is no longer optional for businesses. Whether you run a startup, a local business or an established company, platforms",
+          "src": "blog.excerpt.9945ebac"
+        },
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Social Media Marketing Agency in Noida",
+          "src": "blog.heading.657b4c24",
+          "textTransform": "capitalize",
+          "href": "/social-media-marketing-agency-in-noida-2/",
+          "hrefSrc": "blog.heading.657b4c24"
+        },
+        {
+          "role": "excerpt",
+          "surface": "both",
+          "text": "Social Media Marketing might look simple. But, only until you actually invest time and money. Social Media Marketing goes beyond creating and publishing posts.",
+          "src": "blog.excerpt.801c0625"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+          "hrefSrc": "blog.link.486abdfe",
+          "src": "blog.link.486abdfe"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "/social-media-marketing-agency-in-noida-2/",
+          "hrefSrc": "blog.link.e487ed78",
+          "src": "blog.link.e487ed78"
+        },
+        {
+          "role": "image",
+          "text": "Social Media Marekting Agency in Noida, Delhi NCR",
+          "src": "blog.image.cfb6955c",
+          "path": "/media/source/2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 877,
+          "surface": "both",
+          "href": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
+          "hrefSrc": "blog.image.cfb6955c"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "blog.image.a5ec0d7b",
+          "path": "/media/source/2024-03-WhatsApp-Image-2026-09-25-at-15.36.21.webp",
+          "kind": "img",
+          "width": 1200,
+          "height": 727,
+          "surface": "both",
+          "href": "/social-media-marketing-agency-in-noida-2/",
+          "hrefSrc": "blog.image.a5ec0d7b"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Branding & Marketing Blog | Elivatr InsightsElivatr",
+      "src": "blog.meta.478bb69a"
+    },
+    "description": {
+      "text": "Read branding, design & digital marketing insights from Elivatr — a creative agency in Noida helping startups scale smarter.",
+      "src": "blog.meta.e8441a2f"
+    },
+    "ogTitle": {
+      "text": "Branding & Marketing Blog | Elivatr Insights",
+      "src": "blog.meta.b8c5311f"
+    },
+    "ogDescription": {
+      "text": "Read branding, design & digital marketing insights from Elivatr — a creative agency in Noida helping startups scale smarter.",
+      "src": "blog.meta.112bcd53"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "blog.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "blog.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

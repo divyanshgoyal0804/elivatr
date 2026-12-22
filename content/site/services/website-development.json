@@ -1,0 +1,851 @@
+{
+  "path": "/website-development/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Websites That Work and Convert Your website is your digital storefront",
+          "src": "website-development.heading.38623f5d"
+        }
+      ]
+    },
+    {
+      "container": "139cfd9",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "UI/UX Design",
+          "src": "website-development.heading.42dda59b",
+          "href": "#ui",
+          "hrefSrc": "website-development.heading.42dda59b"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#ui",
+          "hrefSrc": "website-development.link.09d2a58a",
+          "src": "website-development.link.09d2a58a"
+        }
+      ]
+    },
+    {
+      "container": "13e3a04",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "WordPress Development",
+          "src": "website-development.heading.7f5a2deb",
+          "href": "#wordpress",
+          "hrefSrc": "website-development.heading.7f5a2deb"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#wordpress",
+          "hrefSrc": "website-development.link.2a741f7e",
+          "src": "website-development.link.2a741f7e"
+        }
+      ]
+    },
+    {
+      "container": "ba5df97",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Custom Website Development",
+          "src": "website-development.heading.7a8cfc48",
+          "href": "#custom",
+          "hrefSrc": "website-development.heading.7a8cfc48"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#custom",
+          "hrefSrc": "website-development.link.92147c09",
+          "src": "website-development.link.92147c09"
+        }
+      ]
+    },
+    {
+      "container": "3b9f478",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Ecommerce Website",
+          "src": "website-development.heading.1ef33609",
+          "href": "#ecommerce",
+          "hrefSrc": "website-development.heading.1ef33609"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#ecommerce",
+          "hrefSrc": "website-development.link.7362d7d2",
+          "src": "website-development.link.7362d7d2"
+        }
+      ]
+    },
+    {
+      "container": "f2abf31",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "SEO Basics & Speed Optimization",
+          "src": "website-development.heading.ab199d4a",
+          "href": "#seo",
+          "hrefSrc": "website-development.heading.ab199d4a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#seo",
+          "hrefSrc": "website-development.link.53ea91e6",
+          "src": "website-development.link.53ea91e6"
+        }
+      ]
+    },
+    {
+      "container": "4e61e90",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Website Maintenance",
+          "src": "website-development.heading.7bfd5360",
+          "href": "#website",
+          "hrefSrc": "website-development.heading.7bfd5360"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#website",
+          "hrefSrc": "website-development.link.a3570581",
+          "src": "website-development.link.a3570581"
+        }
+      ]
+    },
+    {
+      "container": "a53f3a6",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "UI/UX Design",
+          "src": "website-development.heading.4b602d2a",
+          "href": "#digital-printing",
+          "hrefSrc": "website-development.heading.4b602d2a"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "User-first design that makes websites clean, intuitive, and conversion-driven across desktop and mobile.",
+          "src": "website-development.title.d0b110a7"
+        }
+      ]
+    },
+    {
+      "container": "04a6084",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Website Wireframing",
+          "src": "website-development.link.b6ca9fa4",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.b6ca9fa4"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "UI Kits",
+          "src": "website-development.link.f66aa056",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.f66aa056"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Landing Page Design",
+          "src": "website-development.link.04909fb3",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.04909fb3"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Mobile UX Optimization",
+          "src": "website-development.link.2eeffaa8",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.2eeffaa8"
+        }
+      ]
+    },
+    {
+      "container": "2411a249",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We focus on user experience and interface design that helps visitors navigate smoothly and take action, boosting engagement and leads.",
+          "src": "website-development.title.e56cb132"
+        }
+      ]
+    },
+    {
+      "container": "96eab98",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "WordPress Development",
+          "src": "website-development.heading.1d6bbcdd",
+          "href": "",
+          "hrefSrc": "website-development.heading.1d6bbcdd"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We build fast, SEO-friendly, and easily manageable websites using WordPress CMS.",
+          "src": "website-development.title.d3df6cc3"
+        }
+      ]
+    },
+    {
+      "container": "3ab830b",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Blog Setup",
+          "src": "website-development.link.8ad2ce40",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.8ad2ce40"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "CMS Training",
+          "src": "website-development.link.411e8f53",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.411e8f53"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Theme Customization",
+          "src": "website-development.link.f0bda927",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.f0bda927"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Plugin Integration",
+          "src": "website-development.link.2e193731",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.2e193731"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Our websites are built on WordPress with custom layouts, mobile responsiveness, and SEO structure, perfect for startups and SMEs.",
+          "src": "website-development.title.f134acc8"
+        }
+      ]
+    },
+    {
+      "container": "249cfb3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Custom Website Development",
+          "src": "website-development.heading.99c91045",
+          "href": "",
+          "hrefSrc": "website-development.heading.99c91045"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Tailored web development for businesses that need something beyond templates.",
+          "src": "website-development.title.3f834a10"
+        }
+      ]
+    },
+    {
+      "container": "6d6c91d",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "React or Next.js Development",
+          "src": "website-development.link.cfcd385f",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.cfcd385f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Web App UI Design",
+          "src": "website-development.link.f8e5848b",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.f8e5848b"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "API Integration",
+          "src": "website-development.link.72b1a500",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.72b1a500"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Hosting Setup",
+          "src": "website-development.link.187db5b5",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.187db5b5"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We offer custom front-end and back-end solutions for businesses that require complex functionality, integrations, or unique user experiences.",
+          "src": "website-development.title.6c59e43c"
+        }
+      ]
+    },
+    {
+      "container": "3755d48",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Ecommerce Website",
+          "src": "website-development.heading.be5dc255",
+          "href": "",
+          "hrefSrc": "website-development.heading.be5dc255"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Design and development for product-based businesses to sell online efficiently.",
+          "src": "website-development.title.a3bbc06c"
+        }
+      ]
+    },
+    {
+      "container": "bee3027",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Shopify Customization",
+          "src": "website-development.link.f8e4bbd8",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.f8e4bbd8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "WooCommerce Setup",
+          "src": "website-development.link.54f05e3d",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.54f05e3d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Payment Gateway Integration",
+          "src": "website-development.link.083406c3",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.083406c3"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Product Listing UI",
+          "src": "website-development.link.698a0457",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.698a0457"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We create ecommerce websites that are visually appealing, fast, and built to convert browsers into buyers.",
+          "src": "website-development.title.68f2cd3f"
+        }
+      ]
+    },
+    {
+      "container": "1b321de",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "SEO Basics & Speed Optimization",
+          "src": "website-development.heading.6f76adfe",
+          "href": "",
+          "hrefSrc": "website-development.heading.6f76adfe"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "On-page SEO and technical setup to ensure your site loads fast and ranks better.",
+          "src": "website-development.title.26d1b595"
+        }
+      ]
+    },
+    {
+      "container": "5e7a0bc",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Image Optimization",
+          "src": "website-development.link.fe6dbec8",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.fe6dbec8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Metadata Setup",
+          "src": "website-development.link.2698204c",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.2698204c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Basic Schema Integration",
+          "src": "website-development.link.f8a717ca",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.f8a717ca"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Caching Configuration",
+          "src": "website-development.link.8b7c606a",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.8b7c606a"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We optimize page speed, structure, and mobile usability to make sure your website is search engine and user friendly from day one.",
+          "src": "website-development.title.20ebd342"
+        }
+      ]
+    },
+    {
+      "container": "c8145e9",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Website Maintenance",
+          "src": "website-development.heading.1926535b",
+          "href": "",
+          "hrefSrc": "website-development.heading.1926535b"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Ongoing support for edits, backups, updates, and performance checks.",
+          "src": "website-development.title.86068174"
+        }
+      ]
+    },
+    {
+      "container": "66f8152",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Backup Setup",
+          "src": "website-development.link.92a4f43d",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.92a4f43d"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Plugin/Theme Updates",
+          "src": "website-development.link.4ba3139e",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.4ba3139e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Speed Checkups",
+          "src": "website-development.link.d8cad7a7",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.d8cad7a7"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Minor Fixes & Edits",
+          "src": "website-development.link.22263511",
+          "href": "/contact/",
+          "hrefSrc": "website-development.link.22263511"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We offer monthly and quarterly website maintenance plans so your site remains secure, updated, and optimized over time.",
+          "src": "website-development.title.952f6e91"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.e137d2c9",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.57357aa1",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.7aebce69",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.31ccc9b8",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.330931fd",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.b24dfdcf",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.13d5c425",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.77479ae2",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.4a085d2c",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.e56e10ad",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.2cbc58af",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.8730ad20",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.bbfeae1e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.917472c9",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.68d27579",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.ca63c1db",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.9cb7c4b0",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.a8166f45",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.8ac3e448",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.0996312a",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.7141ba41",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.671085da",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.cdb268cb",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.6065bfbc",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "website-development.image.25aac461",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Website Design & Development in Noida | ElivatrElivatr",
+      "src": "website-development.meta.ffef393e"
+    },
+    "description": {
+      "text": "Professional website development for startups & businesses. Elivatr builds fast, SEO-friendly websites in Noida and Delhi NCR.",
+      "src": "website-development.meta.035af82e"
+    },
+    "ogTitle": {
+      "text": "Website Design & Development in Noida | Elivatr",
+      "src": "website-development.meta.e948116b"
+    },
+    "ogDescription": {
+      "text": "Professional website development for startups & businesses. Elivatr builds fast, SEO-friendly websites in Noida and Delhi NCR.",
+      "src": "website-development.meta.07634047"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "website-development.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "website-development.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

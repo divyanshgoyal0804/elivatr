@@ -1,0 +1,905 @@
+{
+  "generated": "2026-12-22T11:35:37.737Z",
+  "orphans": [
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "doux plaisir - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics doux plaisir concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "casa mondo - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics casa mondo concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "aqua vista - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics aqua vista concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "galaxy forge - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics galaxy forge concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "ocean mist - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics ocean mist concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "earth bound - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics earth bound concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bright path - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics bright path concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "urban blend - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics urben blend concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "cloud scape - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics cloud scape concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-3/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "crystal tech - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics crystal tech concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/angin-surga-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "angin surga - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics angin surga concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bakti-murni-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bakti murni - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics bakti murni concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/yoru-hukari-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "yoru hukari - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics yoru hukari concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/blue-horizon-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "blue horizon - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics blue horizon concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/budi-makmur-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "budi makmur - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics budi makmur concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/vida-colorida-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "vida colorida - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics vida colorida concept Lorem ipsum dolor sit amet cotetur adipisicing e"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/sole-alegria-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "sole alegría - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics sole alegria concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "doux plaisir - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics doux plaisir concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "casa mondo - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics casa mondo concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "aqua vista - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > aqua vista Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debiti"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "galaxy forge - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > show all Graphics Marketing Print galaxy forge Perferendis repudiandae fugia rchitcto beatae"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "ocean mist - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > ocean mist Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debiti"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "cloud scape - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > cloud scape publish date march 15, 2024 project type website re-design client jack nicholson"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "crystal tech - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > crystal tech Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "earth bound - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > earth bound Perferendis repudiandae fugia rchitecto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bright path - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > bright path Perferendis repudiandae fugia rchitecto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/nova-wade-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "nova wade - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > nova wade Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debitis"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-2-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "urban blend - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > urban blend Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "ocean mist - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > ocean mist Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debiti"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "galaxy forge - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > show all Graphics Marketing Print galaxy forge Perferendis repudiandae fugia rchitcto beatae"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "doux plaisir - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics doux plaisir concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/sole-alegria/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "sole alegría - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics sole alegria concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/vida-colorida/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "vida colorida - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics vida colorida concept Lorem ipsum dolor sit amet cotetur adipisicing e"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/budi-makmur/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "budi makmur - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics budi makmur concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/blue-horizon/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "blue horizon - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics blue horizon concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/yoru-hukari/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "yoru hukari - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics yoru hukari concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bakti-murni/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bakti murni - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics bakti murni concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/angin-surga/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "angin surga - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics angin surga concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "crystal tech - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics crystal tech concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "cloud scape - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics cloud scape concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "urban blend - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics urben blend concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bright path - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics bright path concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "earth bound - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics earth bound concept Lorem ipsum dolor sit amet cotetur adipisicing eli"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/ocean-mist/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "ocean mist - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics ocean mist concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/galaxy-forge/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "galaxy forge - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics galaxy forge concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "aqua vista - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics aqua vista concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/doux-plaisir/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "doux plaisir - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics doux plaisir concept Lorem ipsum dolor sit amet cotetur adipisicing el"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/casa-mondo/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "Blog - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with Lorem ipsum placeholder copy (theme demo content); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > photography, graphics casa mondo concept Lorem ipsum dolor sit amet cotetur adipisicing elit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/urban-blend-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "urban-blend-2 - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > urban blend Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debit"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/nova-wade/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "nova-wade - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > nova wade Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debitis"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/bright-path-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "bright path - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > bright path Perferendis repudiandae fugia rchitecto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/earth-bound-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "earth bound - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > earth bound Perferendis repudiandae fugia rchitecto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/crystal-tech-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "crystal tech - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > crystal tech Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/cloud-scape-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "cloud scape - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > cloud scape publish date march 15, 2024 project type website re-design client jack nicholson"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/aqua-vista-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "aqua vista - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "theme-demo",
+      "reason": "portfolio-item with theme-demo name/structure (lowercase demo title); not linked from public site",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > aqua vista Perferendis repudiandae fugia rchitcto beatae reprederit vitae recus andae debiti"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/brand-identity/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "Brand Identity - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "orphan-portfolio-item",
+      "reason": "real-looking portfolio-item not linked from public site — owner to decide whether it is meant to be public",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > We created a unique brand identity for a luxury fashion startup using elegant typography, mi"
+    },
+    {
+      "url": "https://elivatr.com/portfolio-item/brand-identity-2/",
+      "sitemapType": "portfolio",
+      "status": 200,
+      "title": "Brand Identity - ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "orphan-portfolio-item",
+      "reason": "real-looking portfolio-item not linked from public site — owner to decide whether it is meant to be public",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > Ad Campaigns That Drive Clicks, Leads, and Sales From awareness to conversion Let us know wh"
+    },
+    {
+      "url": "https://elivatr.com/sections/popup-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Popup - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Popup - Elivatr 50% off on all pricing plans get it now WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/off-canvas-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Off Canvas - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Off Canvas - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case Studies Contact 123"
+    },
+    {
+      "url": "https://elivatr.com/sections/post-titlebar-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Post Titlebar - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Post Titlebar - Elivatr Home Post Titlebar WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-about-me-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – about me - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – about me - Elivatr let me know what's on your mind facebook instagram behance my contact number +1 888 456 7890 my email info@loremips.com my address 2"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-large-company-name-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – large company name - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – large company name - Elivatr we would love to hear from you facebook instagram behance call our office +1 888 456 7890 send a message info@loremips.com"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-alternate/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – alternate - Elivatr",
+      "loremIpsum": true,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – alternate - Elivatr © 2024 Softwebmedia Inc. lorem ipsum dolor sit amet consectetur aiscing elitum dolor id quamtis ac varius turpis dignisim usce ulla"
+    },
+    {
+      "url": "https://elivatr.com/sections/full-screen-menu-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Full Screen Menu - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Full Screen Menu - Elivatr Home home About Us Contact Us pages Work Blog blog single portfolio portfolio single fb tw ln pi info@sitename.com WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-without-bottom-border-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header – without bottom border - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header – without bottom border - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-all-pages-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – All Pages - Elivatr",
+      "loremIpsum": true,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – All Pages - Elivatr © 2024 Softwebmedia Inc. lorem ipsum dolor sit amet consectetur aiscing elitum dolor id quamtis ac varius turpis dignisim usce ulla"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-all-pages-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header – All Pages - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header – All Pages - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case Studies Con"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-transparent-2/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header - Transparent - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header - Transparent - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case Studies C"
+    },
+    {
+      "url": "https://elivatr.com/sections/full-screen-menu/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Full Screen Menu - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Full Screen Menu - Elivatr Home home About Us Contact Us pages Work Blog blog single portfolio portfolio single fb tw ln pi info@sitename.com WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-transparent/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header - Transparent - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header - Transparent - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case Studies C"
+    },
+    {
+      "url": "https://elivatr.com/sections/popup/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Popup - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Popup - Elivatr WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/post-titlebar/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Post Titlebar - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Post Titlebar - Elivatr WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/landing-header/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Landing-header - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Landing-header - Elivatr Home home About Us Contact Us pages Work Blog blog single portfolio portfolio single Elevating Startups and Businesses to Build Brands "
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-about-me/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – about me - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – about me - Elivatr WhatsApp us"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-large-company-name/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – large company name - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – large company name - Elivatr Let us know what's on your mind Schedule a Call Phone +919310766684 Email hello@elivatr.com Address A83, First Floor, Sect"
+    },
+    {
+      "url": "https://elivatr.com/sections/off-canvas/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Off Canvas - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Off Canvas - Elivatr Elevating Startups and Businesses to Build Brands and Unlock Growth. +91 9310766684 hello@elivatr.com Work Services Brand Identity Packagin"
+    },
+    {
+      "url": "https://elivatr.com/sections/footer-all-pages/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Footer – All Pages - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Footer – All Pages - Elivatr Let us know what's on your mind Schedule a Call Phone +919310766684 Email hello@elivatr.com Address A83, First Floor, Sector 63, No"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-without-bottom-border/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header – without bottom border - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header – without bottom border - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case"
+    },
+    {
+      "url": "https://elivatr.com/sections/header-all-pages/",
+      "sitemapType": "cpt_sections",
+      "status": 200,
+      "title": "Header – All Pages - Elivatr",
+      "loremIpsum": false,
+      "classification": "theme-template",
+      "reason": "WordPress theme header/footer/popup template (cpt_sections); not a public page",
+      "textSample": "Header – All Pages - Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website Development SEO About Case Studies Con"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/brand-identity/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "Brand Identity Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > July 17, 2025 by Elivatr Creative Agency Brand Identity Ad Campaigns That Drive Clicks, Lead"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/branding/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "branding Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency earth bound earth bound Perferendis repudiandae fu"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/creative/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "creative Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency crystal tech photography, graphics crystal tech co"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/design/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "design Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency nova wade nova wade Perferendis repudiandae fugia "
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/google-meta-ads/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "Google/Meta Ads Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency bright path bright path Perferendis repudiandae fu"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/branding-and-packaging-design/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "Packaging Design Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency nova-wade nova wade Perferendis repudiandae fugia "
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/photography/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "photography Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency urban blend urban blend Perferendis repudiandae fu"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/seo/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "SEO Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency cloud scape cloud scape publish datemarch 15, 2024"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/social-media-marketing/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "Social Media Marketing Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency earth bound earth bound Perferendis repudiandae fu"
+    },
+    {
+      "url": "https://elivatr.com/portfolio_category/website/",
+      "sitemapType": "portfolio_category",
+      "status": 200,
+      "title": "Website Development Archives - ElivatrElivatr",
+      "loremIpsum": true,
+      "classification": "orphan-archive",
+      "reason": "portfolio_category archive not linked from any rendered public page",
+      "textSample": "id=\"content\" class=\"swm-main-container swm-site-content swm-anim\" > March 28, 2024 by Elivatr Creative Agency crystal tech crystal tech Perferendis repudiandae "
+    },
+    {
+      "url": "https://elivatr.com/author/wordpress/",
+      "sitemapType": "author",
+      "status": 500,
+      "title": "wordpress, Author at ElivatrElivatr",
+      "loremIpsum": false,
+      "classification": "orphan-archive",
+      "reason": "author archive not linked from any rendered public page",
+      "textSample": "wordpress, Author at ElivatrElivatr wordpress, Author at Elivatr Work Services Brand Identity Packaging Design Social Media Marketing Google/Meta ads Website De"
+    }
+  ]
+}

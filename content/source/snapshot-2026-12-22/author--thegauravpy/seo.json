@@ -1,0 +1,182 @@
+{
+  "url": "https://elivatr.com/author/thegauravpy/",
+  "title": "Elivatr Creative Agency, Author at ElivatrElivatr",
+  "lang": "en-US",
+  "description": null,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://elivatr.com/author/thegauravpy/",
+  "themeColor": null,
+  "og": {
+    "og:locale": "en_US",
+    "og:type": "profile",
+    "og:title": "Elivatr Creative Agency, Author at Elivatr",
+    "og:url": "https://elivatr.com/author/thegauravpy/",
+    "og:site_name": "Elivatr",
+    "og:image": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=500&d=mm&r=g"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other": {
+    "generator": "Elementor 4.4.3; settings: css_print_method-internal, google_font-enabled, font_display-block",
+    "msapplication-TileImage": "https://elivatr.com/wp-content/uploads/2024/03/cropped-Elivatr-Logo-Black-3-270x270.png"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://elivatr.com/author/thegauravpy/",
+          "url": "https://elivatr.com/author/thegauravpy/",
+          "name": "Elivatr Creative Agency, Author at Elivatr",
+          "isPartOf": {
+            "@id": "https://elivatr.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://elivatr.com/author/thegauravpy/#primaryimage"
+          },
+          "image": {
+            "@id": "https://elivatr.com/author/thegauravpy/#primaryimage"
+          },
+          "thumbnailUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+          "breadcrumb": {
+            "@id": "https://elivatr.com/author/thegauravpy/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://elivatr.com/author/thegauravpy/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://elivatr.com/author/thegauravpy/#primaryimage",
+          "url": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+          "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-09-25-at-15.36.21.jpeg",
+          "width": 1200,
+          "height": 727
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elivatr.com/author/thegauravpy/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elivatr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Archives for Elivatr Creative Agency"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elivatr.com/#website",
+          "url": "https://elivatr.com/",
+          "name": "Elivatr",
+          "description": "Creative Agency in Noida, Delhi NCR",
+          "publisher": {
+            "@id": "https://elivatr.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://elivatr.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://elivatr.com/#organization",
+          "name": "Elivatr",
+          "url": "https://elivatr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://elivatr.com/#/schema/logo/image/",
+            "url": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "contentUrl": "https://elivatr.com/wp-content/uploads/2024/03/Elivatr-Logo-Black-3.png",
+            "width": 580,
+            "height": 120,
+            "caption": "Elivatr"
+          },
+          "image": {
+            "@id": "https://elivatr.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/elivatr",
+            "https://www.instagram.com/elivatr_/",
+            "https://www.linkedin.com/company/elivatrs"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://elivatr.com/#/schema/person/e573f4d45398766083cff3980bf63a6f",
+          "name": "Elivatr Creative Agency",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+            "url": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+            "contentUrl": "https://secure.gravatar.com/avatar/377dcf920fffca5bf7820f7f8c84b0afce60cdf3103fd55b5d99587849d60fcc?s=96&d=mm&r=g",
+            "caption": "Elivatr Creative Agency"
+          },
+          "sameAs": [
+            "https://elivatr.com"
+          ],
+          "mainEntityOfPage": {
+            "@id": "https://elivatr.com/author/thegauravpy/"
+          }
+        }
+      ]
+    }
+  ],
+  "alternates": [
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/feed/",
+      "title": "Elivatr » Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/comments/feed/",
+      "title": "Elivatr » Comments Feed"
+    },
+    {
+      "type": "application/rss+xml",
+      "hreflang": null,
+      "href": "https://elivatr.com/author/thegauravpy/feed/",
+      "title": "Elivatr » Posts by Elivatr Creative Agency Feed"
+    },
+    {
+      "type": "application/json",
+      "hreflang": null,
+      "href": "https://elivatr.com/wp-json/wp/v2/users/1",
+      "title": "JSON"
+    }
+  ],
+  "h1": [],
+  "status": 200,
+  "finalUrl": "https://elivatr.com/author/thegauravpy/"
+}

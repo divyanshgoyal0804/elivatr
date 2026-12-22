@@ -1,0 +1,859 @@
+{
+  "path": "/packaging-design/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Packaging Design That Sells Before the Product",
+          "src": "packaging-design.heading.b7d4a79b"
+        }
+      ]
+    },
+    {
+      "container": "be07ce2",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Primary Packaging Design",
+          "src": "packaging-design.heading.dd7aba1c",
+          "href": "#primary",
+          "hrefSrc": "packaging-design.heading.dd7aba1c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#primary",
+          "hrefSrc": "packaging-design.link.1cd64fe6",
+          "src": "packaging-design.link.1cd64fe6"
+        }
+      ]
+    },
+    {
+      "container": "cb655a3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Label Design",
+          "src": "packaging-design.heading.c991a369",
+          "href": "#label",
+          "hrefSrc": "packaging-design.heading.c991a369"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#label",
+          "hrefSrc": "packaging-design.link.a32eedc3",
+          "src": "packaging-design.link.a32eedc3"
+        }
+      ]
+    },
+    {
+      "container": "fb5ac31",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Monocarton Design",
+          "src": "packaging-design.heading.79fe1697",
+          "href": "#monocarton",
+          "hrefSrc": "packaging-design.heading.79fe1697"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#monocarton",
+          "hrefSrc": "packaging-design.link.e29cd3fe",
+          "src": "packaging-design.link.e29cd3fe"
+        }
+      ]
+    },
+    {
+      "container": "fdcf295",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Packaging Mockups & 3D Renders",
+          "src": "packaging-design.heading.552da28c",
+          "href": "#packaging",
+          "hrefSrc": "packaging-design.heading.552da28c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#packaging",
+          "hrefSrc": "packaging-design.link.0c0a5c15",
+          "src": "packaging-design.link.0c0a5c15"
+        }
+      ]
+    },
+    {
+      "container": "bc4fbdd",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Product Promo Video",
+          "src": "packaging-design.heading.a4832633",
+          "href": "#product",
+          "hrefSrc": "packaging-design.heading.a4832633"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#product",
+          "hrefSrc": "packaging-design.link.e39e93f1",
+          "src": "packaging-design.link.e39e93f1"
+        }
+      ]
+    },
+    {
+      "container": "4921e61",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Retail & Shelf-Ready Packaging",
+          "src": "packaging-design.heading.7b2751e2",
+          "href": "#retail",
+          "hrefSrc": "packaging-design.heading.7b2751e2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#retail",
+          "hrefSrc": "packaging-design.link.1a086799",
+          "src": "packaging-design.link.1a086799"
+        }
+      ]
+    },
+    {
+      "container": "99849bd",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Primary Packaging Design",
+          "src": "packaging-design.heading.1c316aa3",
+          "href": "#digital-printing",
+          "hrefSrc": "packaging-design.heading.1c316aa3"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Designs for bottles, boxes, jars, pouches, or any product container that consumers directly interact with.",
+          "src": "packaging-design.title.ec14ace3"
+        }
+      ]
+    },
+    {
+      "container": "72933ce",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "FMCG Packaging",
+          "src": "packaging-design.link.a18c97ca",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.a18c97ca"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Glass Jar/Bottle Labels",
+          "src": "packaging-design.link.c7a982f1",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.c7a982f1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Carton Box Design",
+          "src": "packaging-design.link.ef0a9548",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.ef0a9548"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Pouch & Flexible Packaging",
+          "src": "packaging-design.link.1b0f5870",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.1b0f5870"
+        }
+      ]
+    },
+    {
+      "container": "2411a249",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We design functional yet attractive primary packaging that builds credibility and strengthens first impressions on shelves or in unboxing moments.",
+          "src": "packaging-design.title.3251c28e"
+        }
+      ]
+    },
+    {
+      "container": "ed2b589",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Label Design",
+          "src": "packaging-design.heading.2ceccadc"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Eye-catching and compliant labels for bottles, jars, containers, and retail packaging across industries",
+          "src": "packaging-design.title.1f592e00"
+        }
+      ]
+    },
+    {
+      "container": "015f2a5",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Food Label Design",
+          "src": "packaging-design.link.2b77af68",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.2b77af68"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Cosmetic Product Labels",
+          "src": "packaging-design.link.0da8372a",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.0da8372a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Nutraceutical Labeling",
+          "src": "packaging-design.link.284b8d8c",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.284b8d8c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Barcode and Info Layouts",
+          "src": "packaging-design.link.8d35d503",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.8d35d503"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We combine compliance, readability, and design to create professional, brand-aligned labels that build shelf appeal and consumer trust.",
+          "src": "packaging-design.title.959c1993"
+        }
+      ]
+    },
+    {
+      "container": "9315113",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Monocarton Design",
+          "src": "packaging-design.heading.8f812d0f",
+          "href": "#digital-printing",
+          "hrefSrc": "packaging-design.heading.8f812d0f"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Structural and graphical design for single-unit cartons used in retail or product display.",
+          "src": "packaging-design.title.15a194d5"
+        }
+      ]
+    },
+    {
+      "container": "5988c83",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Retail Carton Design",
+          "src": "packaging-design.link.ba7ca45f",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.ba7ca45f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Custom Print Layouts",
+          "src": "packaging-design.link.01ff8dec",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.01ff8dec"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Die-line Assistance",
+          "src": "packaging-design.link.58bb273f",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.58bb273f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Protective Insert Planning",
+          "src": "packaging-design.link.7d56088d",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.7d56088d"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We design monocartons that are durable, print-ready, and aligned with your brand. Ideal for individual packaging or ecommerce shipments.",
+          "src": "packaging-design.title.853bcf14"
+        }
+      ]
+    },
+    {
+      "container": "741e59b",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Packaging Mockups & 3D Renders",
+          "src": "packaging-design.heading.b0fc9eaf",
+          "href": "#digital-printing",
+          "hrefSrc": "packaging-design.heading.b0fc9eaf"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Photo-realistic mockups and 3D presentations for client approvals, ecommerce, and marketing assets.",
+          "src": "packaging-design.title.15196e68"
+        }
+      ]
+    },
+    {
+      "container": "a9da52b",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Static Renders",
+          "src": "packaging-design.link.ac08f52a",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.ac08f52a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Animated Product Spins",
+          "src": "packaging-design.link.6bf0ff00",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.6bf0ff00"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Amazon/Ecom View Mockups",
+          "src": "packaging-design.link.e648c667",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.e648c667"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "360° Product Renders",
+          "src": "packaging-design.link.3f510231",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.3f510231"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We create life-like 3D mockups that help you visualize the final product before print. Great for product launches and investor presentations.",
+          "src": "packaging-design.title.6e3af333"
+        }
+      ]
+    },
+    {
+      "container": "d5b4ed4",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Product Promo Video",
+          "src": "packaging-design.heading.85cc7b33",
+          "href": "#digital-printing",
+          "hrefSrc": "packaging-design.heading.85cc7b33"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Short and engaging videos that showcase your packaged product in use or highlight its features and benefits.",
+          "src": "packaging-design.title.aeea43cc"
+        }
+      ]
+    },
+    {
+      "container": "69c30f5",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Animated Product Videos",
+          "src": "packaging-design.link.95542ff7",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.95542ff7"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Motion Graphics for Packaging",
+          "src": "packaging-design.link.4f626d2e",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.4f626d2e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Instagram Reel Edits",
+          "src": "packaging-design.link.49b3ed22",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.49b3ed22"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Ecommerce Video Clips",
+          "src": "packaging-design.link.5a79ec7d",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.5a79ec7d"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We create promotional videos that help you market your product better online. From motion graphics to live action, we showcase packaging and product features in a visually compelling way",
+          "src": "packaging-design.title.7f3e4818"
+        }
+      ]
+    },
+    {
+      "container": "04a31f2",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Retail & Shelf-Ready Packaging",
+          "src": "packaging-design.heading.f4d7fa24",
+          "href": "#digital-printing",
+          "hrefSrc": "packaging-design.heading.f4d7fa24"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Packaging optimized for store display, retail compliance, and strong visual shelf presence.",
+          "src": "packaging-design.title.9b2499c1"
+        }
+      ]
+    },
+    {
+      "container": "0b7e4a9",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Display Packaging",
+          "src": "packaging-design.link.bafd37e1",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.bafd37e1"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Stackable Box Design",
+          "src": "packaging-design.link.1bbe31e3",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.1bbe31e3"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Corrugated Retail Packs",
+          "src": "packaging-design.link.5fba7dec",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.5fba7dec"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Retail-Ready Die-lines",
+          "src": "packaging-design.link.2733b913",
+          "href": "/contact/",
+          "hrefSrc": "packaging-design.link.2733b913"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We design packaging that performs in real-world retail. From structured layouts to stackability, our shelf-ready designs are both practical and visually strong. Ideal for supermarkets, D2C brands, and large-scale retail.",
+          "src": "packaging-design.title.c98bf55d"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.7e1d0c35",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.7aa27b3d",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.308905ec",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.75fe9fc3",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.0b8db00d",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.6888db0c",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.6156e69e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.5bda7190",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.580e53a1",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.23439880",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.c74d9d46",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.c66c5ff1",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.3994bb75",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.d80c823c",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.79ad9ad4",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.2084946b",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.13f66c00",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.7223fa99",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.94d8ef1e",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.d38a3cf3",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.f2dc7ac0",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    },
+    {
+      "container": "67378574",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.6ba88976",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.5c31ade5",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    },
+    {
+      "container": "337f1578",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.b98260c3",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "packaging-design.image.efa80364",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Packaging Design Services in Noida | Elivatr AgencyElivatr",
+      "src": "packaging-design.meta.4c62dd09"
+    },
+    "description": {
+      "text": "Stand out on shelves with impactful packaging design. Elivatr offers creative label and box packaging solutions for Noida & Delhi NCR brands.",
+      "src": "packaging-design.meta.3231d20d"
+    },
+    "ogTitle": {
+      "text": "Packaging Design Services in Noida | Elivatr Agency",
+      "src": "packaging-design.meta.48873c3d"
+    },
+    "ogDescription": {
+      "text": "Stand out on shelves with impactful packaging design. Elivatr offers creative label and box packaging solutions for Noida & Delhi NCR brands.",
+      "src": "packaging-design.meta.c24ccbd4"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "packaging-design.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "packaging-design.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}

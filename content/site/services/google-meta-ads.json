@@ -1,0 +1,836 @@
+{
+  "path": "/google-meta-ads/",
+  "sections": [
+    {
+      "container": "4533a7b3",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Ad Campaigns That Drive Clicks, Leads, and Sales From awareness to conversion",
+          "src": "google-meta-ads.heading.b6654bf5"
+        }
+      ]
+    },
+    {
+      "container": "e572bb7",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Campaign Planning & Setup",
+          "src": "google-meta-ads.heading.2387358c",
+          "href": "#campaign",
+          "hrefSrc": "google-meta-ads.heading.2387358c"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#campaign",
+          "hrefSrc": "google-meta-ads.link.9b89f6cf",
+          "src": "google-meta-ads.link.9b89f6cf"
+        }
+      ]
+    },
+    {
+      "container": "0633d3c",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Meta Ads (Facebook & Instagram)",
+          "src": "google-meta-ads.heading.424d51f4",
+          "href": "#meta",
+          "hrefSrc": "google-meta-ads.heading.424d51f4"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#meta",
+          "hrefSrc": "google-meta-ads.link.f934a06d",
+          "src": "google-meta-ads.link.f934a06d"
+        }
+      ]
+    },
+    {
+      "container": "62319f0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Google Search Ads",
+          "src": "google-meta-ads.heading.1c7ccd4f",
+          "href": "#google",
+          "hrefSrc": "google-meta-ads.heading.1c7ccd4f"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#google",
+          "hrefSrc": "google-meta-ads.link.a18967f3",
+          "src": "google-meta-ads.link.a18967f3"
+        }
+      ]
+    },
+    {
+      "container": "02d2ab0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "YouTube Ads",
+          "src": "google-meta-ads.heading.1c4cfc9a",
+          "href": "#youtube",
+          "hrefSrc": "google-meta-ads.heading.1c4cfc9a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#youtube",
+          "hrefSrc": "google-meta-ads.link.712628e8",
+          "src": "google-meta-ads.link.712628e8"
+        }
+      ]
+    },
+    {
+      "container": "9a4836f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Landing Page Optimization",
+          "src": "google-meta-ads.heading.c2c8e4d3",
+          "href": "#landing",
+          "hrefSrc": "google-meta-ads.heading.c2c8e4d3"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#landing",
+          "hrefSrc": "google-meta-ads.link.b9791597",
+          "src": "google-meta-ads.link.b9791597"
+        }
+      ]
+    },
+    {
+      "container": "821a683",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Analytics & Reporting",
+          "src": "google-meta-ads.heading.c6067bcc",
+          "href": "#analytics",
+          "hrefSrc": "google-meta-ads.heading.c6067bcc"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "href": "#analytics",
+          "hrefSrc": "google-meta-ads.link.77f74d7f",
+          "src": "google-meta-ads.link.77f74d7f"
+        }
+      ]
+    },
+    {
+      "container": "f54fd02",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Campaign Planning & Setup",
+          "src": "google-meta-ads.heading.d813e9bf",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.d813e9bf"
+        }
+      ]
+    },
+    {
+      "container": "4a16e83",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Strategic ad account setup and funnel-based planning tailored to your business objectives.",
+          "src": "google-meta-ads.title.d17db202"
+        }
+      ]
+    },
+    {
+      "container": "53b8476",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Account Creation",
+          "src": "google-meta-ads.link.e1652487",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.e1652487"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Conversion Setup",
+          "src": "google-meta-ads.link.03a3fcf2",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.03a3fcf2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Funnel Mapping",
+          "src": "google-meta-ads.link.88de9d08",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.88de9d08"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Budget Planning",
+          "src": "google-meta-ads.link.cff65766",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.cff65766"
+        }
+      ]
+    },
+    {
+      "container": "2411a249",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We plan ad campaigns that align with your sales journey, target audience, and product type—ensuring effective targeting and spend.",
+          "src": "google-meta-ads.title.3c89f16e"
+        }
+      ]
+    },
+    {
+      "container": "669bc7c",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Meta Ads (Facebook & Instagram)",
+          "src": "google-meta-ads.heading.0832b524",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.0832b524"
+        }
+      ]
+    },
+    {
+      "container": "1e5d1b9d",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Targeted ad creatives that build awareness, engagement, and sales on Facebook and Instagram.",
+          "src": "google-meta-ads.title.e6fd8622"
+        }
+      ]
+    },
+    {
+      "container": "27ac09c",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Lead Ads",
+          "src": "google-meta-ads.link.8bbea220",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.8bbea220"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Retargeting",
+          "src": "google-meta-ads.link.4441fe3a",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.4441fe3a"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Story Ads",
+          "src": "google-meta-ads.link.db54592e",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.db54592e"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Custom Audiences",
+          "src": "google-meta-ads.link.bb995fe6",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.bb995fe6"
+        }
+      ]
+    },
+    {
+      "container": "410c6b0f",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We craft image, video, and carousel ads with strong CTAs that drive real results across Meta platforms.",
+          "src": "google-meta-ads.title.a86d1743"
+        }
+      ]
+    },
+    {
+      "container": "f096c0d",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Google Search Ads",
+          "src": "google-meta-ads.heading.f93d7c77",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.f93d7c77"
+        }
+      ]
+    },
+    {
+      "container": "4e42c0ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Text-based search ads triggered by user queries relevant to your service.",
+          "src": "google-meta-ads.title.3449b98f"
+        }
+      ]
+    },
+    {
+      "container": "3a64911",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Keyword Research",
+          "src": "google-meta-ads.link.6a812d16",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.6a812d16"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Ad Copywriting",
+          "src": "google-meta-ads.link.6f6717c2",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.6f6717c2"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Bidding Strategy",
+          "src": "google-meta-ads.link.57238821",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.57238821"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Conversion Tracking",
+          "src": "google-meta-ads.link.fb06d221",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.fb06d221"
+        }
+      ]
+    },
+    {
+      "container": "26a0e6ba",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We write and manage high-performing Google ads that appear when your customer is actively searching for your product or service.",
+          "src": "google-meta-ads.title.796e8d80"
+        }
+      ]
+    },
+    {
+      "container": "b51dde0",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "YouTube Ads",
+          "src": "google-meta-ads.heading.feb230d7",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.feb230d7"
+        }
+      ]
+    },
+    {
+      "container": "5f75f68b",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Short video ads for brand recall and promotion on YouTube.",
+          "src": "google-meta-ads.title.189c1292"
+        }
+      ]
+    },
+    {
+      "container": "71fdf33",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Video Editing",
+          "src": "google-meta-ads.link.ca5308ab",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.ca5308ab"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Voiceover Support",
+          "src": "google-meta-ads.link.13de1bf8",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.13de1bf8"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Channel Targeting",
+          "src": "google-meta-ads.link.187c0724",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.187c0724"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Ad Creative Development",
+          "src": "google-meta-ads.link.0d6e7bf8",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.0d6e7bf8"
+        }
+      ]
+    },
+    {
+      "container": "37d6e4ef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We produce skippable and non-skippable ads that tell your story visually and reach your ideal audience while they watch content.",
+          "src": "google-meta-ads.title.4e9d677a"
+        }
+      ]
+    },
+    {
+      "container": "0faa4ee",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Landing Page Optimization",
+          "src": "google-meta-ads.heading.2174fe5d",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.2174fe5d"
+        }
+      ]
+    },
+    {
+      "container": "5f51eca1",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "High-converting landing pages that match your campaign intent and messaging.",
+          "src": "google-meta-ads.title.090e16b0"
+        }
+      ]
+    },
+    {
+      "container": "13f72a6",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Copywriting",
+          "src": "google-meta-ads.link.95c2fb70",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.95c2fb70"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "CTA Strategy",
+          "src": "google-meta-ads.link.9de76bdc",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.9de76bdc"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Mobile Optimization",
+          "src": "google-meta-ads.link.30bbbb76",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.30bbbb76"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Page Speed Optimization",
+          "src": "google-meta-ads.link.c028b6a5",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.c028b6a5"
+        }
+      ]
+    },
+    {
+      "container": "61fb6694",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We create landing pages that convert ad clicks into leads and sales by aligning content, design, and CTAs.",
+          "src": "google-meta-ads.title.a266e55f"
+        }
+      ]
+    },
+    {
+      "container": "be8e03f",
+      "items": [
+        {
+          "role": "heading",
+          "surface": "both",
+          "text": "Analytics & Reporting",
+          "src": "google-meta-ads.heading.2e649792",
+          "href": "",
+          "hrefSrc": "google-meta-ads.heading.2e649792"
+        }
+      ]
+    },
+    {
+      "container": "4b7b0aef",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "Track, measure, and improve your ad performance with detailed insights.",
+          "src": "google-meta-ads.title.a0a8cf93"
+        }
+      ]
+    },
+    {
+      "container": "39f0447",
+      "items": [
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Google Analytics Setup",
+          "src": "google-meta-ads.link.df792d37",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.df792d37"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "UTM Tracking",
+          "src": "google-meta-ads.link.a0dfafe0",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.a0dfafe0"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "CTR & ROI Reports",
+          "src": "google-meta-ads.link.684936ca",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.684936ca"
+        },
+        {
+          "role": "link",
+          "surface": "both",
+          "text": "Weekly Monitoring",
+          "src": "google-meta-ads.link.5ca63f85",
+          "href": "/contact/",
+          "hrefSrc": "google-meta-ads.link.5ca63f85"
+        }
+      ]
+    },
+    {
+      "container": "491e42fd",
+      "items": [
+        {
+          "role": "title",
+          "surface": "both",
+          "text": "We monitor your ads, generate monthly performance reports, and suggest improvements to maximize ROI over time.",
+          "src": "google-meta-ads.title.d863f554"
+        }
+      ]
+    },
+    {
+      "container": "22283164",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.95ef8811",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "both"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.8cea8e66",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "both"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.20d23f83",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "both"
+        }
+      ]
+    },
+    {
+      "container": "(none)",
+      "items": [
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.4dc53ab6",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.372617b4",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.b1b50250",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.49f3e20a",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.e20d3643",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.e7716186",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.82d31c94",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.9408d59c",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.1826381b",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.cbdb7b54",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 1439,
+          "height": 440,
+          "surface": "desktop"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.a10beedd",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.3cebb5a1",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.72c61234",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.13714bd3",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.0de9ef64",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.0c7a9366",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.02028cd3",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.ec964eb8",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.ef38dd55",
+          "path": "/media/source/2024-03-services2.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        },
+        {
+          "role": "image",
+          "text": "",
+          "src": "google-meta-ads.image.454973a3",
+          "path": "/media/source/2024-03-services1.webp",
+          "kind": "img",
+          "width": 390,
+          "height": 119,
+          "surface": "mobile"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": {
+      "text": "Google & Meta Ads Management Noida | ElivatrElivatr",
+      "src": "google-meta-ads.meta.a8fe39ac"
+    },
+    "description": {
+      "text": "Maximize your ROI with performance-driven Google & Meta ads. Elivatr helps Noida brands grow faster through targeted paid marketing.",
+      "src": "google-meta-ads.meta.0a2d29a2"
+    },
+    "ogTitle": {
+      "text": "Google & Meta Ads Management Noida | Elivatr",
+      "src": "google-meta-ads.meta.d536d578"
+    },
+    "ogDescription": {
+      "text": "Maximize your ROI with performance-driven Google & Meta ads. Elivatr helps Noida brands grow faster through targeted paid marketing.",
+      "src": "google-meta-ads.meta.0ed0c487"
+    },
+    "ogSiteName": {
+      "text": "Elivatr",
+      "src": "google-meta-ads.meta.a775209b"
+    },
+    "ogType": {
+      "text": "article",
+      "src": "google-meta-ads.meta.6579d9ba"
+    },
+    "twitterTitle": null,
+    "twitterDescription": null
+  }
+}
