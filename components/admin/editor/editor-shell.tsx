@@ -4,8 +4,12 @@ import { EditorContent, useEditor } from "@tiptap/react";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createExtensions } from "@/lib/editor/extensions";
+import { serializeDoc } from "@/lib/editor/ext/media-doc";
 import { cleanPastedHtml } from "@/lib/editor/paste";
 import "@/styles/editor.css";
+import { MediaClient, clientMediaNodes } from "./media/media-extension";
+import { getUploadStore } from "./media/upload-store";
+import type { Editor } from "@tiptap/core";
 import { IconBack, IconClose, IconSettings } from "./icons";
 import { Toolbar } from "./toolbar";
 import type { EditorPost, SaveState } from "./types";
@@ -19,6 +23,25 @@ const STATE_LABEL: Record<SaveState, string> = {
   failed: "Save failed",
 };
 
+/** Number of media uploads still in flight or failed (nodes without a stored media id). */
+function usePendingUploads(editor: Editor | null) {
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (!editor) return;
+    const store = getUploadStore(editor);
+    const sync = () => setN(store.count());
+    sync();
+    return store.subscribe(sync);
+  }, [editor]);
+  useEffect(() => {
+    if (!n) return;
+    const warn = (e: BeforeUnloadEvent) => { e.preventDefault(); };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [n]);
+  return n;
+}
+
 export function EditorShell({ post }: { post: EditorPost }) {
   const [title, setTitle] = useState(post.title);
   const titleRef = useRef<HTMLTextAreaElement>(null);
@@ -28,12 +51,13 @@ export function EditorShell({ post }: { post: EditorPost }) {
   const saveRef = useRef<{ markDirty: () => void; save: () => Promise<boolean> } | null>(null);
 
   const editor = useEditor({
-    extensions: createExtensions({ placeholder: "Start writing…" }),
+    extensions: createExtensions({ placeholder: "Start writing…", mediaNodes: [...clientMediaNodes(), MediaClient] }),
     content: post.doc,
     immediatelyRender: false,
     editorProps: {
       attributes: { class: "doc doc-editor", role: "textbox", "aria-multiline": "true", "aria-label": "Article body", spellcheck: "true" },
-      transformPastedHTML: (html) => cleanPastedHtml(html),
+      // copy/paste of media WITHIN the editor carries ProseMirror's slice marker and must keep its figures
+      transformPastedHTML: (html) => (html.includes("data-pm-slice") ? html : cleanPastedHtml(html)),
       handleKeyDown: (view, e) => {
         // ArrowUp / Backspace at the very start of the body returns to the title
         if (view.state.selection.empty && view.state.selection.$from.pos === 1 && (e.key === "ArrowUp" || (e.key === "Backspace" && view.state.doc.childCount === 1 && view.state.doc.textContent === ""))) {
@@ -48,9 +72,10 @@ export function EditorShell({ post }: { post: EditorPost }) {
   const { state, message, save, markDirty } = useDraftSave({
     id: post.id,
     initialRevision: post.draftRevision,
-    getPayload: () => ({ title: titleValue.current, doc: editor?.getJSON() ?? post.doc }),
+    getPayload: () => ({ title: titleValue.current, doc: editor ? serializeDoc(editor.getJSON() as { type: string }) : post.doc }),
   });
   saveRef.current = { markDirty, save };
+  const pendingUploads = usePendingUploads(editor);
 
   // auto-size the title textarea
   const fit = useCallback(() => {
@@ -95,6 +120,11 @@ export function EditorShell({ post }: { post: EditorPost }) {
           <span className="ed-state__dot" aria-hidden="true" />
           <span data-testid="save-state">{STATE_LABEL[state]}</span>
         </p>
+        {pendingUploads > 0 ? (
+          <p className="ed-uploads" role="status" data-testid="pending-uploads" data-count={pendingUploads}>
+            {pendingUploads} upload{pendingUploads === 1 ? "" : "s"} pending
+          </p>
+        ) : null}
         <div className="ed-actions">
           <button type="button" className="ed-btn ed-btn--icon" aria-expanded={settingsOpen} aria-controls="settings-panel" onClick={() => setSettingsOpen((v) => !v)}>
             <IconSettings />

@@ -8,8 +8,9 @@ import {
 } from "@/lib/editor/config";
 import { PRESETS, activePreset, applyPreset, clearFormatting } from "@/lib/editor/presets";
 import {
-  IconAlignCenter, IconAlignJustify, IconAlignLeft, IconAlignRight, IconBullets, IconHighlight, IconIndent, IconLineSpacing, IconLink, IconNumbers, IconOutdent, IconRedo, IconUndo,
+  IconAlignCenter, IconAlignJustify, IconAlignLeft, IconAlignRight, IconBullets, IconHighlight, IconIndent, IconLineSpacing, IconLink, IconNumbers, IconOutdent, IconPhoto, IconRedo, IconUndo, IconVideo,
 } from "./icons";
+import { insertFiles } from "./media/media-extension";
 import { MenuButton, MenuItem } from "./menu";
 
 const isMac = () => typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform);
@@ -45,6 +46,33 @@ function Btn({ label, tooltip, pressed, disabled, onClick, children, className =
 const Group = ({ label, children }: { label: string; children: ReactNode }) => (
   <div role="group" aria-label={label} className="tb-group">{children}</div>
 );
+
+/** Toolbar button + hidden file chooser: inserts at the caret (splitting the paragraph when mid-sentence). */
+function MediaPicker({ editor, kind, label, accept, children }: { editor: Editor; kind: "image" | "video"; label: string; accept: string; children: ReactNode }) {
+  const input = useRef<HTMLInputElement>(null);
+  return (
+    <>
+      <Btn label={label} tooltip={`Insert ${kind === "image" ? "photo" : "video"} at the cursor`} onClick={() => input.current?.click()}>
+        {children}
+        <span className="tb-label">{label}</span>
+      </Btn>
+      <input
+        ref={input}
+        type="file"
+        accept={accept}
+        multiple
+        hidden
+        data-testid={`insert-${kind}`}
+        aria-label={`Choose ${kind === "image" ? "photos" : "videos"} to insert`}
+        onChange={(e) => {
+          const files = Array.from(e.target.files ?? []);
+          e.target.value = "";
+          if (files.length) insertFiles(editor, files);
+        }}
+      />
+    </>
+  );
+}
 
 function useToolbarState(editor: Editor) {
   return useEditorState({
@@ -382,6 +410,11 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
         <Btn label="Bulleted list" tooltip={`Bulleted list (${k(`${shift()}8`)})`} pressed={s.bullet} onClick={() => editor.chain().focus().toggleBulletList().run()}><IconBullets /></Btn>
         <Btn label="Numbered list" tooltip={`Numbered list (${k(`${shift()}7`)})`} pressed={s.ordered} onClick={() => editor.chain().focus().toggleOrderedList().run()}><IconNumbers /></Btn>
         <Btn label="Quote" tooltip={`Quote (${k(`${shift()}B`)})`} pressed={s.preset === "quote"} onClick={() => applyPreset(editor, "quote")}><span className="tb-glyph tb-glyph--quote" aria-hidden="true">“</span></Btn>
+      </Group>
+
+      <Group label="Media">
+        <MediaPicker editor={editor} kind="image" label="Photo" accept="image/jpeg,image/png,image/webp,image/avif,image/gif"><IconPhoto /></MediaPicker>
+        <MediaPicker editor={editor} kind="video" label="Video" accept="video/mp4,video/webm"><IconVideo /></MediaPicker>
       </Group>
 
       <Group label="Insert and layout">

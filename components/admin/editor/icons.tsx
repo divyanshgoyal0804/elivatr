@@ -26,3 +26,5 @@ export const IconCheck = () => <svg viewBox="0 0 24 24" width="14" height="14" f
 export const IconSettings = () => <Svg><path d="M4 7h10M18 7h2M4 17h2M10 17h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" /></Svg>;
 export const IconBack = () => <Svg><path d="m15 18-6-6 6-6" /></Svg>;
 export const IconClose = () => <Svg><path d="M6 6l12 12M18 6 6 18" /></Svg>;
+export const IconPhoto = () => <Svg><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="1.6" /><path d="m21 16-5-5-9 9" /></Svg>;
+export const IconVideo = () => <Svg><rect x="3" y="5" width="13" height="14" rx="2" /><path d="m16 10 5-3v10l-5-3" /></Svg>;

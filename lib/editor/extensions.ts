@@ -5,7 +5,7 @@
  *
  * Extensions:
  *  nodes   Document, Paragraph, Text, Heading(1–4), BulletList, OrderedList, ListItem, Blockquote,
- *          HardBreak, HorizontalRule, Table/TableRow/TableCell/TableHeader, Image*, Video* (*static; Task 11 adds node views)
+ *          HardBreak, HorizontalRule, Table/TableRow/TableCell/TableHeader, Image, Video, InlineImage, InlineVideo (media-nodes.ts; node views in components/admin/editor/media)
  *  marks   Bold, Italic, Underline, Strike, Link, TextStyle(+fontFamily key, fontSize px, color), Highlight(multicolor)
  *  attrs   TextAlign(paragraph, heading), Indent, LineHeight
  *  plugins UndoRedo (history), Placeholder, Dropcursor, Gapcursor
@@ -18,7 +18,8 @@ import { TextStyle } from "@tiptap/extension-text-style";
 import { Placeholder } from "@tiptap/extensions";
 import StarterKit from "@tiptap/starter-kit";
 import { isSafeHref } from "./config";
-import { ImageNode, VideoNode } from "./ext/media-nodes";
+import { MediaCommands } from "./ext/media-commands";
+import { staticMediaNodes } from "./ext/media-nodes";
 import { FontFamilyKey, FontSizePx, Indent, LineHeight, TextColor, normalizeColor } from "./ext/style-attrs";
 
 const SafeHighlight = Highlight.extend({
@@ -46,6 +47,8 @@ const ExtraShortcuts = Extension.create({
 
 export interface ExtensionOptions {
   placeholder?: string;
+  /** Client editor: replaces the four static media nodes with versions that carry React node views. */
+  mediaNodes?: Extensions;
 }
 
 export function createExtensions(opts: ExtensionOptions = {}): Extensions {
@@ -55,6 +58,7 @@ export function createExtensions(opts: ExtensionOptions = {}): Extensions {
       code: false,
       codeBlock: false,
       trailingNode: false,
+      dropcursor: { color: "#E31E27", width: 2, class: "ProseMirror-dropcursor" },
       link: {
         openOnClick: false,
         autolink: true,
@@ -78,8 +82,8 @@ export function createExtensions(opts: ExtensionOptions = {}): Extensions {
     TableRow,
     TableHeader,
     TableCell,
-    ImageNode,
-    VideoNode,
+    ...(opts.mediaNodes ?? staticMediaNodes()),
+    MediaCommands,
     Placeholder.configure({ placeholder: opts.placeholder ?? "Start writing…", showOnlyCurrent: false, includeChildren: false, emptyNodeClass: "is-empty", emptyEditorClass: "is-editor-empty" }),
   ];
 }

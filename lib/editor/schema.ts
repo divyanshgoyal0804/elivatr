@@ -50,39 +50,42 @@ export const markSchema = z.discriminatedUnion("type", [
 export type Mark = z.infer<typeof markSchema>;
 
 /* ---------- media nodes ---------- */
+/** Media attrs carry ids and layout only. Free-text fields may never smuggle a blob:/data:/http(s): URL. */
+const BAD_URL_RE = /^\s*(blob:|data:|https?:|\/\/)/i;
+const plainText = (max: number) => z.string().max(max).refine((v) => !BAD_URL_RE.test(v), "must be plain text, not a URL");
+export const MEDIA_MAX_PX = 6000;
 const mediaLayout = {
-  width: z.number().positive().nullish(),
+  width: z.number().positive().max(MEDIA_MAX_PX).nullish(),
   widthUnit: z.enum(["px", "%"]).default("%"),
-  height: z.number().positive().nullish(),
+  height: z.number().positive().max(MEDIA_MAX_PX).nullish(),
+  /** width / height of a custom (cropped) frame; only used when aspectLocked is false. */
+  ratio: z.number().min(0.1).max(10).nullish(),
+  aspectLocked: z.boolean().default(true),
   align: z.enum(["left", "center", "right"]).default("center"),
   wrap: z.boolean().default(false),
   layout: z.enum(["inline", "block"]).default("block"),
   fit: z.enum(["cover", "contain"]).default("cover"),
+  /** Focal point for fit=cover, 0..1 each. */
+  focal: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) }).nullish(),
+  caption: plainText(600).nullish(),
 };
+const percentRule = (v: { width?: number | null; widthUnit?: string }) => !(v.widthUnit === "%" && typeof v.width === "number" && v.width > 100);
+const percentMsg = { message: "width cannot exceed 100%", path: ["width"] };
 
-export const imageAttrsSchema = z.object({
-  mediaId: z.string().uuid(),
-  alt: z.string().default(""),
-  caption: z.string().nullish(),
-  ...mediaLayout,
-  aspectLocked: z.boolean().default(true),
-  crop: z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() }).nullish(),
-});
+export const imageAttrsSchema = z
+  .object({ mediaId: z.string().uuid(), alt: plainText(600).default(""), ...mediaLayout })
+  .refine(percentRule, percentMsg);
 export type ImageAttrs = z.infer<typeof imageAttrsSchema>;
 
 export const trackSchema = z.object({
   mediaId: z.string().uuid(),
-  label: z.string().max(120),
-  srclang: z.string().max(16),
-  kind: z.enum(["subtitles", "captions", "descriptions", "chapters", "metadata"]).default("subtitles"),
+  label: plainText(120),
+  srclang: z.string().regex(/^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$/, "srclang must be a language tag").max(16),
+  kind: z.enum(["subtitles", "captions", "descriptions", "chapters", "metadata"]).default("captions"),
 });
-export const videoAttrsSchema = z.object({
-  mediaId: z.string().uuid(),
-  posterId: z.string().uuid().nullish(),
-  caption: z.string().nullish(),
-  ...mediaLayout,
-  tracks: z.array(trackSchema).default([]),
-});
+export const videoAttrsSchema = z
+  .object({ mediaId: z.string().uuid(), posterId: z.string().uuid().nullish(), ...mediaLayout, tracks: z.array(trackSchema).max(12).default([]) })
+  .refine(percentRule, percentMsg);
 export type VideoAttrs = z.infer<typeof videoAttrsSchema>;
 
 /* ---------- nodes ---------- */
@@ -102,7 +105,9 @@ const textNode: z.ZodType<TextNode> = z.object({
 });
 
 const lazyBlock = (): z.ZodType<DocNode> => blockNode;
-const inline = z.union([textNode, z.object({ type: z.literal("hardBreak") })]) as unknown as z.ZodType<DocNode>;
+const inlineImage = z.object({ type: z.literal("inlineImage"), attrs: imageAttrsSchema });
+const inlineVideo = z.object({ type: z.literal("inlineVideo"), attrs: videoAttrsSchema });
+const inline = z.union([textNode, z.object({ type: z.literal("hardBreak") }), inlineImage, inlineVideo]) as unknown as z.ZodType<DocNode>;
 const inlineContent = z.array(inline).optional();
 const blocks = z.array(z.lazy(lazyBlock));
 
@@ -173,7 +178,7 @@ export function collectMediaIds(doc: { content?: DocNode[] }): string[] {
   const ids = new Set<string>();
   const walk = (n: DocNode) => {
     const a = n.attrs as Record<string, unknown> | undefined;
-    if ((n.type === "image" || n.type === "video") && a) {
+    if ((n.type === "image" || n.type === "video" || n.type === "inlineImage" || n.type === "inlineVideo") && a) {
       if (typeof a.mediaId === "string") ids.add(a.mediaId);
       if (typeof a.posterId === "string") ids.add(a.posterId);
       if (Array.isArray(a.tracks)) for (const t of a.tracks) if (t && typeof (t as { mediaId?: unknown }).mediaId === "string") ids.add((t as { mediaId: string }).mediaId);
