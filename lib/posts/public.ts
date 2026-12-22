@@ -97,7 +97,16 @@ export interface PublishedPost {
   meta: RevisionMeta;
   doc: Doc;
   publishedAt: string;
-  media: Record<string, { width: number | null; height: number | null }>;
+  media: Record<string, { width: number | null; height: number | null; variants: number[]; mime: string }>;
+}
+
+export type MediaMap = PublishedPost["media"];
+
+/** Dimensions/variants of the media a document uses (for srcset/aspect ratios in the shared renderer). */
+export async function loadMediaMap(ids: string[]): Promise<MediaMap> {
+  if (!ids.length) return {};
+  const dims = await getDb().select({ id: media.id, width: media.width, height: media.height, mime: media.mime, variants: media.variants }).from(media).where(inArray(media.id, ids));
+  return Object.fromEntries(dims.map((d) => [d.id, { width: d.width, height: d.height, mime: d.mime, variants: Object.values((d.variants ?? {}) as Record<string, { width: number }>).map((v) => v.width).sort((x, y) => x - y) }]));
 }
 
 /** The published revision of a post — never the draft. */
@@ -114,8 +123,8 @@ export async function getPublishedPost(slug: string): Promise<PublishedPost | nu
       if (!row) return null;
       const doc = row.doc as Doc;
       const ids = [...new Set([...collectMediaIds(doc), ...(row.meta.coverMediaId ? [row.meta.coverMediaId] : [])])];
-      const dims = ids.length ? await db.select({ id: media.id, width: media.width, height: media.height }).from(media).where(inArray(media.id, ids)) : [];
-      return { slug: row.slug, meta: row.meta, doc, publishedAt: row.publishedAt!.toISOString(), media: Object.fromEntries(dims.map((d) => [d.id, { width: d.width, height: d.height }])) };
+      const mediaMap = await loadMediaMap(ids);
+      return { slug: row.slug, meta: row.meta, doc, publishedAt: row.publishedAt!.toISOString(), media: mediaMap };
     },
     ["post", slug],
     { tags: [POSTS_TAG, postTag(slug)], revalidate: FALLBACK_REVALIDATE },

@@ -17,6 +17,7 @@ export default defineConfig({
     env: {
       DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://elivatr:elivatr@localhost:5433/elivatr_test",
       UV_THREADPOOL_SIZE: "16", // sharp conversions otherwise starve fs reads and stall page responses
+      E2E_DISABLE_AUTH_RATE_LIMIT: "1",
       BETTER_AUTH_URL: `http://localhost:${port}`,
       SITE_URL: `http://localhost:${port}`,
       // Forms: contact mail lands in Mailpit; CAREER_TO deliberately unset to cover the honest-failure state.

@@ -5,6 +5,13 @@
 import { parse, HTMLElement, Node as HNode, NodeType } from "node-html-parser";
 import type { Doc, DocNode, Mark } from "./schema";
 
+/** Alt text must be plain text ≤600 chars; anything that looks like a URL (or data:/blob:) is dropped. */
+export function cleanAlt(raw: string): string {
+  const t = raw.replace(/\s+/g, " ").trim();
+  if (/^(blob:|data:|https?:|\/\/|www\.)/i.test(t)) return "";
+  return t.length > 600 ? t.slice(0, 600).trimEnd() : t;
+}
+
 export interface ImageRef { src: string; alt: string; width?: number; height?: number }
 export type ResolveImage = (img: ImageRef) => Promise<string | null>;
 
@@ -146,7 +153,7 @@ async function imageBlock(el: HTMLElement, ctx: Ctx): Promise<DocNode[]> {
   if (!src) return [];
   const w = Number(el.getAttribute("width")) || undefined;
   const h = Number(el.getAttribute("height")) || undefined;
-  const alt = decode(el.getAttribute("alt") ?? "");
+  const alt = cleanAlt(decode(el.getAttribute("alt") ?? ""));
   const mediaId = await ctx.resolveImage({ src, alt, width: w, height: h });
   if (!mediaId) return [];
   return [{ type: "image", attrs: { mediaId, alt, caption: null, width: null, widthUnit: "%", height: null, align: "center", wrap: false, layout: "block", fit: "cover", aspectLocked: true } }];

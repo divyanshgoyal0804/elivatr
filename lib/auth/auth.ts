@@ -8,12 +8,23 @@ import * as schema from "@/lib/db/schema";
 
 export const MIN_PASSWORD_LENGTH = 12;
 
+/** Exact match on the parsed database name (a substring check would also match e.g. `elivatr_test_prod`). */
+export function isTestDatabase(url: string | undefined): boolean {
+  try {
+    return !!url && new URL(url).pathname === "/elivatr_test";
+  } catch {
+    return false;
+  }
+}
+
 function create() {
   const env = getEnv();
   const secure = new URL(env.BETTER_AUTH_URL).protocol === "https:"; // production deploys use an https BETTER_AUTH_URL
   return betterAuth({
     secret: env.BETTER_AUTH_SECRET,
     baseURL: env.BETTER_AUTH_URL,
+    // Better Auth's built-in limiter stays ON everywhere except the isolated e2e server (several specs sign in at once).
+    ...(process.env.E2E_DISABLE_AUTH_RATE_LIMIT === "1" && isTestDatabase(process.env.DATABASE_URL) ? { rateLimit: { enabled: false } } : {}),
     database: drizzleAdapter(getDb(), {
       provider: "pg",
       schema: { user: schema.user, session: schema.session, account: schema.account, verification: schema.verification },

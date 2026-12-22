@@ -3,6 +3,7 @@
  * Single module: Task 10/11 extend it here. Pure (no server-only) so the editor client can import it.
  */
 import { z } from "zod";
+import { COLOR_RE, FONT_KEYS, INDENT_MAX, isSafeHref, isValidFontSize, isValidLineHeight } from "./config";
 
 export const DOC_SCHEMA_VERSION = 1 as const;
 
@@ -10,8 +11,8 @@ export const DOC_SCHEMA_VERSION = 1 as const;
 export const textAlignSchema = z.enum(["left", "center", "right", "justify"]);
 const blockAttrsShape = {
   textAlign: textAlignSchema.nullish(),
-  indent: z.number().int().min(0).max(8).nullish(),
-  lineHeight: z.string().max(16).nullish(),
+  indent: z.number().int().min(0).max(INDENT_MAX).nullish(),
+  lineHeight: z.string().refine(isValidLineHeight, "lineHeight must be a number between 0.8 and 5").nullish(),
 };
 export const blockAttrsSchema = z.object(blockAttrsShape);
 export type BlockAttrs = z.infer<typeof blockAttrsSchema>;
@@ -20,7 +21,8 @@ export type BlockAttrs = z.infer<typeof blockAttrsSchema>;
 const safeHref = z
   .string()
   .max(2048)
-  .refine((h) => /^(https?:\/\/|mailto:|tel:|\/|#)/i.test(h.trim()), "link href must be http(s), mailto, tel, or a relative path");
+  .transform((h) => h.trim())
+  .refine(isSafeHref, "link href must be http(s), mailto, tel, or a relative path (protocol-relative // links are not allowed)");
 
 export const markSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("bold") }),
@@ -38,49 +40,52 @@ export const markSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("textStyle"),
     attrs: z.object({
-      fontFamily: z.string().max(200).nullish(),
-      fontSize: z.string().max(24).nullish(),
-      color: z.string().max(64).nullish(),
+      fontFamily: z.enum(FONT_KEYS).nullish(),
+      fontSize: z.string().refine(isValidFontSize, "fontSize must be NNpx between 8px and 144px").nullish(),
+      color: z.string().regex(COLOR_RE, "color must be hex or rgb()").nullish(),
     }),
   }),
-  z.object({ type: z.literal("highlight"), attrs: z.object({ color: z.string().max(64).nullish() }) }),
+  z.object({ type: z.literal("highlight"), attrs: z.object({ color: z.string().regex(COLOR_RE, "color must be hex or rgb()").nullish() }) }),
 ]);
 export type Mark = z.infer<typeof markSchema>;
 
 /* ---------- media nodes ---------- */
+/** Media attrs carry ids and layout only. Free-text fields may never smuggle a blob:/data:/http(s): URL. */
+const BAD_URL_RE = /^\s*(blob:|data:|https?:|\/\/)/i;
+const plainText = (max: number) => z.string().max(max).refine((v) => !BAD_URL_RE.test(v), "must be plain text, not a URL");
+export const MEDIA_MAX_PX = 6000;
 const mediaLayout = {
-  width: z.number().positive().nullish(),
+  width: z.number().positive().max(MEDIA_MAX_PX).nullish(),
   widthUnit: z.enum(["px", "%"]).default("%"),
-  height: z.number().positive().nullish(),
+  height: z.number().positive().max(MEDIA_MAX_PX).nullish(),
+  /** width / height of a custom (cropped) frame; only used when aspectLocked is false. */
+  ratio: z.number().min(0.1).max(10).nullish(),
+  aspectLocked: z.boolean().default(true),
   align: z.enum(["left", "center", "right"]).default("center"),
   wrap: z.boolean().default(false),
   layout: z.enum(["inline", "block"]).default("block"),
   fit: z.enum(["cover", "contain"]).default("cover"),
+  /** Focal point for fit=cover, 0..1 each. */
+  focal: z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) }).nullish(),
+  caption: plainText(600).nullish(),
 };
+const percentRule = (v: { width?: number | null; widthUnit?: string }) => !(v.widthUnit === "%" && typeof v.width === "number" && v.width > 100);
+const percentMsg = { message: "width cannot exceed 100%", path: ["width"] };
 
-export const imageAttrsSchema = z.object({
-  mediaId: z.string().uuid(),
-  alt: z.string().default(""),
-  caption: z.string().nullish(),
-  ...mediaLayout,
-  aspectLocked: z.boolean().default(true),
-  crop: z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() }).nullish(),
-});
+export const imageAttrsSchema = z
+  .object({ mediaId: z.string().uuid(), alt: plainText(600).default(""), ...mediaLayout })
+  .refine(percentRule, percentMsg);
 export type ImageAttrs = z.infer<typeof imageAttrsSchema>;
 
 export const trackSchema = z.object({
   mediaId: z.string().uuid(),
-  label: z.string().max(120),
-  srclang: z.string().max(16),
-  kind: z.enum(["subtitles", "captions", "descriptions", "chapters", "metadata"]).default("subtitles"),
+  label: plainText(120),
+  srclang: z.string().regex(/^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$/, "srclang must be a language tag").max(16),
+  kind: z.enum(["subtitles", "captions", "descriptions", "chapters", "metadata"]).default("captions"),
 });
-export const videoAttrsSchema = z.object({
-  mediaId: z.string().uuid(),
-  posterId: z.string().uuid().nullish(),
-  caption: z.string().nullish(),
-  ...mediaLayout,
-  tracks: z.array(trackSchema).default([]),
-});
+export const videoAttrsSchema = z
+  .object({ mediaId: z.string().uuid(), posterId: z.string().uuid().nullish(), ...mediaLayout, tracks: z.array(trackSchema).max(12).default([]) })
+  .refine(percentRule, percentMsg);
 export type VideoAttrs = z.infer<typeof videoAttrsSchema>;
 
 /* ---------- nodes ---------- */
@@ -100,7 +105,9 @@ const textNode: z.ZodType<TextNode> = z.object({
 });
 
 const lazyBlock = (): z.ZodType<DocNode> => blockNode;
-const inline = z.union([textNode, z.object({ type: z.literal("hardBreak") })]) as unknown as z.ZodType<DocNode>;
+const inlineImage = z.object({ type: z.literal("inlineImage"), attrs: imageAttrsSchema });
+const inlineVideo = z.object({ type: z.literal("inlineVideo"), attrs: videoAttrsSchema });
+const inline = z.union([textNode, z.object({ type: z.literal("hardBreak") }), inlineImage, inlineVideo]) as unknown as z.ZodType<DocNode>;
 const inlineContent = z.array(inline).optional();
 const blocks = z.array(z.lazy(lazyBlock));
 
@@ -142,6 +149,22 @@ export type Doc = { type: "doc"; content: DocNode[] };
 /** Stored envelope: draft/revision rows keep docVersion separately; this is for API payloads. */
 export const versionedDocSchema = z.object({ schemaVersion: z.literal(DOC_SCHEMA_VERSION), doc: docSchema });
 
+/**
+ * Doc migrations. v1 is current: the editor (Task 10) only tightened attribute validation (font keys, px sizes,
+ * colours) and no v1 doc used those attributes, so no structural change / version bump was needed.
+ * When the structure changes, bump DOC_SCHEMA_VERSION and register `migrations[fromVersion]` here.
+ */
+const migrations: Record<number, (doc: unknown) => unknown> = {};
+export function migrateDoc(doc: unknown, fromVersion: number): unknown {
+  let d = doc;
+  for (let v = fromVersion; v < DOC_SCHEMA_VERSION; v++) {
+    const step = migrations[v];
+    if (!step) throw new Error(`No migration from doc schema v${v}`);
+    d = step(d);
+  }
+  return d;
+}
+
 export function parseDoc(input: unknown): Doc {
   return docSchema.parse(input) as Doc;
 }
@@ -155,7 +178,7 @@ export function collectMediaIds(doc: { content?: DocNode[] }): string[] {
   const ids = new Set<string>();
   const walk = (n: DocNode) => {
     const a = n.attrs as Record<string, unknown> | undefined;
-    if ((n.type === "image" || n.type === "video") && a) {
+    if ((n.type === "image" || n.type === "video" || n.type === "inlineImage" || n.type === "inlineVideo") && a) {
       if (typeof a.mediaId === "string") ids.add(a.mediaId);
       if (typeof a.posterId === "string") ids.add(a.posterId);
       if (Array.isArray(a.tracks)) for (const t of a.tracks) if (t && typeof (t as { mediaId?: unknown }).mediaId === "string") ids.add((t as { mediaId: string }).mediaId);

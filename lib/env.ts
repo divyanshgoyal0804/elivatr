@@ -26,7 +26,7 @@ export const envSchema = z.object({
   FORM_SECRET: z.string().min(16).optional(), // HMAC key for the form min-time token (falls back to BETTER_AUTH_SECRET)
   CONTACT_FROM: z.string().email().optional(),
   SITE_URL: z.string().url(),
-  UPLOAD_MAX_IMAGE_MB: z.coerce.number().positive().default(25),
+  UPLOAD_MAX_IMAGE_MB: z.coerce.number().positive().default(20),
   UPLOAD_MAX_VIDEO_MB: z.coerce.number().positive().default(500),
 });
 

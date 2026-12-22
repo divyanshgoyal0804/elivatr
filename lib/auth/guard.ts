@@ -2,6 +2,7 @@ import "server-only";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getAuth } from "./auth";
+import { checkSameOrigin } from "@/lib/security/same-origin";
 
 export const LOGIN_PATH = "/admin/login/";
 
@@ -19,7 +20,7 @@ export class AdminAuthError extends Error {
 export async function getAdminSession(): Promise<AdminSession | null> {
   const res = await getAuth().api.getSession({ headers: await headers() });
   if (!res?.user) return null;
-  const role = (res.user as { role?: string }).role ?? "admin";
+  const role = (res.user as { role?: string }).role;
   if (role !== "admin") return null;
   return { user: { id: res.user.id, email: res.user.email, name: res.user.name, role }, sessionId: res.session.id };
 }
@@ -36,12 +37,17 @@ export async function requireAdmin(mode: "redirect" | "throw" = "redirect"): Pro
   redirect(LOGIN_PATH);
 }
 
-/** Wraps an API route handler: anonymous → 401 JSON, no body leakage. */
+/** Wraps an API route handler: mutating requests must be same-origin JSON (CSRF), anonymous → 401 JSON, no body leakage. */
 export function withAdminApi<A extends unknown[]>(
   handler: (session: AdminSession, ...args: A) => Promise<Response> | Response,
 ) {
   return async (...args: A): Promise<Response> => {
     try {
+      const first = args[0];
+      if (first instanceof Request) {
+        const blocked = checkSameOrigin(first);
+        if (blocked) return blocked;
+      }
       const session = await requireAdmin("throw");
       return await handler(session, ...args);
     } catch (e) {

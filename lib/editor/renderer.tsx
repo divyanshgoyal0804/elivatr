@@ -1,27 +1,33 @@
 import type { CSSProperties, ReactNode } from "react";
+import { COLOR_RE, INDENT_MAX, INDENT_REM, fontCss, isValidFontSize, isValidLineHeight } from "./config";
+import { mediaClassNames, mediaCssVars, pickSrcset, round } from "./media-size";
 import { docSchema, type DocNode, type Mark } from "./schema";
 
-export interface RenderMediaInfo { width?: number | null; height?: number | null }
+export interface RenderMediaInfo {
+  width?: number | null;
+  height?: number | null;
+  /** widths (px) of the generated variants, e.g. [480, 960]; drives srcset */
+  variants?: number[] | null;
+  mime?: string | null;
+}
 export interface RenderOptions {
   /** media id → intrinsic size (for width/height attrs, avoids layout shift). */
   media?: ReadonlyMap<string, RenderMediaInfo>;
-  /** URL builder for a media id. */
+  /** URL builder for a media id (+ optional variant like "w960"). */
   mediaUrl?: (id: string, variant?: string) => string;
 }
 
-const defaultUrl = (id: string) => `/media/${id}/`;
+const defaultUrl = (id: string, variant?: string) => (variant ? `/media/${id}/${variant}/` : `/media/${id}/`);
 
 function blockStyle(a: Record<string, unknown> | undefined): CSSProperties | undefined {
   if (!a) return undefined;
   const s: CSSProperties = {};
   if (typeof a.textAlign === "string" && a.textAlign !== "left") s.textAlign = a.textAlign as CSSProperties["textAlign"];
-  if (typeof a.indent === "number" && a.indent > 0) s.marginInlineStart = `${a.indent * 2}rem`;
-  if (typeof a.lineHeight === "string" && /^[\d.]+(px|em|rem|%)?$/.test(a.lineHeight)) s.lineHeight = a.lineHeight;
+  if (typeof a.indent === "number" && a.indent > 0 && a.indent <= INDENT_MAX) s.marginInlineStart = `${a.indent * INDENT_REM}rem`;
+  if (typeof a.lineHeight === "string" && isValidLineHeight(a.lineHeight)) s.lineHeight = a.lineHeight;
   return Object.keys(s).length ? s : undefined;
 }
 
-const CSS_SAFE = /^[#a-z0-9(),.\s%-]+$/i;
-const FONT_SAFE = /^[\w\s,'"-]+$/;
 
 function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): ReactNode {
   let node = text;
@@ -43,15 +49,16 @@ function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): Re
       case "textStyle": {
         const style: CSSProperties = {};
         const { fontFamily, fontSize, color } = m.attrs;
-        if (fontFamily && FONT_SAFE.test(fontFamily)) style.fontFamily = fontFamily;
-        if (fontSize && /^[\d.]+(px|em|rem|%)$/.test(fontSize)) style.fontSize = fontSize;
-        if (color && CSS_SAFE.test(color)) style.color = color;
+        const css = fontCss(fontFamily);
+        if (css) style.fontFamily = css;
+        if (fontSize && isValidFontSize(fontSize)) style.fontSize = fontSize;
+        if (color && COLOR_RE.test(color)) style.color = color;
         node = Object.keys(style).length ? <span key={key} style={style}>{node}</span> : node;
         break;
       }
       case "highlight": {
         const c = m.attrs.color;
-        node = <mark key={key} style={c && CSS_SAFE.test(c) ? { backgroundColor: c } : undefined}>{node}</mark>;
+        node = <mark key={key} style={c && COLOR_RE.test(c) ? { backgroundColor: c, color: "inherit" } : undefined}>{node}</mark>;
         break;
       }
     }
@@ -59,20 +66,59 @@ function applyMarks(text: ReactNode, marks: Mark[] | undefined, key: string): Re
   return node;
 }
 
-function figureStyle(a: Record<string, unknown>): { className: string; style: CSSProperties } {
-  const unit = a.widthUnit === "px" ? "px" : "%";
-  const style: CSSProperties = {};
-  if (typeof a.width === "number") style.width = `${a.width}${unit}`;
-  const cls = ["doc-media", `doc-media--${a.align ?? "center"}`];
-  if (a.wrap) cls.push("doc-media--wrap");
-  if (a.layout === "inline") cls.push("doc-media--inline");
-  return { className: cls.join(" "), style };
+const COLUMN_PX = 720; // nominal article column, only used to size the `sizes` hint
+const asTracks = (v: unknown) => (Array.isArray(v) ? (v as Array<{ mediaId: string; label: string; srclang: string; kind: string }>) : []);
+
+function mediaFrame(a: Record<string, unknown>, info: RenderMediaInfo | undefined, inline: boolean) {
+  const style = mediaCssVars(a as never, info?.width) as CSSProperties;
+  return { className: mediaClassNames({ ...a, layout: inline ? "inline" : "block" } as never), style };
+}
+
+function renderImage(a: Record<string, unknown>, key: string, o: RenderOptions, inline: boolean): ReactNode {
+  if (typeof a.mediaId !== "string") return null;
+  const url = o.mediaUrl ?? defaultUrl;
+  const info = o.media?.get(a.mediaId);
+  const { className, style } = mediaFrame(a, info, inline);
+  const { src, srcset } = pickSrcset(a.mediaId, info?.variants ?? undefined, info?.width, url);
+  const w = typeof a.width === "number" ? a.width : null;
+  const sizes = srcset
+    ? `(max-width: 640px) 100vw, ${w == null ? `${COLUMN_PX}px` : a.widthUnit === "px" ? `${round(w)}px` : `${round((COLUMN_PX * Math.min(w, 100)) / 100)}px`}`
+    : undefined;
+  // eslint-disable-next-line @next/next/no-img-element
+  const img = <img src={src} srcSet={srcset} sizes={sizes} alt={typeof a.alt === "string" ? a.alt : ""} width={info?.width ?? undefined} height={info?.height ?? undefined} loading="lazy" decoding="async" />;
+  const caption = !inline && typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null;
+  return inline ? (
+    <span key={key} className={className} style={style}>{img}</span>
+  ) : (
+    <figure key={key} className={className} style={style}>{img}{caption}</figure>
+  );
+}
+
+function renderVideo(a: Record<string, unknown>, key: string, o: RenderOptions, inline: boolean): ReactNode {
+  if (typeof a.mediaId !== "string") return null;
+  const url = o.mediaUrl ?? defaultUrl;
+  const info = o.media?.get(a.mediaId);
+  const { className, style } = mediaFrame(a, info, inline);
+  // Never autoplay, never muted-autoplay: controls always, metadata only.
+  const video = (
+    <video controls preload="metadata" playsInline poster={typeof a.posterId === "string" ? url(a.posterId) : undefined} width={info?.width ?? undefined} height={info?.height ?? undefined}>
+      <source src={url(a.mediaId)} type={info?.mime ?? undefined} />
+      {asTracks(a.tracks).map((t, i) => (
+        <track key={i} src={url(t.mediaId)} label={t.label} srcLang={t.srclang} kind={t.kind} />
+      ))}
+    </video>
+  );
+  const caption = !inline && typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null;
+  return inline ? (
+    <span key={key} className={className} style={style}>{video}</span>
+  ) : (
+    <figure key={key} className={className} style={style}>{video}{caption}</figure>
+  );
 }
 
 function renderNode(n: DocNode, key: string, o: RenderOptions): ReactNode {
   const a = n.attrs as Record<string, unknown> | undefined;
   const kids = (): ReactNode[] => (n.content ?? []).map((c, i) => renderNode(c, `${key}.${i}`, o));
-  const url = o.mediaUrl ?? defaultUrl;
   switch (n.type) {
     case "text": return applyMarks(n.text, n.marks, key);
     case "hardBreak": return <br key={key} />;
@@ -91,45 +137,10 @@ function renderNode(n: DocNode, key: string, o: RenderOptions): ReactNode {
     case "tableRow": return <tr key={key}>{kids()}</tr>;
     case "tableCell": return <td key={key} colSpan={Number(a?.colspan) > 1 ? Number(a?.colspan) : undefined} rowSpan={Number(a?.rowspan) > 1 ? Number(a?.rowspan) : undefined}>{kids()}</td>;
     case "tableHeader": return <th key={key} scope="col">{kids()}</th>;
-    case "image": {
-      if (!a || typeof a.mediaId !== "string") return null;
-      const info = o.media?.get(a.mediaId);
-      const { className, style } = figureStyle(a);
-      const img = (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={url(a.mediaId)}
-          alt={typeof a.alt === "string" ? a.alt : ""}
-          width={info?.width ?? undefined}
-          height={info?.height ?? undefined}
-          loading="lazy"
-          decoding="async"
-          style={{ objectFit: a.fit === "contain" ? "contain" : "cover", ...(typeof a.height === "number" && a.aspectLocked === false ? { height: a.height } : {}) }}
-        />
-      );
-      return (
-        <figure key={key} className={className} style={style}>
-          {img}
-          {typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null}
-        </figure>
-      );
-    }
-    case "video": {
-      if (!a || typeof a.mediaId !== "string") return null;
-      const { className, style } = figureStyle(a);
-      const tracks = Array.isArray(a.tracks) ? (a.tracks as Array<{ mediaId: string; label: string; srclang: string; kind: string }>) : [];
-      return (
-        <figure key={key} className={className} style={style}>
-          <video controls preload="metadata" playsInline poster={typeof a.posterId === "string" ? url(a.posterId) : undefined} style={{ objectFit: a.fit === "contain" ? "contain" : "cover" }}>
-            <source src={url(a.mediaId)} />
-            {tracks.map((t, i) => (
-              <track key={i} src={url(t.mediaId)} label={t.label} srcLang={t.srclang} kind={t.kind} />
-            ))}
-          </video>
-          {typeof a.caption === "string" && a.caption ? <figcaption>{a.caption}</figcaption> : null}
-        </figure>
-      );
-    }
+    case "image": return a ? renderImage(a, key, o, false) : null;
+    case "inlineImage": return a ? renderImage(a, key, o, true) : null;
+    case "video": return a ? renderVideo(a, key, o, false) : null;
+    case "inlineVideo": return a ? renderVideo(a, key, o, true) : null;
     default: return null;
   }
 }

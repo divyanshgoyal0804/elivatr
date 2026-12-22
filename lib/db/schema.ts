@@ -84,12 +84,20 @@ export const media = pgTable("media", {
   width: integer("width"),
   height: integer("height"),
   duration: doublePrecision("duration"),
-  status: text("status", { enum: ["pending", "ready", "failed"] }).notNull().default("pending"),
+  status: text("status", { enum: ["pending", "processing", "ready", "failed"] }).notNull().default("pending"),
   ownerPostId: uuid("owner_post_id"),
   /** Idempotency key for imported assets (e.g. original asset id / source URL). */
   sourceRef: text("source_ref").unique(),
   variants: jsonb("variants").$type<Record<string, unknown>>().notNull().default(sql`'{}'::jsonb`),
   createdBy: text("created_by"),
+  /** Original (sanitised) file name, for display. */
+  filename: text("filename"),
+  /** Multipart upload id while a large upload is in flight. Not a URL; safe to persist. */
+  uploadId: text("upload_id"),
+  /** Machine-readable failure code when status = 'failed'. */
+  error: text("error"),
+  /** When the current finalisation claim started; a claim older than 3 minutes is considered abandoned and may be reclaimed. */
+  processingAt: timestamp("processing_at", { withTimezone: true }),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
@@ -122,6 +130,12 @@ export const posts = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
     trashedAt: timestamp("trashed_at", { withTimezone: true }),
+    /** Slug the author wants once the (already published) post is next updated; `slug` stays the live URL until then. */
+    draftSlug: text("draft_slug").unique(),
+    /** Publish date chosen in the editor; copied to publishedAt when the post is published/updated. */
+    draftPublishedAt: timestamp("draft_published_at", { withTimezone: true }),
+    /** draftRevision at the moment the live revision was published (null = never published or imported). */
+    publishedDraftRevision: integer("published_draft_revision"),
   },
   (t) => [index("posts_status_published_idx").on(t.status, t.publishedAt)],
 );
@@ -167,6 +181,23 @@ export const postRevisions = pgTable(
   },
   (t) => [index("post_revisions_post_idx").on(t.postId, t.createdAt), uniqueIndex("post_revisions_id_post_idx").on(t.id, t.postId)],
 );
+
+/** Exact media references of each revision (maintained at publish time; backfilled by migration 0002). */
+export const postRevisionMedia = pgTable(
+  "post_revision_media",
+  {
+    revisionId: uuid("revision_id").notNull().references(() => postRevisions.id, { onDelete: "cascade" }),
+    mediaId: uuid("media_id").notNull().references(() => media.id, { onDelete: "cascade" }),
+  },
+  (t) => [primaryKey({ columns: [t.revisionId, t.mediaId] }), index("post_revision_media_media_idx").on(t.mediaId)],
+);
+
+/** Permanent redirects created when the slug of a published post changes (consulted by the [slug] route → 308). */
+export const redirects = pgTable("redirects", {
+  fromSlug: text("from_slug").primaryKey(),
+  toSlug: text("to_slug").notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
 
 export type Post = typeof posts.$inferSelect;
 export type Media = typeof media.$inferSelect;

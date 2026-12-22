@@ -21,7 +21,7 @@ describe("parseEnv", () => {
     expect(env.S3_REGION).toBe("us-east-1");
     expect(env.SMTP_PORT).toBe(1025);
     expect(env.S3_FORCE_PATH_STYLE).toBe(true);
-    expect(env.UPLOAD_MAX_IMAGE_MB).toBe(25);
+    expect(env.UPLOAD_MAX_IMAGE_MB).toBe(20);
   });
   it("rejects missing required values", () => {
     expect(() => parseEnv({ ...base, DATABASE_URL: undefined })).toThrow();
