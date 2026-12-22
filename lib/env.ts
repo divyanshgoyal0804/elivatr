@@ -24,7 +24,7 @@ export const envSchema = z.object({
   CONTACT_TO: z.string().email(),
   CONTACT_FROM: z.string().email(),
   SITE_URL: z.string().url(),
-  UPLOAD_MAX_IMAGE_MB: z.coerce.number().positive().default(25),
+  UPLOAD_MAX_IMAGE_MB: z.coerce.number().positive().default(20),
   UPLOAD_MAX_VIDEO_MB: z.coerce.number().positive().default(500),
 });
 

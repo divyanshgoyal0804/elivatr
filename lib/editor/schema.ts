@@ -20,7 +20,8 @@ export type BlockAttrs = z.infer<typeof blockAttrsSchema>;
 const safeHref = z
   .string()
   .max(2048)
-  .refine((h) => /^(https?:\/\/|mailto:|tel:|\/|#)/i.test(h.trim()), "link href must be http(s), mailto, tel, or a relative path");
+  .transform((h) => h.trim())
+  .refine((h) => /^(https?:\/\/|mailto:|tel:|\/(?![\/\\])|#)/i.test(h), "link href must be http(s), mailto, tel, or a relative path (protocol-relative // links are not allowed)");
 
 export const markSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("bold") }),

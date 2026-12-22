@@ -90,6 +90,12 @@ export const media = pgTable("media", {
   sourceRef: text("source_ref").unique(),
   variants: jsonb("variants").$type<Record<string, unknown>>().notNull().default(sql`'{}'::jsonb`),
   createdBy: text("created_by"),
+  /** Original (sanitised) file name, for display. */
+  filename: text("filename"),
+  /** Multipart upload id while a large upload is in flight. Not a URL; safe to persist. */
+  uploadId: text("upload_id"),
+  /** Machine-readable failure code when status = 'failed'. */
+  error: text("error"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
@@ -166,6 +172,16 @@ export const postRevisions = pgTable(
     createdBy: text("created_by"),
   },
   (t) => [index("post_revisions_post_idx").on(t.postId, t.createdAt), uniqueIndex("post_revisions_id_post_idx").on(t.id, t.postId)],
+);
+
+/** Exact media references of each revision (maintained at publish time; backfilled by migration 0002). */
+export const postRevisionMedia = pgTable(
+  "post_revision_media",
+  {
+    revisionId: uuid("revision_id").notNull().references(() => postRevisions.id, { onDelete: "cascade" }),
+    mediaId: uuid("media_id").notNull().references(() => media.id, { onDelete: "cascade" }),
+  },
+  (t) => [primaryKey({ columns: [t.revisionId, t.mediaId] }), index("post_revision_media_media_idx").on(t.mediaId)],
 );
 
 export type Post = typeof posts.$inferSelect;

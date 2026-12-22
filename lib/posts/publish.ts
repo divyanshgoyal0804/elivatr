@@ -1,8 +1,8 @@
 import "server-only";
 import { eq } from "drizzle-orm";
 import { getDb } from "@/lib/db/client";
-import { authors, categories, postRevisions, postTags, posts, tags, type RevisionMeta } from "@/lib/db/schema";
-import { parseDoc } from "@/lib/editor/schema";
+import { authors, categories, postRevisionMedia, postRevisions, postTags, posts, tags, type RevisionMeta } from "@/lib/db/schema";
+import { collectMediaIds, parseDoc } from "@/lib/editor/schema";
 
 type Db = ReturnType<typeof getDb>;
 
@@ -30,6 +30,17 @@ export async function buildMeta(db: Db, postId: string, modifiedAt: Date | null)
   };
 }
 
+/** Exact (structural) list of media a revision references: cover/og + image/video nodes, posters, tracks. */
+export function revisionMediaIds(doc: Parameters<typeof collectMediaIds>[0], meta: Pick<RevisionMeta, "coverMediaId" | "ogImageMediaId">): string[] {
+  return [...new Set([...collectMediaIds(doc), meta.coverMediaId, meta.ogImageMediaId].filter((x): x is string => !!x))];
+}
+
+/** Write the post_revision_media join rows for a revision (call for every revision kind that should keep media alive). */
+export async function recordRevisionMedia(db: Db, revisionId: string, doc: Parameters<typeof collectMediaIds>[0], meta: Pick<RevisionMeta, "coverMediaId" | "ogImageMediaId">): Promise<void> {
+  const ids = revisionMediaIds(doc, meta);
+  if (ids.length) await db.insert(postRevisionMedia).values(ids.map((mediaId) => ({ revisionId, mediaId }))).onConflictDoNothing();
+}
+
 /**
  * Snapshot the current draft into an immutable publish revision and make it the public version.
  * `publishedAt` is kept if already set (or taken from opts); callers handle cache revalidation.
@@ -47,6 +58,7 @@ export async function publishPost(postId: string, opts: { createdBy?: string | n
       .insert(postRevisions)
       .values({ postId, doc, docVersion: p.docVersion, meta, kind: "publish", createdBy: opts.createdBy ?? null })
       .returning({ id: postRevisions.id });
+    await recordRevisionMedia(tx as unknown as Db, rev!.id, doc, meta);
     await tx
       .update(posts)
       .set({ status: "published", publishedRevisionId: rev!.id, trashedAt: null, updatedAt: new Date() })
