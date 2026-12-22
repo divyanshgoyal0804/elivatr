@@ -216,8 +216,18 @@ const HomeSchema = z.object({
     button: z.object({ label: Text, href: z.string() }),
   }),
   blogHeading: Text,
+  blogCard: z.array(z.object({ role: z.string(), text: z.string().optional() }).passthrough()),
 });
 export type HomeContent = z.infer<typeof HomeSchema>;
+
+/** Live blog-card rules derived from home.json: "Read More" label and excerpt length (live cuts at 19 words, no ellipsis). */
+export function getBlogCardRules(): { readMore: string; excerptWords: number } {
+  const card = getHome().blogCard;
+  const readMore = card.find((c) => c.role === "meta" && c.text === "Read More")?.text ?? "Read More";
+  const excerpt = card.find((c) => c.role === "excerpt")?.text ?? "";
+  const words = excerpt.trim().split(/\s+/).filter(Boolean).length;
+  return { readMore, excerptWords: words || 19 };
+}
 
 export function getHome(): HomeContent {
   return HomeSchema.parse(readJson("home.json"));

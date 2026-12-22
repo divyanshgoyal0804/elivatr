@@ -4,9 +4,22 @@ import { getLatestPosts } from "@/lib/posts/public";
 
 const fmt = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
+function truncateWords(text: string, n: number) {
+  const w = text.trim().split(/\s+/);
+  return w.length > n ? w.slice(0, n).join(" ") : text.trim();
+}
+
 /** Renders nothing when there are no published posts (never fakes posts). */
-export async function LatestPosts({ heading }: { heading: string }) {
-  const posts = await getLatestPosts(3);
+export async function LatestPosts({
+  heading,
+  readMore,
+  excerptWords,
+}: {
+  heading: string;
+  readMore: string;
+  excerptWords: number;
+}) {
+  const posts = await getLatestPosts(1); // live shows a single latest card
   if (posts.length === 0) return null;
   return (
     <section className="blog container-site" aria-labelledby="blog-h">
@@ -16,7 +29,7 @@ export async function LatestPosts({ heading }: { heading: string }) {
       </h2>
       <ul className="blog__grid grid-site">
         {posts.map((p, i) => (
-          <li key={p.slug} className={`blog-card col-span-4 md:col-span-4 ${i === 0 ? "md:col-span-6" : ""}`}>
+          <li key={p.slug} className={`blog-card col-span-4 md:col-span-4 ${i === 0 ? "md:col-span-8" : ""}`}>
             <Link href={`/${p.slug}/`} className="blog-card__link">
               {p.coverMediaId ? (
                 <span className="blog-card__img">
@@ -28,8 +41,8 @@ export async function LatestPosts({ heading }: { heading: string }) {
                 {p.category ? <span>{p.category.name}</span> : null}
               </span>
               <h3 className="text-heading">{p.title}</h3>
-              <p>{p.excerpt}</p>
-              <span className="blog-card__more">Read More</span>
+              <p>{truncateWords(p.excerpt, excerptWords)}</p>
+              <span className="blog-card__more">{readMore}</span>
             </Link>
           </li>
         ))}

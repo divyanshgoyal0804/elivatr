@@ -36,20 +36,23 @@ export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] })
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference) and (min-height: 560px)", () => {
         gsap.utils.toArray<HTMLElement>(".work-t").forEach((t) => {
-          const crop = t.querySelector(".work-t__crop");
-          const img = t.querySelector("img");
-          if (!crop || !img) return;
-          gsap.from(crop, {
+          const reveal = t.querySelector(".work-t__reveal");
+          const par = t.querySelector(".work-t__par");
+          if (!reveal || !par) return;
+          // Reveal on its own wrapper; inline styles are cleared afterwards.
+          gsap.from(reveal, {
             clipPath: "inset(0% 0% 100% 0%)",
             duration: 1.1,
             ease: "power3.out",
+            clearProps: "clipPath",
             scrollTrigger: { trigger: t, start: "top 85%", once: true },
           });
+          // Parallax on a separate, oversized wrapper (never on the hovered crop/img).
           gsap.fromTo(
-            img,
-            { yPercent: -7 },
+            par,
+            { yPercent: -6 },
             {
-              yPercent: 7,
+              yPercent: 6,
               ease: "none",
               scrollTrigger: { trigger: t, start: "top bottom", end: "bottom top", scrub: true },
             },
@@ -73,15 +76,19 @@ export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] })
           return (
             <li key={t.path + i} className={`work-t col-span-4 ${l.col} ${l.shape} ${l.push ?? ""}`}>
               <Link href={t.href} className="work-t__link">
-                <span className="work-t__crop">
-                  <Image
-                    src={t.path}
-                    alt={t.alt}
-                    width={t.width}
-                    height={t.height}
-                    sizes="(min-width: 768px) 70vw, 100vw"
-                    className="work-t__img"
-                  />
+                <span className="work-t__reveal">
+                  <span className="work-t__crop">
+                    <span className="work-t__par">
+                      <Image
+                        src={t.path}
+                        alt={t.title ? "" : t.alt}
+                        width={t.width}
+                        height={t.height}
+                        sizes="(min-width: 768px) 70vw, 100vw"
+                        className="work-t__img"
+                      />
+                    </span>
+                  </span>
                 </span>
                 {t.title ? <span className="visually-hidden">{t.title}</span> : null}
               </Link>

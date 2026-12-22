@@ -7,10 +7,10 @@ import { Work } from "@/components/home/Work";
 import { Testimonials } from "@/components/home/Testimonials";
 import { LatestPosts } from "@/components/home/LatestPosts";
 import { ContactCta } from "@/components/home/ContactCta";
-import { getHome, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
+import { getBlogCardRules, getHome, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 import "@/components/home/home.css";
 
-export const revalidate = 300;
+export const revalidate = 60;
 
 export default function Home() {
   const home = getHome();
@@ -70,7 +70,7 @@ export default function Home() {
               image: { path: x.image.path, width: x.image.width, height: x.image.height, alt: x.image.text },
             }))}
           />
-          <LatestPosts heading={home.blogHeading.text} />
+          <LatestPosts heading={home.blogHeading.text} {...getBlogCardRules()} />
         </div>
         <ContactCta
           heading={home.contactCta.heading.text}

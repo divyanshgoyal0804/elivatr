@@ -16,7 +16,7 @@
 }
 .hero__stage { margin-top: clamp(2rem, 5vw, 5rem); }
 .hero__frame { position: relative; height: min(80svh, 54vw); min-height: 18rem; background: var(--ink); overflow: hidden; }
-@media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
+@media (prefers-reduced-motion: no-preference) and (min-height: 560px) and (scripting: enabled) {
   .hero__frame { clip-path: inset(0% 22% 0% 22%); }
   @media (max-width: 767px) { .hero__frame { clip-path: inset(0% 12% 0% 12%); } }
 }
@@ -34,7 +34,6 @@
 .studio__label { margin: 0; font-weight: 600; }
 .si-text { margin: 0; max-width: none; font-weight: 600; text-wrap: balance; }
 .studio__cta { margin-top: clamp(1rem, 2vw, 2rem); }
-.si-w { --in: 0; --out: 0; }
 .si-w {
   background-image: linear-gradient(90deg,
     transparent calc(var(--out) * 100%), var(--lime) calc(var(--out) * 100%),
@@ -43,8 +42,12 @@
   background-position: 0 72%;
   background-repeat: no-repeat;
 }
-@media (prefers-reduced-motion: reduce) {
-  .si-b { --in: 1; }
+/* Static default (reduced motion, short viewports, no JS): the lime band rests behind both phrases.
+   GSAP (motion mode) overrides --in/--out inline. */
+.si-a, .si-b { --in: 1; --out: 0; }
+
+@media (prefers-reduced-motion: no-preference) and (min-height: 560px) and (scripting: enabled) {
+  .si-a, .si-b { --in: 0; --out: 0; }
 }
 
 /* ================= CLIENTS ================= */
@@ -81,10 +84,12 @@
 .work__h { margin: 0; padding-block: 1.25rem clamp(2.5rem, 6vw, 6rem); }
 .work__grid { list-style: none; margin: 0; padding: 0; row-gap: clamp(2.5rem, 7vw, 8rem); }
 .work-t__link { display: block; position: relative; }
-.work-t__crop { display: block; overflow: hidden; aspect-ratio: 3 / 2; clip-path: inset(0 0 0 0); transition: clip-path .7s cubic-bezier(.2,.8,.2,1); }
+.work-t__reveal { display: block; }
+.work-t__crop { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; clip-path: inset(0 0 0 0); transition: clip-path .7s cubic-bezier(.2,.8,.2,1); }
 .work-t--wide .work-t__crop { aspect-ratio: 21 / 9; }
 .work-t--port .work-t__crop { aspect-ratio: 4 / 5; }
-.work-t__img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.001); transition: transform .9s cubic-bezier(.2,.8,.2,1); will-change: transform; }
+.work-t__par { position: absolute; inset: -7% 0; display: block; will-change: transform; }
+.work-t__img { width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform .9s cubic-bezier(.2,.8,.2,1); }
 .work-t__link:hover .work-t__crop, .work-t__link:focus-visible .work-t__crop { clip-path: inset(3.5% 3.5% 3.5% 3.5%); }
 .work-t__link:hover .work-t__img, .work-t__link:focus-visible .work-t__img { transform: scale(1.09); }
 .work-t__link:focus-visible { outline-offset: 6px; }
@@ -100,9 +105,9 @@
 .tm { padding-block: 0 var(--spacing-section); }
 .tm .grid-site { padding-top: 1.25rem; row-gap: 2rem; }
 .tm__h { margin: 0; font-weight: 600; }
-.tm__stage { display: grid; }
-.tm-slide { grid-area: 1 / 1; margin: 0; visibility: hidden; display: flex; flex-direction: column; justify-content: flex-start; gap: 2.5rem; }
-.tm-slide[data-active="true"] { visibility: visible; }
+.tm__stage { position: relative; overflow: hidden; }
+.tm-slide { margin: 0; visibility: hidden; position: absolute; inset: 0 0 auto 0; display: flex; flex-direction: column; justify-content: flex-start; gap: 2.5rem; }
+.tm-slide[data-active="true"] { visibility: visible; position: relative; }
 .tm-slide__q { margin: 0; }
 .tm-slide__q p { max-width: 38ch; font-weight: 500; }
 .tm-slide__who { display: flex; align-items: center; gap: 1rem; }
@@ -138,6 +143,6 @@
 .cta__btn { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.75rem; background: var(--lime); color: var(--ink); font-weight: 700; transition: background-color .2s; }
 .cta__btn:hover { background: var(--paper); }
 .cta__btn:focus-visible { outline-color: var(--paper); box-shadow: 0 0 0 5px var(--ink); }
-@media (min-width: 900px) and (min-height: 640px) {
+@media (min-width: 900px) and (min-height: 640px) and (scripting: enabled) {
   .cta { position: sticky; bottom: 0; }
 }

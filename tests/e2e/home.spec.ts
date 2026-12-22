@@ -7,16 +7,18 @@ type Leaf = { text: string; kind: "text" | "img" };
 function leaves(): Leaf[] {
   const home = JSON.parse(readFileSync("content/site/home.json", "utf8"));
   const out: Leaf[] = [];
-  const skip = new Set(["seo", "sections", "blogCard", "blogHeading", "servicesHeading"]);
-  const walk = (o: unknown) => {
-    if (Array.isArray(o)) return o.forEach(walk);
+  const skip = new Set(["seo", "sections", "servicesHeading"]);
+  const walk = (o: unknown, key = "") => {
+    // Work tile alts / testimonial avatar alts are carried by adjacent title / name text instead.
+    if (key === "tiles" || key === "image" || key === "blogCard") return;
+    if (Array.isArray(o)) return o.forEach((x) => walk(x, key));
     if (o && typeof o === "object") {
       const r = o as Record<string, unknown>;
       if (typeof r.text === "string" && r.text.trim()) out.push({ text: r.text, kind: typeof r.path === "string" ? "img" : "text" });
-      for (const v of Object.values(r)) walk(v);
+      for (const [k, v] of Object.entries(r)) walk(v, k);
     }
   };
-  for (const [k, v] of Object.entries(home)) if (!skip.has(k)) walk(v);
+  for (const [k, v] of Object.entries(home)) if (!skip.has(k)) walk(v, k);
   return out;
 }
 
@@ -99,3 +101,84 @@ for (const w of [360, 390, 768, 1024, 1366, 1920]) {
     }
   });
 }
+
+test("blog: one card, live excerpt rule, Read More from data", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator(".blog-card")).toHaveCount(1);
+  await expect(page.locator(".blog-card__more")).toHaveText("Read More");
+  const words = (await page.locator(".blog-card p").innerText()).trim().split(/\s+/).length;
+  expect(words).toBeLessThanOrEqual(19);
+});
+
+test("work tiles: hover and focus change the computed crop after reveal", async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await page.goto("/");
+  const tile = page.locator(".work-t").nth(1);
+  await tile.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(1800);
+  const crop = tile.locator(".work-t__crop");
+  const img = tile.locator(".work-t__img");
+  const clip = () => crop.evaluate((e) => getComputedStyle(e).clipPath);
+  const tf = () => img.evaluate((e) => getComputedStyle(e).transform);
+  const restClip = await clip();
+  const restTf = await tf();
+  await tile.locator("a").hover();
+  await page.waitForTimeout(1200);
+  expect(await clip()).not.toBe(restClip);
+  expect(await tf()).not.toBe(restTf);
+  await page.mouse.move(5, 5);
+  await page.waitForTimeout(1200);
+  expect(await clip()).toBe(restClip);
+  await page.keyboard.press("Tab"); // ensure keyboard modality
+  await tile.locator("a").focus();
+  await page.keyboard.press("Shift+Tab");
+  await page.keyboard.press("Tab");
+  await page.waitForTimeout(1200);
+  expect(await clip()).not.toBe(restClip);
+});
+
+test("CTA reached by Tab is visible, not hidden behind the cover", async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await page.goto("/");
+  await page.locator(".tm").scrollIntoViewIfNeeded();
+  await page.getByRole("button", { name: "Next testimonial" }).focus();
+  const cta = page.getByRole("link", { name: "Schedule a Call" }).last();
+  for (let i = 0; i < 6; i++) {
+    await page.keyboard.press("Tab");
+    if (await cta.evaluate((e) => e === document.activeElement)) break;
+  }
+  await expect(cta).toBeFocused();
+  await page.waitForTimeout(300);
+  const ok = await cta.evaluate((e) => {
+    const r = e.getBoundingClientRect();
+    const hit = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+    return r.y >= 0 && r.bottom <= innerHeight && !!hit && (hit === e || e.contains(hit));
+  });
+  expect(ok).toBe(true);
+});
+
+for (const [w, h] of [[1366, 768], [390, 844]] as const) {
+  test(`testimonials: no void between attribution and controls at ${w}`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto("/");
+    await page.locator(".tm").scrollIntoViewIfNeeded();
+    for (let i = 0; i < 3; i++) {
+      const gap = await page.evaluate(() => {
+        const who = document.querySelector(".tm-slide[data-active=true] .tm-slide__who")!.getBoundingClientRect();
+        const ctrl = document.querySelector(".tm__ctrl")!.getBoundingClientRect();
+        return ctrl.top - who.bottom;
+      });
+      expect(gap).toBeLessThan(110);
+      await page.getByRole("button", { name: "Next testimonial" }).click();
+      await page.waitForTimeout(1000);
+    }
+  });
+}
+
+test("no JS: hero frame is not clipped", async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  expect(await page.locator(".hero__frame").evaluate((e) => getComputedStyle(e).clipPath)).toBe("none");
+  await ctx.close();
+});

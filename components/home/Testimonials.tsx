@@ -20,12 +20,15 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
   const stage = useRef<HTMLDivElement>(null);
   const bar = useRef<HTMLSpanElement>(null);
   const [active, setActive] = useState(0);
+  const [announce, setAnnounce] = useState("");
   const busy = useRef(false);
   const { contextSafe } = useGSAP({ scope: root });
 
   const go = contextSafe((dir: 1 | -1) => {
     if (busy.current) return;
     const next = (active + dir + items.length) % items.length;
+    const n = items[next];
+    if (n) setAnnounce(`${n.quote} ${n.name}, ${n.title}`);
     const slides = stage.current?.querySelectorAll<HTMLElement>(".tm-slide");
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!slides || reduce) {
@@ -40,14 +43,18 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
       setActive(next);
       return;
     }
+    const st = stage.current;
+    const fromH = st ? st.offsetHeight : 0;
     gsap.set(inn, { visibility: "visible", opacity: 1, clipPath: "inset(100% 0 0 0)", y: 28 * dir });
+    const toH = inn.offsetHeight;
+    if (st) gsap.fromTo(st, { height: fromH }, { height: toH, duration: 0.5, ease: "power3.inOut" });
     const tl = gsap.timeline({
       defaults: { ease: "power3.inOut" },
       onComplete: () => {
         setActive(next);
         requestAnimationFrame(() =>
           requestAnimationFrame(() => {
-            gsap.set([out, inn], { clearProps: "all" });
+            gsap.set([out, inn, stage.current], { clearProps: "all" });
             busy.current = false;
           }),
         );
@@ -66,14 +73,14 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
           {heading}
         </h2>
         <div className="col-span-4 md:col-span-9">
-          <div ref={stage} className="tm__stage" aria-live="polite" aria-atomic="true">
+          <div ref={stage} className="tm__stage">
             {items.map((it, i) => (
               <figure key={it.name + i} className="tm-slide" data-active={i === active} aria-hidden={i === active ? undefined : true}>
                 <blockquote className="tm-slide__q text-heading">
                   <p>{it.quote}</p>
                 </blockquote>
                 <figcaption className="tm-slide__who">
-                  <Image src={it.image.path} alt={it.image.alt} width={it.image.width} height={it.image.height} sizes="72px" />
+                  <Image src={it.image.path} alt="" width={it.image.width} height={it.image.height} sizes="72px" />
                   <span>
                     <span className="tm-slide__name" style={it.nameTransform ? { textTransform: it.nameTransform as "uppercase" } : undefined}>
                       {it.name}
@@ -83,6 +90,9 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
                 </figcaption>
               </figure>
             ))}
+          </div>
+          <div className="visually-hidden" role="status" aria-live="polite" aria-atomic="true">
+            {announce}
           </div>
           <div className="tm__ctrl">
             <span className="tm__track" aria-hidden="true">
@@ -98,7 +108,7 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
         </div>
       </div>
       <noscript>
-        <style>{`.tm__stage{display:block!important}.tm-slide{visibility:visible!important;opacity:1!important;margin-bottom:2.5rem}.tm__ctrl{display:none!important}`}</style>
+        <style>{`.tm__stage{display:block!important}.tm-slide{position:relative!important;visibility:visible!important;opacity:1!important;margin-bottom:2.5rem}.tm__ctrl{display:none!important}`}</style>
       </noscript>
     </section>
   );
