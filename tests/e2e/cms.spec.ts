@@ -62,7 +62,7 @@ test.describe("sitemap and robots", () => {
     expect(sm).toContain("/blog/");
     expect(sm).toContain("/category/social-media-marketing/");
     expect(sm).toContain("/author/thegauravpy/");
-    expect(sm).not.toContain("/terms-of-service/");
+    expect(sm).toContain("/terms-of-service/"); // the live sitemap listed it (Task 7 ruling: include, keep unlinked)
     expect(sm).not.toContain("/admin");
   });
 
