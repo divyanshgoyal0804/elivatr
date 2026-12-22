@@ -174,7 +174,7 @@ test.describe("phone 390x844", () => {
 test.describe("no javascript", () => {
   test.use({ viewport: { width: 1440, height: 900 }, javaScriptEnabled: false });
   test("all content readable", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/", { waitUntil: "domcontentloaded" }); // no-JS eagerly loads every image; don't gate on the load event
     await expectContentMatchesData(page);
     for (let i = 0; i < PANELS.length; i++) {
       const r = await page.locator(".svc-panel").nth(i).boundingBox();

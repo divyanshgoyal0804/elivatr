@@ -37,7 +37,10 @@ async function assertAllCopy(page: Page, j: Json) {
   const body = norm(await page.locator("main").evaluate((m) => (m as HTMLElement).textContent ?? ""));
   const alts = (await page.locator("main img").evaluateAll((els) => els.map((e) => (e as HTMLImageElement).alt))).map(norm);
   const inputs = (await page.locator("main [placeholder]").evaluateAll((els) => els.map((e) => (e as HTMLInputElement).placeholder))).map(norm);
-  const missing = leaves(j).filter((l) => (l.kind === "img" ? !alts.includes(norm(l.text)) : !body.includes(norm(l.text)) && !inputs.includes(norm(l.text))));
+  // Testimonial avatars are deliberately alt="" (decorative): the person's name is rendered as adjacent text in the
+  // DOM (all slides stay in the DOM, inactive ones only visually hidden), so the name must be present in textContent.
+  const decorativeNamed = j.path === "/about/";
+  const missing = leaves(j).filter((l) => (l.kind === "img" ? !alts.includes(norm(l.text)) && !(decorativeNamed && body.includes(norm(l.text))) : !body.includes(norm(l.text)) && !inputs.includes(norm(l.text))));
   expect(missing.map((m) => m.text)).toEqual([]);
 }
 
@@ -174,10 +177,11 @@ test("not-found: icon link home with an accessible name, status 404", async ({ p
 });
 
 test("no horizontal overflow at 390 and 1366 on every page", async ({ page }) => {
+  test.setTimeout(120_000); // walks every page twice; cold image-optimizer hits make 30s too tight
   for (const w of [390, 1366]) {
     await page.setViewportSize({ width: w, height: 800 });
     for (const { j } of pages) {
-      await page.goto(j.path!);
+      await page.goto(j.path!, { waitUntil: "domcontentloaded" }); // layout check; image/map load stalls shouldn't gate it
       const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       expect(over, `${j.path} @${w}`).toBeLessThanOrEqual(1);
     }

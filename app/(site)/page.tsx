@@ -10,7 +10,7 @@ import { ContactCta } from "@/components/home/ContactCta";
 import { getBlogCardRules, getHome, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 import "@/components/home/home.css";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic"; // blog data is read per request (tagged unstable_cache)
 
 export default function Home() {
   const home = getHome();

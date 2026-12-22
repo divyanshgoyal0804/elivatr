@@ -36,11 +36,14 @@ test("renders every home.json text item", async ({ page }) => {
   await assertAllCopy(page);
 });
 
+// Chrome notes unused <link rel=preload> for CSS of inner pages that next/link prefetches from the homepage; benign.
+const PREFETCH_PRELOAD = /_next\/static\/css\/.*was preloaded using link preload but not used/;
+
 test("reduced motion shows all content, no console errors", async ({ browser }) => {
   const ctx = await browser.newContext({ reducedMotion: "reduce" });
   const page = await ctx.newPage();
   const errs: string[] = [];
-  page.on("console", (m) => { if (["error", "warning"].includes(m.type())) errs.push(m.text()); });
+  page.on("console", (m) => { if (["error", "warning"].includes(m.type()) && !PREFETCH_PRELOAD.test(m.text())) errs.push(m.text()); });
   page.on("pageerror", (e) => errs.push(String(e)));
   await page.goto("/");
   await page.waitForTimeout(500);
@@ -53,7 +56,7 @@ test("reduced motion shows all content, no console errors", async ({ browser }) 
 test("no JS: copy readable, testimonials all listed", async ({ browser }) => {
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const page = await ctx.newPage();
-  await page.goto("/");
+  await page.goto("/", { waitUntil: "domcontentloaded" }); // no-JS eagerly loads every image; don't gate on the load event
   await assertAllCopy(page);
   const quotes = page.locator(".tm-slide__q");
   expect(await quotes.count()).toBe(11);
@@ -63,7 +66,7 @@ test("no JS: copy readable, testimonials all listed", async ({ browser }) => {
 
 test("motion mode: no console errors, testimonials advance, hero slides reachable", async ({ page }) => {
   const errs: string[] = [];
-  page.on("console", (m) => { if (["error", "warning"].includes(m.type())) errs.push(m.text()); });
+  page.on("console", (m) => { if (["error", "warning"].includes(m.type()) && !PREFETCH_PRELOAD.test(m.text())) errs.push(m.text()); });
   page.on("pageerror", (e) => errs.push(String(e)));
   await page.goto("/");
   await page.locator(".tm").scrollIntoViewIfNeeded();
@@ -178,7 +181,7 @@ for (const [w, h] of [[1366, 768], [390, 844]] as const) {
 test("no JS: hero frame is not clipped", async ({ browser }) => {
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const page = await ctx.newPage();
-  await page.goto("/");
+  await page.goto("/", { waitUntil: "domcontentloaded" }); // no-JS eagerly loads every image; don't gate on the load event
   expect(await page.locator(".hero__frame").evaluate((e) => getComputedStyle(e).clipPath)).toBe("none");
   await ctx.close();
 });
