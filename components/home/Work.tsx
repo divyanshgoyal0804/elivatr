@@ -1,0 +1,94 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+
+gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+export interface WorkTile {
+  path: string;
+  width: number;
+  height: number;
+  alt: string;
+  href: string;
+  title: string | null;
+}
+
+/** Asymmetric placement on the 12-col grid: [grid-column (md+), aspect, vertical offset]. */
+const LAYOUT: { col: string; shape: string; push?: string }[] = [
+  { col: "md:col-span-12", shape: "work-t--wide" },
+  { col: "md:col-span-7 md:col-start-1", shape: "work-t--land" },
+  { col: "md:col-span-4 md:col-start-9", shape: "work-t--port", push: "work-t--push" },
+  { col: "md:col-span-9 md:col-start-4", shape: "work-t--land" },
+  { col: "md:col-span-5 md:col-start-1", shape: "work-t--port" },
+  { col: "md:col-span-6 md:col-start-7", shape: "work-t--land", push: "work-t--push-lg" },
+];
+
+export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] }) {
+  const root = useRef<HTMLElement>(null);
+
+  useGSAP(
+    () => {
+      const mm = gsap.matchMedia();
+      mm.add("(prefers-reduced-motion: no-preference) and (min-height: 560px)", () => {
+        gsap.utils.toArray<HTMLElement>(".work-t").forEach((t) => {
+          const crop = t.querySelector(".work-t__crop");
+          const img = t.querySelector("img");
+          if (!crop || !img) return;
+          gsap.from(crop, {
+            clipPath: "inset(0% 0% 100% 0%)",
+            duration: 1.1,
+            ease: "power3.out",
+            scrollTrigger: { trigger: t, start: "top 85%", once: true },
+          });
+          gsap.fromTo(
+            img,
+            { yPercent: -7 },
+            {
+              yPercent: 7,
+              ease: "none",
+              scrollTrigger: { trigger: t, start: "top bottom", end: "bottom top", scrub: true },
+            },
+          );
+        });
+      });
+      return () => mm.revert();
+    },
+    { scope: root },
+  );
+
+  return (
+    <section ref={root} className="work container-site" aria-labelledby="work-h">
+      <hr className="rule" />
+      <h2 id="work-h" className="work__h text-display-lg">
+        {heading}
+      </h2>
+      <ul className="work__grid grid-site">
+        {tiles.map((t, i) => {
+          const l = LAYOUT[i % LAYOUT.length] as (typeof LAYOUT)[number];
+          return (
+            <li key={t.path + i} className={`work-t col-span-4 ${l.col} ${l.shape} ${l.push ?? ""}`}>
+              <Link href={t.href} className="work-t__link">
+                <span className="work-t__crop">
+                  <Image
+                    src={t.path}
+                    alt={t.alt}
+                    width={t.width}
+                    height={t.height}
+                    sizes="(min-width: 768px) 70vw, 100vw"
+                    className="work-t__img"
+                  />
+                </span>
+                {t.title ? <span className="visually-hidden">{t.title}</span> : null}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}

@@ -156,3 +156,57 @@ export function getServicesSequence(): ServicesSequence {
     })),
   };
 }
+
+/* ---------------- Homepage ---------------- */
+const Img = z.object({
+  text: z.string(),
+  src: z.string(),
+  path: z.string(),
+  width: z.number(),
+  height: z.number(),
+  href: z.string().optional(),
+});
+const HomeSchema = z.object({
+  hero: z.object({ heading: Text, subheading: Text, slider: z.array(Img) }),
+  core: z.object({
+    label: Text,
+    text: Text,
+    link: z.object({ label: Text, href: z.string() }),
+  }),
+  clients: z.object({ heading: Text, logos: z.array(Img) }),
+  testimonialsHeading: Text,
+  testimonials: z.array(
+    z.object({
+      quote: Text,
+      name: Text,
+      title: Text,
+      image: Img,
+    }),
+  ),
+  process: z.object({
+    heading: Text,
+    steps: z.array(z.object({ number: Text, title: Text, text: Text })),
+  }),
+  work: z.object({
+    heading: Text,
+    tiles: z.array(Img.extend({ href: z.string() })),
+  }),
+  contactCta: z.object({
+    heading: Text,
+    subheading: Text,
+    text: Text,
+    button: z.object({ label: Text, href: z.string() }),
+  }),
+  blogHeading: Text,
+});
+export type HomeContent = z.infer<typeof HomeSchema>;
+
+export function getHome(): HomeContent {
+  return HomeSchema.parse(readJson("home.json"));
+}
+
+/** Exact project title (first heading of the project detail page) for a public path, or null. */
+export function getProjectTitleByPath(href: string): string | null {
+  const page = listPages().find((p) => p.path === href);
+  return page ? getFirstHeading(page.file) : null;
+}
