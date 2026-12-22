@@ -49,7 +49,7 @@ export function CareerPage() {
         <section className="col-span-4 md:col-span-7 md:col-start-6" aria-labelledby="ck-h">
           <h2 id="ck-h" className="text-heading pg-contact__fh">{formH.text}</h2>
           <CareerForm
-            token={newFormToken()}
+            token={newFormToken("career")}
             labels={{ name: fields[0], email: fields[1], phone: fields[2], jobProfile: fields[3], resume, submit }}
           />
         </section>

@@ -145,6 +145,7 @@
 .pg-link { text-decoration: underline; text-underline-offset: 0.2em; }
 .pg-link:hover { color: var(--red); }
 .pg-map { padding-bottom: var(--spacing-section-sm); }
+.pg-map__frame { border: 1px solid var(--ink); background: color-mix(in srgb, var(--ink) 4%, var(--paper)); }
 .pg-map iframe { width: 100%; height: clamp(280px, 40vw, 450px); border: 0; display: block; }
 
 /* Forms */

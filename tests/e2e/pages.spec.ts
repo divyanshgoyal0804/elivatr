@@ -131,6 +131,17 @@ test("contact page: original actions with hrefs from visible text, no placeholde
   expect(html).not.toContain("18884567890");
 });
 
+test("contact map: framed area, accessible name = source address, lazy + no-referrer-downgrade", async ({ page }) => {
+  await page.goto("/contact/");
+  const frame = page.locator(".pg-map__frame");
+  await expect(frame).toBeVisible();
+  expect(await frame.evaluate((e) => getComputedStyle(e).borderTopWidth)).toBe("1px");
+  const iframe = frame.locator("iframe");
+  await expect(iframe).toHaveAttribute("title", "A83, First Floor, Sector 63, Noida 201301");
+  await expect(iframe).toHaveAttribute("loading", "lazy");
+  await expect(iframe).toHaveAttribute("referrerpolicy", "no-referrer-when-downgrade");
+});
+
 test("metadata comes from source SEO", async ({ page }) => {
   await page.goto("/career/");
   await expect(page).toHaveTitle("Careers at Elivatr | Join Our Creative Team in Noida");

@@ -1,5 +1,5 @@
 import { careerSchema, contactSchema, validateResume, zodFieldErrors, type FieldErrors } from "./schemas";
-import { HONEYPOT_FIELD, TOKEN_FIELD, isHoneypotFilled, verifyToken } from "./guard";
+import { HONEYPOT_FIELD, TOKEN_FIELD, isHoneypotFilled, makeToken, tokenNonce, verifyToken, type FormKind, type NonceStore } from "./guard";
 import { FORM_MESSAGES } from "./messages";
 import type { RateLimiter } from "./ratelimit";
 
@@ -28,6 +28,9 @@ export interface FormDeps {
   send: (mail: Mail) => Promise<void>;
   limiter: RateLimiter;
   ip: string;
+  kind: FormKind;
+  /** Used-nonce store: a token is single-use once a submission succeeds. */
+  nonces: NonceStore;
   now?: number;
 }
 
@@ -43,17 +46,20 @@ function gate(fd: FormData, deps: FormDeps): FormState | null {
   if (!deps.limiter.hit(deps.ip, deps.now)) return { status: "error", message: FORM_MESSAGES.rateLimited };
   if (!deps.secret) return { status: "error", message: FORM_MESSAGES.notConfigured };
   const token = str(fd, TOKEN_FIELD);
-  const verdict = verifyToken(deps.secret, token, deps.now);
+  const verdict = verifyToken(deps.secret, token, deps.kind, deps.now, deps.nonces);
   if (verdict === "too-fast") return { status: "error", message: FORM_MESSAGES.tooFast, token };
   if (verdict !== "ok") return { status: "error", message: FORM_MESSAGES.expired };
   return null;
 }
 
-async function deliver(deps: FormDeps, mail: Omit<Mail, "to" | "from">): Promise<FormState> {
+async function deliver(deps: FormDeps, token: string, mail: Omit<Mail, "to" | "from">): Promise<FormState> {
   if (!deps.to || !deps.from) return { status: "error", message: FORM_MESSAGES.notConfigured };
   try {
     await deps.send({ ...mail, to: deps.to, from: deps.from });
-    return { status: "success", message: FORM_MESSAGES.success };
+    const nonce = tokenNonce(token);
+    if (nonce) deps.nonces.add(nonce, deps.now);
+    // Fresh token for any further submission from the same page.
+    return { status: "success", message: FORM_MESSAGES.success, token: deps.secret ? makeToken(deps.secret, deps.kind, deps.now) : undefined };
   } catch {
     return { status: "error", message: FORM_MESSAGES.failure };
   }
@@ -92,7 +98,7 @@ export async function handleContact(fd: FormData, deps: FormDeps): Promise<FormS
     "",
     d.message,
   ].join("\n");
-  const out = await deliver(deps, { replyTo: d.email, subject: `Project enquiry from ${oneLine(d.name)}`, text });
+  const out = await deliver(deps, str(fd, TOKEN_FIELD), { replyTo: d.email, subject: `Project enquiry from ${oneLine(d.name)}`, text });
   return out.status === "error" ? { ...out, values: raw, token: str(fd, TOKEN_FIELD) } : out;
 }
 
@@ -115,6 +121,6 @@ export async function handleCareer(fd: FormData, deps: FormDeps): Promise<FormSt
   }
   const d = parsed.data;
   const text = [`Name: ${d.name}`, `Email: ${d.email}`, `Phone: ${d.phone}`, `Job profile: ${d.jobProfile}`, `Resume: ${attachment ? attachment.filename : "none attached"}`].join("\n");
-  const out = await deliver(deps, { replyTo: d.email, subject: `Job application from ${oneLine(d.name)}`, text, attachments: attachment ? [attachment] : undefined });
+  const out = await deliver(deps, str(fd, TOKEN_FIELD), { replyTo: d.email, subject: `Job application from ${oneLine(d.name)}`, text, attachments: attachment ? [attachment] : undefined });
   return out.status === "error" ? { ...out, values: raw, token: str(fd, TOKEN_FIELD) } : out;
 }

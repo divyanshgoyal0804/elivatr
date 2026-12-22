@@ -16,11 +16,17 @@ function useFocusFirstInvalid(state: FormState) {
   return ref;
 }
 
+/** Two always-present regions: errors are announced assertively (role=alert), success politely (role=status). */
 function Status({ state }: { state: FormState }) {
   return (
-    <div className="pf-status" role={state.status === "error" ? "alert" : "status"} aria-live="polite">
-      {state.status !== "idle" && state.message ? <p data-status={state.status}>{state.message}</p> : null}
-    </div>
+    <>
+      <div className="pf-status" role="alert">
+        {state.status === "error" && state.message ? <p data-status="error">{state.message}</p> : null}
+      </div>
+      <div className="pf-status" role="status">
+        {state.status === "success" && state.message ? <p data-status="success">{state.message}</p> : null}
+      </div>
+    </>
   );
 }
 

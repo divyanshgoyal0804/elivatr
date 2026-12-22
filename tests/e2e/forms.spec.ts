@@ -91,6 +91,45 @@ test("contact: works without JavaScript", async ({ browser, request }) => {
   await ctx.close();
 });
 
+test("status regions: errors in role=alert (not nested in a polite live region), success in role=status", async ({ page }) => {
+  await page.goto("/contact/");
+  await page.waitForTimeout(MIN_WAIT);
+  await page.getByRole("button", { name: "Submit" }).click();
+  await expect(page.locator('.pf-status[role="alert"] p[data-status=error]')).toBeVisible();
+  expect(await page.locator('.pf-status[role="alert"]').getAttribute("aria-live")).toBeNull();
+  await expect(page.locator('.pf-status[role="status"]')).toHaveCount(1);
+});
+
+test("contact: required fields match the live form (name, phone, email, message)", async ({ page }) => {
+  await page.goto("/contact/");
+  for (const [label, req] of [["Your Name", true], ["Your Company", false], ["Your Phone", true], ["Your Email", true], ["Budget Range For The Project", false], ["Website/Social Media Link", false], ["Tell Us About The Project", true]] as const) {
+    expect(await page.getByLabel(label).evaluate((e) => (e as HTMLInputElement).required), label).toBe(req);
+  }
+  await page.goto("/career/");
+  for (const [label, req] of [["Your Name", true], ["Your E-mail", true], ["Phone Number", true], ["Job Profile", true], ["Upload Resume:", false]] as const) {
+    expect(await page.getByLabel(label).evaluate((e) => (e as HTMLInputElement).required), label).toBe(req);
+  }
+});
+
+test("contact: a successful form can be sent again from the same page (fresh token), a replayed token is refused", async ({ page, request }) => {
+  const marker = `Marker${Date.now()}R`;
+  await page.goto("/contact/");
+  await fillContact(page, marker);
+  const token = await page.locator('input[name="form_token"]').inputValue();
+  await page.waitForTimeout(MIN_WAIT);
+  await page.getByRole("button", { name: "Submit" }).click();
+  await expect(page.locator(".pf-status [data-status=success]")).toBeVisible();
+  await expect.poll(async () => (await mailFor(request, marker)).length).toBe(1);
+  expect(await page.locator('input[name="form_token"]').inputValue()).not.toBe(token);
+  // replay: put the already-used token back and submit again
+  await fillContact(page, marker);
+  await page.locator('input[name="form_token"]').evaluate((e, t) => ((e as HTMLInputElement).value = t), token);
+  await page.getByRole("button", { name: "Submit" }).click();
+  await expect(page.locator(".pf-status [data-status=error]")).toContainText("expired");
+  await page.waitForTimeout(800);
+  expect(await mailFor(request, marker)).toHaveLength(1);
+});
+
 test("honeypot field is invisible to people and assistive tech", async ({ page }) => {
   await page.goto("/contact/");
   const hp = page.locator('input[name="hp_confirm"]');

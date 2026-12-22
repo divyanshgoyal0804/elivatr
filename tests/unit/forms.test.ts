@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { careerSchema, contactSchema, resumeMagicOk, validateResume, RESUME_MAX_BYTES } from "@/lib/forms/schemas";
-import { HONEYPOT_FIELD, TOKEN_FIELD, isHoneypotFilled, makeToken, verifyToken } from "@/lib/forms/guard";
+import { HONEYPOT_FIELD, TOKEN_FIELD, createNonceStore, isHoneypotFilled, makeToken, tokenNonce, verifyToken } from "@/lib/forms/guard";
+import { SHARED_BUCKET, rateLimitKey, trustedHops } from "@/lib/forms/ip";
 import { createRateLimiter } from "@/lib/forms/ratelimit";
 import { handleCareer, handleContact, type FormDeps } from "@/lib/forms/handle";
 
@@ -54,15 +55,68 @@ describe("token / honeypot", () => {
     expect(isHoneypotFilled(null)).toBe(false);
     expect(isHoneypotFilled("x")).toBe(true);
   });
-  it("min-time: too fast, ok, expired, tampered", () => {
+  it("min-time: too fast, ok, expired (2h), tampered", () => {
     const t0 = 1_700_000_000_000;
-    const tok = makeToken(SECRET, t0);
-    expect(verifyToken(SECRET, tok, t0 + 500)).toBe("too-fast");
-    expect(verifyToken(SECRET, tok, t0 + 10_000)).toBe("ok");
-    expect(verifyToken(SECRET, tok, t0 + 13 * 3600_000)).toBe("expired");
-    expect(verifyToken("o".repeat(32), tok, t0 + 10_000)).toBe("invalid");
-    expect(verifyToken(SECRET, tok.replace(/^\d/, "9"), t0 + 10_000)).toBe("invalid");
-    expect(verifyToken(SECRET, undefined)).toBe("invalid");
+    const tok = makeToken(SECRET, "contact", t0);
+    expect(verifyToken(SECRET, tok, "contact", t0 + 500)).toBe("too-fast");
+    expect(verifyToken(SECRET, tok, "contact", t0 + 10_000)).toBe("ok");
+    expect(verifyToken(SECRET, tok, "contact", t0 + 1.9 * 3600_000)).toBe("ok");
+    expect(verifyToken(SECRET, tok, "contact", t0 + 2.1 * 3600_000)).toBe("expired");
+    expect(verifyToken("o".repeat(32), tok, "contact", t0 + 10_000)).toBe("invalid");
+    expect(verifyToken(SECRET, tok.replace(/\.\d/, ".9"), "contact", t0 + 10_000)).toBe("invalid");
+    expect(verifyToken(SECRET, undefined, "contact")).toBe("invalid");
+  });
+  it("tokens are bound to the form kind", () => {
+    const t0 = 1_700_000_000_000;
+    const tok = makeToken(SECRET, "contact", t0);
+    expect(verifyToken(SECRET, tok, "career", t0 + 10_000)).toBe("invalid");
+    expect(verifyToken(SECRET, tok.replace(/^contact/, "career"), "career", t0 + 10_000)).toBe("invalid"); // kind is signed
+  });
+  it("every token carries a fresh random nonce", () => {
+    const a = makeToken(SECRET, "contact", 1_700_000_000_000);
+    const b = makeToken(SECRET, "contact", 1_700_000_000_000);
+    expect(tokenNonce(a)).not.toBe(tokenNonce(b));
+    expect(tokenNonce(a)).toMatch(/^[0-9a-f]{24}$/);
+  });
+  it("a used nonce is rejected until its TTL passes", () => {
+    const t0 = 1_700_000_000_000;
+    const store = createNonceStore(1000);
+    const tok = makeToken(SECRET, "contact", t0);
+    expect(verifyToken(SECRET, tok, "contact", t0 + 5000, store)).toBe("ok");
+    store.add(tokenNonce(tok)!, t0 + 5000);
+    expect(verifyToken(SECRET, tok, "contact", t0 + 5500, store)).toBe("replayed");
+    expect(store.has(tokenNonce(tok)!, t0 + 6001)).toBe(false); // TTL elapsed
+    expect(store.size()).toBe(0);
+  });
+});
+
+describe("rate-limit key (ip.ts)", () => {
+  const h = { xForwardedFor: "6.6.6.6, 203.0.113.9", xRealIp: null as string | null };
+  it("TRUST_PROXY unset → one shared bucket, spoofed headers ignored", () => {
+    expect(rateLimitKey({ trustProxy: undefined, ...h })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "", ...h, xRealIp: "1.2.3.4" })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "0", ...h })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "nonsense", ...h })).toBe(SHARED_BUCKET);
+  });
+  it("TRUST_PROXY=1 uses the rightmost hop, not the client-supplied leftmost", () => {
+    expect(rateLimitKey({ trustProxy: "1", ...h })).toBe("203.0.113.9");
+    expect(rateLimitKey({ trustProxy: "true", ...h })).toBe("203.0.113.9");
+  });
+  it("TRUST_PROXY=2 skips one more proxy hop", () => {
+    expect(rateLimitKey({ trustProxy: "2", xForwardedFor: "6.6.6.6, 198.51.100.7, 10.0.0.1", xRealIp: null })).toBe("198.51.100.7");
+  });
+  it("prefers the platform x-real-ip when trusted; falls back to shared when the chain is too short", () => {
+    expect(rateLimitKey({ trustProxy: "1", xForwardedFor: "6.6.6.6", xRealIp: "198.51.100.1" })).toBe("198.51.100.1");
+    expect(rateLimitKey({ trustProxy: "3", xForwardedFor: "1.1.1.1", xRealIp: null })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "1", xForwardedFor: null, xRealIp: null })).toBe(SHARED_BUCKET);
+    expect(trustedHops("2")).toBe(2);
+  });
+  it("a spoofed leftmost hop cannot dodge the limiter", () => {
+    const l = createRateLimiter({ limit: 2, windowMs: 1000 });
+    const hit = (spoof: string) => l.hit(rateLimitKey({ trustProxy: "1", xForwardedFor: `${spoof}, 203.0.113.9`, xRealIp: null }), 0);
+    expect([hit("1.1.1.1"), hit("2.2.2.2"), hit("3.3.3.3")]).toEqual([true, true, false]);
+    const shared = (spoof: string) => l.hit(rateLimitKey({ trustProxy: undefined, xForwardedFor: spoof, xRealIp: spoof }), 5000);
+    expect([shared("a"), shared("b"), shared("c")]).toEqual([true, true, false]);
   });
 });
 
@@ -86,10 +140,11 @@ function deps(over: Partial<FormDeps> = {}): FormDeps & { sent: ReturnType<typeo
   const t0 = 1_700_000_000_000;
   return {
     secret: SECRET, to: "sink@example.test", from: "site@example.test", send: sent,
-    limiter: createRateLimiter({ limit: 5, windowMs: 60_000 }), ip: "1.2.3.4", now: t0 + 10_000, sent, ...over,
+    limiter: createRateLimiter({ limit: 5, windowMs: 60_000 }), ip: "1.2.3.4", kind: "contact", nonces: createNonceStore(), now: t0 + 10_000, sent, ...over,
   };
 }
-const tokenAt = makeToken(SECRET, 1_700_000_000_000);
+const tokenAt = makeToken(SECRET, "contact", 1_700_000_000_000);
+const careerTokenAt = makeToken(SECRET, "career", 1_700_000_000_000);
 function contactForm(extra: Record<string, string> = {}) {
   const fd = new FormData();
   for (const [k, v] of Object.entries({ name: "Asha", phone: "9310766684", email: "a@b.co", message: "Hi there", [TOKEN_FIELD]: tokenAt, ...extra })) fd.set(k, v);
@@ -123,8 +178,9 @@ describe("handleContact", () => {
   });
   it("rate limit blocks the 6th request from an IP", async () => {
     const d = deps();
-    for (let i = 0; i < 5; i++) await handleContact(contactForm(), d);
-    const r = await handleContact(contactForm(), d);
+    const fresh = () => contactForm({ [TOKEN_FIELD]: makeToken(SECRET, "contact", 1_700_000_000_000) }); // tokens are single-use
+    for (let i = 0; i < 5; i++) await handleContact(fresh(), d);
+    const r = await handleContact(fresh(), d);
     expect(r.status).toBe("error");
     expect(d.sent).toHaveBeenCalledTimes(5);
   });
@@ -147,15 +203,47 @@ describe("handleContact", () => {
   });
 });
 
+describe("handleContact token rules", () => {
+  it("a successful submission cannot be replayed with the same token", async () => {
+    const d = deps();
+    expect((await handleContact(contactForm(), d)).status).toBe("success");
+    const again = await handleContact(contactForm(), d);
+    expect(again.status).toBe("error");
+    expect(again.message).toMatch(/expired/i);
+    expect(d.sent).toHaveBeenCalledTimes(1);
+  });
+  it("a validation error does not burn the token; success returns a fresh one", async () => {
+    const d = deps();
+    const bad = await handleContact(contactForm({ email: "bad" }), d);
+    expect(bad.status).toBe("error");
+    expect(bad.token).toBe(tokenAt);
+    const ok = await handleContact(contactForm(), d);
+    expect(ok.status).toBe("success");
+    expect(ok.token).toBeTruthy();
+    expect(ok.token).not.toBe(tokenAt);
+  });
+  it("a career token is not accepted by the contact form", async () => {
+    const d = deps();
+    const r = await handleContact(contactForm({ [TOKEN_FIELD]: careerTokenAt }), d);
+    expect(r.status).toBe("error");
+    expect(d.sent).not.toHaveBeenCalled();
+  });
+  it("a token older than 2h is rejected", async () => {
+    const d = deps({ now: 1_700_000_000_000 + 3 * 3600_000 });
+    expect((await handleContact(contactForm(), d)).status).toBe("error");
+    expect(d.sent).not.toHaveBeenCalled();
+  });
+});
+
 describe("handleCareer", () => {
   const form = (file?: File, extra: Record<string, string> = {}) => {
     const fd = new FormData();
-    for (const [k, v] of Object.entries({ name: "Ravi", email: "r@b.co", phone: "9310766684", jobProfile: "Designer", [TOKEN_FIELD]: tokenAt, ...extra })) fd.set(k, v);
+    for (const [k, v] of Object.entries({ name: "Ravi", email: "r@b.co", phone: "9310766684", jobProfile: "Designer", [TOKEN_FIELD]: careerTokenAt, ...extra })) fd.set(k, v);
     if (file) fd.set("resume", file);
     return fd;
   };
   it("attaches a valid PDF to the mail", async () => {
-    const d = deps({ to: "hr@example.test" });
+    const d = deps({ to: "hr@example.test", kind: "career" });
     const pdf = new File([new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 1, 2])], "cv.pdf", { type: "application/pdf" });
     const r = await handleCareer(form(pdf), d);
     expect(r.status).toBe("success");
@@ -163,14 +251,14 @@ describe("handleCareer", () => {
     expect(mail.attachments?.[0]?.filename).toBe("cv.pdf");
   });
   it("rejects a spoofed file and sends nothing", async () => {
-    const d = deps({ to: "hr@example.test" });
+    const d = deps({ to: "hr@example.test", kind: "career" });
     const r = await handleCareer(form(new File([new Uint8Array([1, 2, 3, 4])], "cv.pdf")), d);
     expect(r.status).toBe("error");
     expect(r.fieldErrors).toHaveProperty("resume");
     expect(d.sent).not.toHaveBeenCalled();
   });
   it("CAREER_TO unset → honest failure (no fallback to the contact recipient)", async () => {
-    const d = deps({ to: undefined });
+    const d = deps({ to: undefined, kind: "career" });
     const r = await handleCareer(form(), d);
     expect(r.status).toBe("error");
     expect(d.sent).not.toHaveBeenCalled();

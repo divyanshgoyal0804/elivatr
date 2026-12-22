@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { getFirstHeading, listPages } from "@/lib/content";
 import { loadPageByPath } from "@/lib/content/pages";
-import { TransitionLink } from "./vt";
+import { TransitionLink, VtReset } from "./vt";
 import "./pages.css";
 
 interface Tile {
@@ -31,6 +31,7 @@ export function WorkIndex() {
   return (
     <main id="main" tabIndex={-1} className="pg">
       <h1 className="visually-hidden">{getFirstHeading("work.json") ?? "Work"}</h1>
+      <VtReset />
       <ul className="pg-work container-site grid-site">
         {page.tiles.map((t, i) => {
           const l = LAYOUT[i % LAYOUT.length]!;

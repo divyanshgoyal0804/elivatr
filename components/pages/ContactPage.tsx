@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { itemsOf, loadPageByPath, manifestMediaSrc, sectionById, type PageItem } from "@/lib/content/pages";
-import { mailHref, telHref } from "@/lib/content";
+import { getFooter, mailHref, telHref } from "@/lib/content";
 import { newFormToken } from "@/lib/forms/server";
 import { ContactForm } from "./forms";
 import "./pages.css";
@@ -21,6 +21,7 @@ export function ContactPage() {
   const [name, company, phoneL, emailL, servicesL, budget, link, message] = labels as [string, string, string, string, string, string, string, string];
   const banner = itemsOf(page).find((i) => i.role === "image")!;
   const embed = itemsOf(page).find((i) => i.role === "embed");
+  const mapName = getFooter().contact.address.value.text; // accessible name = the source address text
   const mapSrc = embed ? manifestMediaSrc(embed.src) : null;
   return (
     <main id="main" tabIndex={-1} className="pg">
@@ -45,12 +46,14 @@ export function ContactPage() {
         </aside>
         <section className="col-span-4 md:col-span-7 md:col-start-6" aria-labelledby="cf-h">
           <h2 id="cf-h" className="text-heading pg-contact__fh">{formH.text}</h2>
-          <ContactForm token={newFormToken()} services={options} labels={{ name, company, phone: phoneL, email: emailL, services: servicesL, budget, link, message, submit }} />
+          <ContactForm token={newFormToken("contact")} services={options} labels={{ name, company, phone: phoneL, email: emailL, services: servicesL, budget, link, message, submit }} />
         </section>
       </div>
       {mapSrc ? (
         <div className="container-site pg-map">
-          <iframe src={mapSrc} title="Map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          <div className="pg-map__frame">
+            <iframe src={mapSrc} title={mapName} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          </div>
         </div>
       ) : null}
     </main>

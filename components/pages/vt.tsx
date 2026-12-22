@@ -18,13 +18,16 @@ export function TransitionLink({ children, href, onClick, ...rest }: ComponentPr
   const handle = (e: MouseEvent<HTMLAnchorElement>) => {
     onClick?.(e);
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
+    const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => { finished: Promise<unknown> } };
     if (!doc.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const crop = (e.currentTarget as HTMLElement).querySelector<HTMLElement>("[data-vt-source]");
     if (!crop) return;
     e.preventDefault();
     crop.style.viewTransitionName = "work-hero";
-    doc.startViewTransition(
+    const clear = () => {
+      crop.style.viewTransitionName = "";
+    };
+    const t = doc.startViewTransition(
       () =>
         new Promise<void>((resolve) => {
           const done = () => {
@@ -36,6 +39,8 @@ export function TransitionLink({ children, href, onClick, ...rest }: ComponentPr
           router.push(String(href));
         }),
     );
+    // Release the name once the transition ends so back/forward never meets duplicate names.
+    t.finished.then(clear, clear);
   };
   return (
     <Link href={href} onClick={handle} {...rest}>
@@ -47,8 +52,25 @@ export function TransitionLink({ children, href, onClick, ...rest }: ComponentPr
 /** Rendered once by the detail page: releases the pending transition when the new hero is in the DOM. */
 export function VtReady() {
   useEffect(() => {
+    // bfcache restores / back-forward: make sure no thumbnail still carries the hero name.
+    const clearAll = () => document.querySelectorAll<HTMLElement>("[data-vt-source]").forEach((e) => (e.style.viewTransitionName = ""));
+    window.addEventListener("pageshow", clearAll);
     const id = requestAnimationFrame(() => pending?.());
-    return () => cancelAnimationFrame(id);
+    return () => {
+      cancelAnimationFrame(id);
+      window.removeEventListener("pageshow", clearAll);
+    };
+  }, []);
+  return null;
+}
+
+/** Rendered by the thumbnail grid: clears any leftover hero name on bfcache restore / back-forward. */
+export function VtReset() {
+  useEffect(() => {
+    const clearAll = () => document.querySelectorAll<HTMLElement>("[data-vt-source]").forEach((e) => (e.style.viewTransitionName = ""));
+    clearAll();
+    window.addEventListener("pageshow", clearAll);
+    return () => window.removeEventListener("pageshow", clearAll);
   }, []);
   return null;
 }
