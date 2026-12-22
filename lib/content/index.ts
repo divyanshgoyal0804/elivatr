@@ -124,3 +124,35 @@ export function getFirstHeading(file: string): string | null {
   walk(readJson(file));
   return found;
 }
+
+export interface ServicePanel {
+  number: string;
+  title: string;
+  description: string;
+  href: string;
+}
+export interface ServicesSequence {
+  heading: string;
+  panels: ServicePanel[];
+}
+
+const ServicesSequenceSchema = z.object({
+  servicesHeading: z.array(Text).min(1),
+  servicesSequence: z.array(
+    z.object({ number: Text, title: Text, text: Text, href: z.string(), hrefSrc: z.string() }),
+  ),
+});
+
+/** Homepage Services heading + the five-panel sequence (kept separate from header service nav). */
+export function getServicesSequence(): ServicesSequence {
+  const home = ServicesSequenceSchema.parse(readJson("home.json"));
+  return {
+    heading: home.servicesHeading[0]?.text ?? "",
+    panels: home.servicesSequence.map((p) => ({
+      number: t(p.number),
+      title: t(p.title),
+      description: t(p.text),
+      href: p.href,
+    })),
+  };
+}
