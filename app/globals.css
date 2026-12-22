@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #ffffff;
+  --ink: #2d2d2d;
+  --red: #e31e27;
+  --lime: #c1f915;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-red: var(--red);
+  --color-lime: var(--lime);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}

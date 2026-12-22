@@ -1,0 +1,7 @@
+.next
+node_modules
+drizzle
+docs
+.superpowers
+Elivatr_Claude_Code_Prompt.md
+package-lock.json
