@@ -1,0 +1,169 @@
+# Handover
+
+What was built, how complete it is, what needs an owner decision, and what was (and was not) tested. Read together with [README.md](../README.md) (startup), [production.md](production.md) and [writing-guide.md](writing-guide.md).
+
+## 1. Routes implemented
+
+All public paths keep the original Elivatr URLs (trailing slash). Anything that moved is a permanent one-hop redirect (308), covered by tests.
+
+### Public
+
+| Route | Notes |
+| --- | --- |
+| `/` | Home: hero, pinned Services stage (5 panels), Our Work strip, process, clients, testimonials, latest blog card, footer. Rendered at request time |
+| `/work/` | Work grid |
+| `/blum-ice-cream/`, `/chandigarh-sweets-packging-design/`, `/fineart-packaging-design/`, `/nasha-nawab-whisky-packging-design/`, `/saldah-whisky-packging-design/`, `/whisky-packging-design/` | Project details at the original root paths |
+| `/saldah-ad-whisky-packaging/` | Project detail, built but not linked anywhere (orphan on the live site too) |
+| `/brand-identity/`, `/packaging-design/`, `/social-media-marketing/`, `/google-meta-ads/`, `/website-development/`, `/seo/` | The six service pages (SMM has the 9-question FAQ) |
+| `/about/`, `/case-studies/`, `/portfolio-item/about-intraglobe/`, `/career/`, `/contact/` | Inner pages; career and contact have working forms |
+| `/privacy-policy/` | Source text, WordPress boilerplate kept verbatim |
+| `/terms-of-service/` | Built from the source; not linked from nav (orphan on live) but in the sitemap |
+| `/blog/`, `/blog/page/N/` | Blog index (10 per page) from the database |
+| `/<slug>/` | Published article at a root-level slug (the two imported posts plus anything published in the CMS) |
+| `/category/<slug>/`, `/tag/<slug>/`, `/author/<slug>/` (+ `/page/N/`) | Archives built from the database |
+| `/media/<id>/[original\|w480\|w960\|w1600\|w2400]/` | Media streaming with Range/ETag; public only if used by a published post or a site asset |
+| `/sitemap.xml`, `/robots.txt` | Generated per request |
+| 404 | Custom not-found page (link back to the homepage) |
+
+### Redirects (one hop)
+
+| From | To |
+| --- | --- |
+| `/portfolio-item/project1/` | `/portfolio-item/about-intraglobe/` (the live site did the same) |
+| `/YYYY/MM/` and `/YYYY/MM/DD/` (WordPress date archives, e.g. `/2026/12/`, `/2026/12/12/`) | `/blog/` |
+| An old slug of a renamed published post | the new slug (created automatically on Update) |
+| `/admin/` | `/admin/posts/` |
+
+### Admin (all require sign-in; anonymous gets a redirect to login or 401 JSON; all `noindex`)
+
+| Route | Purpose |
+| --- | --- |
+| `/admin/login/` | Sign in (no sign-up) |
+| `/admin/posts/` | List, search, tabs All/Drafts/Published/Trash; trash/restore/delete |
+| `/admin/posts/new/` | Creates a draft and opens the editor |
+| `/admin/posts/<id>/edit/` | Editor, settings, history |
+| `/admin/posts/<id>/preview/` | Exact public rendering of the draft (desktop / 390 px phone frame) |
+
+### APIs (JSON, same-origin, trailing slash required)
+
+| Endpoint | Purpose |
+| --- | --- |
+| `/api/auth/*` | Better Auth |
+| `POST /api/admin/posts/` | Create draft |
+| `PUT\|POST\|GET /api/admin/posts/<id>/draft/` | Autosave/read draft (`baseRevision` required; 409 on conflict) |
+| `POST /api/admin/posts/<id>/{publish\|unpublish\|trash\|restore\|delete}/` | Workflow actions (each revalidates caches) |
+| `GET /api/admin/posts/<id>/revisions/`, `…/revisions/<rid>/` | History |
+| `GET\|POST /api/admin/taxonomy/` | Categories/tags |
+| `GET\|POST /api/admin/media/`, `POST …/<id>/complete/`, `…/<id>/presign/`, `DELETE …/<id>/` | Direct-to-S3 upload flow, library |
+
+Forms are Server Actions (`app/actions/forms.ts`), not public API routes.
+
+## 2. Source coverage
+
+Source: read-only crawl of https://elivatr.com/ on 2026-12-22 (desktop 1440 and phone 390; no live form was submitted). 34 pages were snapshotted, 90 sitemap URLs (theme-demo portfolio items, template sections and similar) were status-checked only. Sitemap total 120 URLs.
+
+`npm run verify:content` compares the **rendered** new site against the independent manifest (`content/source/manifest.json`, 5705 blocks), never against the app's own data. Last full result (final build, 30 routes at 1440 and 390 px; [`docs/evidence/content-verification.md`](evidence/content-verification.md)):
+
+| Check | Count |
+| --- | ---: |
+| Manifest blocks compared (visible, with text, built routes) | 1572 |
+| Matched as a rendered block / inside a differently structured block | 1547 / 25 |
+| **Missing from the new site** | **0** |
+| New wording not in the manifest, unexplained | **0** (35 explained: skip link and form/system text, visually hidden tile link names) |
+| CSS-hidden source blocks (responsive/animation duplicates) present / absent | 763 / 626 (listed) |
+| Links checked / ok / differing | 1305 / 1294 / 11 (all 11 documented: date-archive links, inert demo prev/next labels, lightbox originals) |
+| Media files checked / present / missing | 130 / 126 / 0 (the 4 not reproduced are documented decisions below) |
+| Redirects (one hop, final 200) | 7 / 7 |
+| Anonymous access checks (admin, admin API, robots) | 4 / 4 |
+| Head metadata (title/description/og) differences | 0 |
+
+Blog: the two real posts (`how-to-choose-the-right-social-media-marketing-agency-in-noida`, `social-media-marketing-agency-in-noida-2`) are imported into Postgres with their images; text, headings, lists, table, links and the line-break signature are preserved.
+
+Documented exclusions: 4 WordPress date archives (redirect to `/blog/`); 90 theme-demo/template URLs; 2,739 responsive/loop clones (`clones.json`); CSS-hidden duplicate headings (e.g. `2026--09`) that are not visible on the live site.
+
+## 3. Services panels vs the Services dropdown (5 vs 6)
+
+The live site has two independent lists and they are kept independent; nothing was reconciled.
+
+| | Homepage pinned panels (5) | Header dropdown and mobile menu (6) |
+| --- | --- | --- |
+| 1 | Brand Identity | Brand Identity |
+| 2 | Packaging Design | Packaging Design |
+| 3 | Social Media → /social-media-marketing/ | Social Media Marketing |
+| 4 | Website Development | Google/Meta ads |
+| 5 | Advertising → /google-meta-ads/ | Website Development |
+| 6 | none | SEO |
+
+Titles, order and count differ; the SEO page has no panel. Source: `content/source/REPORT.md` §3.
+
+## 4. Unresolved items and owner decisions
+
+Nothing below was invented or guessed; each needs the owner.
+
+1. **Typo `hello@livatr.com` on `/contact/`** (missing "e"; footer says `hello@elivatr.com`). Rendered verbatim to keep fidelity; **release blocker** until the owner confirms the correct address.
+2. **Placeholder footer `tel:` / `mailto:` hrefs on the live site** (`tel:+18884567890`, `mailto:info@loremips.com`, theme placeholder data that does not match the visible text). **Not used.** Links here derive from the visible text (`+919310766684`, `hello@elivatr.com`); owner to confirm.
+3. **Four different visible emails and four phone formats**: `hello@elivatr.com`, `work@elivatr.com`, `hr@elivatr.com`, `hello@livatr.com`; `+919310766684`, `+91 9310766684`, `+91 9310 766 684`, `+91 93107 66684`. All kept as shown on their original surfaces; owner to choose the canonical display.
+4. **`CONTACT_TO`, `CAREER_TO` (and `CONTACT_FROM`) are not set.** Until the owner sets them the forms show an honest failure state and send nothing. The live career page names `hr@elivatr.com` visibly, but it is not used as recipient.
+5. **Google Maps embed consent**: `/contact/` loads a third-party Google Maps iframe on page view (lazy, no-referrer-when-downgrade). Whether to gate it behind consent is an owner/legal decision; no new copy was added.
+6. **`/terms-of-service/` is an orphan**: real page in the live sitemap, not linked anywhere. Built and in our sitemap, not linked from nav; owner to decide whether to link it.
+7. **`/saldah-ad-whisky-packaging/` is an orphan** project page: built, not listed in Work or Home.
+8. **Theme demo portfolio items excluded** (e.g. `/portfolio-item/brand-identity/`, `…-2/` and other `/portfolio-item/*` and `/sections/*`): treated as WordPress demo content, not rebuilt, 90 URLs listed in REPORT §1b. Owner to confirm that `brand-identity` and `brand-identity-2` are not real.
+9. **Stock images**: the six service sliders reuse theme-demo stock images (the live media, e.g. "PROLEE" t-shirt/candle shots) for 5 of 6 topics. They are kept because they are the live media; the owner should supply real artwork. The **Unsplash section backgrounds** (`robin-spielmann` on home/about, `edgar-chaparro` on case-studies) and the second Nasha-Nawab crop used only by the live home swiper are **not reproduced** (decorative stock; see the ledger).
+10. **Lorem "olivia smith" sidebar card** (theme placeholder author card with lorem text and a demo image) is excluded: filler is not reproduced. The blog sidebar's real widgets (Categories, Recent Posts, Tags, Search) were ruled to be built with their source labels; check the final-wave report for their final status.
+11. **New system text** (not on the live site; neutral form feedback and accessibility names, permitted for system feedback):
+    - Status: "Thank you. Your message has been sent." · "Your message could not be sent. Please try again later." · "This form is not available right now. Please use the contact details on this page." · "That was submitted too quickly. Please check the form and send it again." · "This form has expired. Please send it again." · "Too many submissions. Please try again later." · "Please correct the highlighted fields."
+    - Field errors: "This field is required" · "Too long" · "Enter a valid phone number" · "Enter a valid email address" · "The file is larger than 5 MB" · "Upload a PDF, DOC or DOCX file" · "The file content does not match its type".
+    - Accessibility names: "Skip to main content", nav "On this page", sliders "Previous image"/"Next image", 404 link "Back to the homepage", visually hidden headings "Work" and "Privacy Policy", visually hidden project link names on the home Work strip.
+12. **Digimax preview blocked by Cloudflare**: the Digimax reference site could only be studied via its item page, so parts of the navigation hierarchy are **assumed** (flagged in `docs/reference/navigation.md`). It was used for nav hierarchy only.
+13. **Wordmark available only as raster** (PNG on the live site, no SVG found); the original is used as is.
+14. **Privacy policy is WordPress boilerplate** ("Suggested text:" kept verbatim). Owner to supply the real policy. The footer line "Elivatr© 2022-2025, All Right Reserved" is also verbatim.
+15. Smaller source facts: 466 source images have no alt text (not invented); About "Why Elivatr" image alts are source filenames; home testimonials repeat the first four entries in the source DOM (11 unique kept); canonicals and `og` data point at `https://elivatr.com` as in the source (no OG images emitted); the contact phone field is `type=tel` (live used `type=number`); WhatsApp widget number `919310766684` comes from the live plugin variable; blog page size (10) is our choice (live showed no pagination).
+
+## 5. Parked minor items (from the review ledger)
+
+- Mailpit and chainguard images are unpinned (`latest`); pin tags for reproducibility. `next-env.d.ts` is committed; `drizzle.config.ts` has a fallback to review.
+- Presigned upload URLs stay valid 15 minutes after verification (admin only). A `DELETE` during media processing can race (safe outcome).
+- Inline media (inside a line of text) has no keyboard Up/Down move; use drag or switch to Block. The editor loads original files (not variants) so Reset knows natural size; very large photos load at full size in the editor.
+- Restoring a revision restores title, body, excerpt, cover, OG and SEO fields, not slug, date, author, category or tags. Old autosave revisions are never pruned. The posts list shows up to 300 rows without pagination. Permanent delete leaves media files for `media:cleanup`.
+- Local-copy restore offer depends on browser vs server clocks. Documents over ~60 KB rely on the visibility flush plus the local copy rather than `sendBeacon`.
+- Article 1 shows the cover above the title and the same image again at the start of the body (as on the live site). Body images use the originals instead of the live 750×750 WordPress crops. Heading levels h5/h6 in imported posts become h4.
+- Posts changed outside a request (import script) while a server runs can take up to 60 s to show.
+- Home reduced-motion render leaves tall empty bands between process steps (~630 px each); author/category/tag archives render one card at one-third width (inherited `/blog/` grid).
+- Unit/e2e flake sources: forms timing tests under heavy machine load (mitigated by `FORM_MIN_FILL_MS=7000`), image-optimizer stalls on cold start (warm-up in global setup), Mac sleep, and `next dev` sharing `.next/` (see README).
+- Rate limiter and form-nonce store are per instance (see production.md).
+
+## 6. Tests actually run
+
+Figures are quoted from the task reports in `.superpowers/sdd/plan/`; none is estimated.
+
+| When | Suite | Result | Source |
+| --- | --- | --- | --- |
+| Public build (task 13a, `redesign`) | lint / tsc / vitest / build | 0 errors (9 pre-existing warnings) / clean / 70 of 70 / ok | task-13a-report |
+| same | Full Playwright, two runs | **123 / 123** (4.1 min) and **123 / 123** (2.8 min) | task-13a-report, `docs/evidence/final-verification.md` |
+| same | `npm run verify:content` | PASS: 1572 compared, 0 missing, 0 unexplained added | `docs/evidence/content-verification.md` |
+| same | CLS while scrolling `/`, `/work/`, article, `/contact/` at 1366 and 390 | 0 everywhere (was 1.55–1.80 on desktop `/` before the sticky-pin fix) | `docs/evidence/cls.json` |
+| same | Responsive/a11y matrix on all 30 routes: 360/390/768/1024/1366/1920 px, short viewport, reduced motion, no-JS, 200% zoom, touch emulation, keyboard-only, console cleanliness | green | `tests/e2e/matrix.spec.ts` |
+| CMS branch (task 12 hardening) | lint / tsc / vitest / Playwright | 0 errors / clean / 159 / **84 of 84** | task-12-report |
+| CMS: §8.3 article scenario | typing, two fonts/sizes, italic, photo between sentences, 43%, wrap, 520 px video, drag above photo, caption, reload, preview both widths, publish, signed-out compare, edit without publishing (old stays live), Update, Unpublish, Trash/Restore; plus failed upload, expired session, conflicting saves | covered by `tests/e2e/workflow.spec.ts`, `workflow-resilience.spec.ts`, `editor-media.spec.ts`; video `docs/evidence/editor/workflow.webm` | task-11, task-12 |
+| CMS: §8.4 anonymous access | admin pages, admin APIs, drafts, previews, private media, writes | 401/404 as expected (`hardening.spec.ts`, `workflow-resilience.spec.ts`, `media.spec.ts`, `cms.spec.ts`) | task-9, task-12 |
+| Merged `redesign` (`f6b9324`), fresh test DB | vitest / Playwright | 194 pass / **158 pass, 3 fail** (bundle test assumed `.next`; autosave vs Cmd+S conflict; svg upload error code). Sent to the final fix wave | progress ledger |
+| Docs task | `docker compose ps`, `db:migrate`, `import:posts`, `admin:create` (also its "admin exists" refusal), `media:cleanup` dry run against a scratch database | all worked | this task |
+
+**FINAL E2E RESULTS: (to be filled by lead)**
+
+## 7. Evidence locations
+
+- `docs/evidence/content-verification.md` / `.json`: block-by-block comparison, every exception; `docs/evidence/final-verification.md`: test runs, CLS, Services vs reference; `docs/evidence/cls.json`.
+- `docs/evidence/final/`: every public route at 1366 and 390 px (reduced-motion full-page renders).
+- `docs/evidence/home/`, `pages/`, `shell/`, `services/` (incl. `services/final/*.webm` desktop slow/fast/up and phone walkthroughs, and `frames/` at 0/25/50/75/100%).
+- `docs/evidence/editor/`: toolbar menus, selected-media panel (1440 and 390), drag marker, settings panel, posts list, preview desktop and phone, `workflow-*.png`, `workflow.webm` (the whole §8.3 flow).
+- `docs/reference/`: study of the live site and reference sites: `navigation.md`, `services-motion.md`, `dndesigns.md`, traces `services-*.json`, `frames/`, `video/`.
+- `content/source/REPORT.md` and `content/source/manifest.json`: the independent source baseline. `docs/plan.md`: the build plan.
+
+## 8. Checks that could not be completed
+
+- **Live-site form submission was deliberately not tested.** Forms were verified only against the local Mailpit sink; the live Elementor success/failure messages were never observed, which is why system text is neutral.
+- **Production deploy is out of scope.** No production environment, DNS, TLS, CDN headers or real SMTP/S3 provider was exercised; `docs/production.md` is derived from the code and local MinIO/Mailpit behaviour (CORS on a real AWS/R2 bucket was not tested).
+- **Real-device touch testing was emulated only** (Chromium touch emulation and viewport sizes; no physical phone or tablet, no Safari/Firefox).
+- **Digimax** could not be previewed (Cloudflare), see item 12.
+- Recipient addresses for the forms cannot be verified until the owner supplies them.
