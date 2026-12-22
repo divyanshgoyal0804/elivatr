@@ -1,0 +1,8 @@
+.pv-bar { position: sticky; top: 0; z-index: 200; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 0.55rem var(--gutter, 1rem); background: #111; color: #fff; font-size: 0.875rem; }
+.pv-link { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.pv-note { margin: 0; max-width: none; color: rgb(255 255 255 / 0.7); }
+.pv-toggle { margin-left: auto; display: inline-flex; border: 1px solid rgb(255 255 255 / 0.4); border-radius: 6px; overflow: hidden; }
+.pv-toggle a { padding: 0.35rem 0.9rem; color: #fff; font-weight: 600; }
+.pv-toggle a[aria-current="true"] { background: #fff; color: #111; }
+.pv-stage { display: flex; justify-content: center; padding: 1.5rem 1rem 3rem; background: #e9e9e4; min-height: calc(100vh - 3rem); }
+.pv-phone { width: 390px; max-width: 100%; height: calc(100vh - 7rem); min-height: 640px; border: 10px solid #111; border-radius: 28px; background: #fff; }

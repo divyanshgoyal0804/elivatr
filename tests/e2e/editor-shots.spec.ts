@@ -25,8 +25,32 @@ test("editor screenshots (SHOTS=1 to regenerate docs/evidence/editor)", async ({
   await page.keyboard.press("Enter");
   await page.keyboard.press("ControlOrMeta+Alt+2"); await page.keyboard.type("A heading with weight"); await page.keyboard.press("Enter");
   await page.keyboard.type("Second paragraph with a link, a red phrase and a highlighted phrase."); await page.keyboard.press("Enter");
+
   await page.keyboard.press("ControlOrMeta+Shift+8"); await page.keyboard.type("First point"); await page.keyboard.press("Enter"); await page.keyboard.type("Second point"); await page.keyboard.press("Enter"); await page.keyboard.press("Enter");
   await page.keyboard.press("ControlOrMeta+Shift+b"); await page.keyboard.type("Say less, mean more."); 
+  // actually apply a link, a colour and a highlight to those three phrases (real clicks + keyboard selection)
+  const select = async (text: string) => {
+    const para = body.locator("p", { hasText: "Second paragraph" }).first();
+    const full = await para.innerText();
+    await para.click({ position: { x: 2, y: 4 } });
+    await page.keyboard.press("Home");
+    for (let i = 0; i < full.indexOf(text); i++) await page.keyboard.press("ArrowRight");
+    for (let i = 0; i < text.length; i++) await page.keyboard.press("Shift+ArrowRight");
+  };
+  await select("a link");
+  await page.keyboard.press("ControlOrMeta+k");
+  await page.getByLabel("Web address").fill("https://elivatr.com/work");
+  await page.getByRole("button", { name: "Apply link" }).click();
+  await select("a red phrase");
+  await page.getByRole("button", { name: /^Text colour/ }).click();
+  await page.getByRole("button", { name: /^Red \(/ }).click();
+  await select("a highlighted phrase");
+  await page.getByRole("button", { name: /^Highlight colour/ }).click();
+  await page.getByRole("button", { name: /Lime/ }).click();
+  await expect(body.locator("a")).toHaveAttribute("href", "https://elivatr.com/work");
+  await expect(body.locator("mark")).toHaveCount(1);
+  await expect(body.locator("span", { hasText: "a red phrase" })).toHaveAttribute("style", /color/);
+  await page.keyboard.press("ArrowRight"); // collapse the selection
   await page.screenshot({ path: `${OUT}/content-1440.png` });
   await page.getByRole("button", { name: /^Font:/ }).click();
   await page.screenshot({ path: `${OUT}/font-menu-1440.png`, clip: { x: 0, y: 0, width: 1440, height: 500 } });
@@ -37,7 +61,7 @@ test("editor screenshots (SHOTS=1 to regenerate docs/evidence/editor)", async ({
   await page.getByRole("button", { name: "Settings" }).click();
   await page.screenshot({ path: `${OUT}/settings-1440.png` });
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.getByRole("button", { name: "Close settings" }).click();
+  await page.getByRole("button", { name: "Close panel" }).click();
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${OUT}/content-390.png` });
   await page.getByRole("button", { name: /^Text style/ }).click();

@@ -1,5 +1,5 @@
 import "server-only";
-import { and, desc, eq, inArray, lt } from "drizzle-orm";
+import { and, desc, eq, inArray, lt, or, sql } from "drizzle-orm";
 import { fileTypeFromBuffer } from "file-type";
 import sharp from "sharp";
 import { getDb } from "@/lib/db/client";
@@ -81,7 +81,12 @@ async function deleteAllObjects(row: Media) {
 
 /** Atomically claim a pending row for finalisation. null → someone else holds it or it's already settled. */
 export async function claimForProcessing(id: string): Promise<Media | null> {
-  const [row] = await getDb().update(media).set({ status: "processing" }).where(and(eq(media.id, id), eq(media.status, "pending"))).returning();
+  // A 'processing' row whose claim is older than 3 minutes belongs to a crashed/abandoned request and is reclaimable.
+  const [row] = await getDb()
+    .update(media)
+    .set({ status: "processing", processingAt: sql`now()` })
+    .where(and(eq(media.id, id), or(eq(media.status, "pending"), and(eq(media.status, "processing"), sql`${media.processingAt} < now() - interval '3 minutes'`))))
+    .returning();
   return row ?? null;
 }
 

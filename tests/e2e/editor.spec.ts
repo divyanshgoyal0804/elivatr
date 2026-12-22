@@ -53,7 +53,7 @@ test("new post opens to a focused title, Enter moves to the body", async () => {
   await page.keyboard.type("A calm editor for long articles");
   await page.keyboard.press("Enter");
   await expect(body()).toBeFocused();
-  await expect(stateText()).toHaveText("Unsaved changes");
+  await expect(stateText()).toHaveText(/Unsaved changes|Saving…/); // autosave may already be on its way
   await page.keyboard.type("Hello brave new world");
   await page.keyboard.press("Enter");
   await page.keyboard.type("Second paragraph");
@@ -200,7 +200,8 @@ test("draft API validates: rejects unknown nodes, unsafe links and bad attrs; co
   const id = /posts\/([0-9a-f-]{36})\//.exec(postUrl)![1]!;
   const put = (doc: unknown, extra: Record<string, unknown> = {}) =>
     page.evaluate(async ([i, d, e]) => {
-      const r = await fetch(`/api/admin/posts/${i}/draft/`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ title: "T", doc: d, ...(e as object) }) });
+      const cur = (await (await fetch(`/api/admin/posts/${i}/draft/`)).json()) as { draftRevision: number };
+      const r = await fetch(`/api/admin/posts/${i}/draft/`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ title: "T", doc: d, baseRevision: cur.draftRevision, ...(e as object) }) });
       return { status: r.status, body: await r.json() };
     }, [id, doc, extra] as const);
   const p = (content: unknown[]) => ({ type: "doc", content });
@@ -214,16 +215,55 @@ test("draft API validates: rejects unknown nodes, unsafe links and bad attrs; co
   expect(typeof ok.body.draftRevision).toBe("number");
   const stale = await put(p([{ type: "paragraph" }]), { baseRevision: 0 });
   expect(stale.status).toBe(409);
+  // baseRevision is REQUIRED: a write that does not say which version it edited can never silently overwrite
+  const noBase = await page.evaluate(async (i) => {
+    const r = await fetch(`/api/admin/posts/${i}/draft/`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ title: "T", doc: { type: "doc", content: [{ type: "paragraph" }] } }) });
+    return r.status;
+  }, id);
+  expect(noBase).toBe(400);
 });
 
-test("public pages ship no editor code", async ({ request }) => {
+/** Every static chunk file a route's build manifests can load: its entry files plus (via the client-reference manifest) lazily loaded ones. */
+function chunksFor(routeKeyPrefix: string, manifestDirs: string[]): string[] {
+  const out = new Set<string>();
+  const app = JSON.parse(fs.readFileSync(".next/app-build-manifest.json", "utf8")) as { pages: Record<string, string[]> };
+  for (const [route, files] of Object.entries(app.pages)) if (route.startsWith(routeKeyPrefix)) files.filter((f) => f.endsWith(".js")).forEach((f) => out.add(f));
+  for (const dir of manifestDirs) {
+    const f = path.join(".next/server/app", dir, "page_client-reference-manifest.js");
+    if (!fs.existsSync(f)) continue;
+    for (const m of fs.readFileSync(f, "utf8").matchAll(/static\/chunks\/[A-Za-z0-9_\-./()[\]%~]+?\.js/g)) out.add(m[0]);
+  }
+  return [...out];
+}
+const EDITOR_CODE = /prosemirror|@tiptap|tiptap/i;
+const chunkText = (rel: string) => { const f = path.join(".next", rel); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""; };
+
+test("bundle isolation: public routes ship no editor code, including lazily loaded chunks; the admin editor chunk does (positive control)", async ({ request }) => {
+  // (a) what a visitor's browser downloads for real pages
   for (const url of ["/", "/blog/", "/how-to-choose-the-right-social-media-marketing-agency-in-noida/"]) {
     const html = await (await request.get(url)).text();
     const srcs = [...html.matchAll(/\/_next\/static\/[^"']+\.js/g)].map((m) => m[0]);
     expect(srcs.length).toBeGreaterThan(0);
     for (const s of new Set(srcs)) {
       const js = await (await request.get(s)).text();
-      expect(js, `${url} → ${s}`).not.toMatch(/prosemirror|@tiptap|tiptap/i);
+      expect(js, `${url} → ${s}`).not.toMatch(EDITOR_CODE);
     }
   }
+  // (b) every chunk the build manifests tie to a public route, lazy ones included
+  const publicChunks = chunksFor("/(site)", ["(site)", "(site)/[slug]", "(site)/blog", "(site)/category/[slug]", "(site)/tag/[slug]", "(site)/author/[slug]", "(site)/portfolio-item/[slug]"]);
+  expect(publicChunks.length).toBeGreaterThan(5);
+  for (const c of publicChunks) expect(chunkText(c), `public chunk ${c}`).not.toMatch(EDITOR_CODE);
+  // (c) positive control: chunks that DO contain tiptap/prosemirror exist, and none of them is reachable from a public route
+  const allChunks = (dir: string): string[] => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? allChunks(path.join(dir, e.name)) : e.name.endsWith(".js") ? [path.join(dir, e.name)] : []));
+  const editorChunks = allChunks(".next/static/chunks").filter((f) => EDITOR_CODE.test(fs.readFileSync(f, "utf8"))).map((f) => f.replace(/^\.next\//, ""));
+  expect(editorChunks.length, "the editor chunk must exist and contain tiptap (else this test proves nothing)").toBeGreaterThan(0);
+  for (const c of publicChunks) expect(editorChunks, `public route chunk ${c}`).not.toContain(c);
+  // (d) …and a real browser session on the editor does download it
+  const downloaded: string[] = [];
+  page.on("response", (r) => { if (/\/_next\/static\/.*\.js/.test(r.url())) downloaded.push(r.url()); });
+  await page.goto(postUrl);
+  await expect(body()).toBeVisible();
+  const texts = await Promise.all(downloaded.map(async (u) => (await page.request.get(u)).text()));
+  expect(texts.some((t) => EDITOR_CODE.test(t))).toBe(true);
+  expect(downloaded.some((u) => editorChunks.some((c) => u.includes(c.replace(/^static\//, ""))))).toBe(true);
 });

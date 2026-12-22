@@ -1,7 +1,10 @@
 // Root-level pages: content/site pages (TEMP stubs from Task 4, prerendered) and blog articles
 // (published posts from Postgres at their original root-level slugs, rendered on demand).
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { eq } from "drizzle-orm";
+import { getDb } from "@/lib/db/client";
+import { redirects } from "@/lib/db/schema";
 import { Article } from "@/components/site/blog/article";
 import { StubPage } from "@/components/site/stub-page";
 import { listPages } from "@/lib/content";
@@ -45,6 +48,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const page = rootPages().find((p) => p.slug === slug);
   if (page) return <StubPage file={page.file} />;
   const post = await getPublishedPost(slug);
-  if (!post) notFound();
+  if (!post) {
+    // A published post that was renamed leaves a permanent redirect behind (308).
+    const [r] = await getDb().select({ to: redirects.toSlug }).from(redirects).where(eq(redirects.fromSlug, slug)).limit(1);
+    if (r) permanentRedirect(`/${r.to}/`);
+    notFound();
+  }
   return <Article post={post} />;
 }
