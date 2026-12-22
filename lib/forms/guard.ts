@@ -41,6 +41,7 @@ export const tokenNonce = (token: unknown) => parse(token)?.nonce ?? null;
 export interface NonceStore {
   has(nonce: string, now?: number): boolean;
   add(nonce: string, now?: number): void;
+  delete(nonce: string): void;
   size(): number;
 }
 export function createNonceStore(ttlMs = MAX_AGE_MS, maxEntries = 10_000): NonceStore {
@@ -61,6 +62,7 @@ export function createNonceStore(ttlMs = MAX_AGE_MS, maxEntries = 10_000): Nonce
       sweep(now);
       m.set(nonce, now + ttlMs);
     },
+    delete: (nonce) => void m.delete(nonce),
     size: () => m.size,
   };
 }

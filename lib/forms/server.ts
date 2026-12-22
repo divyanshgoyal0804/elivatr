@@ -27,7 +27,7 @@ export const nonceStore = createNonceStore();
 
 export async function clientKey(): Promise<string> {
   const h = await headers();
-  return rateLimitKey({ trustProxy: process.env.TRUST_PROXY, xForwardedFor: h.get("x-forwarded-for"), xRealIp: h.get("x-real-ip") });
+  return rateLimitKey({ trustProxy: process.env.TRUST_PROXY, xForwardedFor: h.get("x-forwarded-for") });
 }
 
 export async function sendMail(mail: Mail): Promise<void> {

@@ -91,10 +91,10 @@ describe("token / honeypot", () => {
 });
 
 describe("rate-limit key (ip.ts)", () => {
-  const h = { xForwardedFor: "6.6.6.6, 203.0.113.9", xRealIp: null as string | null };
+  const h = { xForwardedFor: "6.6.6.6, 203.0.113.9" };
   it("TRUST_PROXY unset → one shared bucket, spoofed headers ignored", () => {
     expect(rateLimitKey({ trustProxy: undefined, ...h })).toBe(SHARED_BUCKET);
-    expect(rateLimitKey({ trustProxy: "", ...h, xRealIp: "1.2.3.4" })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "", ...h })).toBe(SHARED_BUCKET);
     expect(rateLimitKey({ trustProxy: "0", ...h })).toBe(SHARED_BUCKET);
     expect(rateLimitKey({ trustProxy: "nonsense", ...h })).toBe(SHARED_BUCKET);
   });
@@ -103,19 +103,19 @@ describe("rate-limit key (ip.ts)", () => {
     expect(rateLimitKey({ trustProxy: "true", ...h })).toBe("203.0.113.9");
   });
   it("TRUST_PROXY=2 skips one more proxy hop", () => {
-    expect(rateLimitKey({ trustProxy: "2", xForwardedFor: "6.6.6.6, 198.51.100.7, 10.0.0.1", xRealIp: null })).toBe("198.51.100.7");
+    expect(rateLimitKey({ trustProxy: "2", xForwardedFor: "6.6.6.6, 198.51.100.7, 10.0.0.1" })).toBe("198.51.100.7");
   });
-  it("prefers the platform x-real-ip when trusted; falls back to shared when the chain is too short", () => {
-    expect(rateLimitKey({ trustProxy: "1", xForwardedFor: "6.6.6.6", xRealIp: "198.51.100.1" })).toBe("198.51.100.1");
-    expect(rateLimitKey({ trustProxy: "3", xForwardedFor: "1.1.1.1", xRealIp: null })).toBe(SHARED_BUCKET);
-    expect(rateLimitKey({ trustProxy: "1", xForwardedFor: null, xRealIp: null })).toBe(SHARED_BUCKET);
+  it("never uses x-real-ip (client-settable behind a default proxy); short chain → shared bucket", () => {
+    // the function takes no x-real-ip input at all; a short chain falls back to the shared bucket
+    expect(rateLimitKey({ trustProxy: "3", xForwardedFor: "1.1.1.1" })).toBe(SHARED_BUCKET);
+    expect(rateLimitKey({ trustProxy: "1", xForwardedFor: null })).toBe(SHARED_BUCKET);
     expect(trustedHops("2")).toBe(2);
   });
   it("a spoofed leftmost hop cannot dodge the limiter", () => {
     const l = createRateLimiter({ limit: 2, windowMs: 1000 });
-    const hit = (spoof: string) => l.hit(rateLimitKey({ trustProxy: "1", xForwardedFor: `${spoof}, 203.0.113.9`, xRealIp: null }), 0);
+    const hit = (spoof: string) => l.hit(rateLimitKey({ trustProxy: "1", xForwardedFor: `${spoof}, 203.0.113.9` }), 0);
     expect([hit("1.1.1.1"), hit("2.2.2.2"), hit("3.3.3.3")]).toEqual([true, true, false]);
-    const shared = (spoof: string) => l.hit(rateLimitKey({ trustProxy: undefined, xForwardedFor: spoof, xRealIp: spoof }), 5000);
+    const shared = (spoof: string) => l.hit(rateLimitKey({ trustProxy: undefined, xForwardedFor: spoof }), 5000);
     expect([shared("a"), shared("b"), shared("c")]).toEqual([true, true, false]);
   });
 });
@@ -211,6 +211,32 @@ describe("handleContact token rules", () => {
     expect(again.status).toBe("error");
     expect(again.message).toMatch(/expired/i);
     expect(d.sent).toHaveBeenCalledTimes(1);
+  });
+  it("junk POSTs without a valid token do not consume the rate limit", async () => {
+    const d = deps();
+    for (let i = 0; i < 20; i++) await handleContact(contactForm({ [TOKEN_FIELD]: "garbage" }), d);
+    expect(d.limiter.size()).toBe(0);
+    const ok = await handleContact(contactForm(), d);
+    expect(ok.status).toBe("success");
+  });
+  it("concurrent submissions of the same token send only once", async () => {
+    let release!: () => void;
+    const gateP = new Promise<void>((r) => (release = r));
+    const d = deps({ send: vi.fn(async () => gateP) });
+    const first = handleContact(contactForm(), d);
+    const second = handleContact(contactForm(), d);
+    release();
+    const [a, b] = await Promise.all([first, second]);
+    expect([a.status, b.status].sort()).toEqual(["error", "success"]);
+    expect(d.send).toHaveBeenCalledTimes(1);
+  });
+  it("a failed send releases the nonce so the person can retry with the same token", async () => {
+    let fail = true;
+    const d = deps({ send: vi.fn(async () => { if (fail) throw new Error("smtp"); }) });
+    expect((await handleContact(contactForm(), d)).status).toBe("error");
+    fail = false;
+    expect((await handleContact(contactForm(), d)).status).toBe("success");
+    expect(d.send).toHaveBeenCalledTimes(2);
   });
   it("a validation error does not burn the token; success returns a fresh one", async () => {
     const d = deps();

@@ -37,30 +37,36 @@ export interface FormDeps {
 const oneLine = (s: string) => s.replace(/[\r\n]+/g, " ").trim();
 const str = (fd: FormData, k: string) => (typeof fd.get(k) === "string" ? (fd.get(k) as string) : "");
 
-/** Shared pre-checks: honeypot → rate limit → signed min-time token. Returns a terminal state or null. */
+/** Shared pre-checks: honeypot → signed single-use min-time token → rate limit (only valid tokens count, so junk POSTs cannot exhaust the bucket). Returns a terminal state or null. */
 function gate(fd: FormData, deps: FormDeps): FormState | null {
   if (isHoneypotFilled(fd.get(HONEYPOT_FIELD))) {
     // Neutral: look like success to a bot, send nothing.
     return { status: "success", message: FORM_MESSAGES.success };
   }
-  if (!deps.limiter.hit(deps.ip, deps.now)) return { status: "error", message: FORM_MESSAGES.rateLimited };
   if (!deps.secret) return { status: "error", message: FORM_MESSAGES.notConfigured };
   const token = str(fd, TOKEN_FIELD);
   const verdict = verifyToken(deps.secret, token, deps.kind, deps.now, deps.nonces);
   if (verdict === "too-fast") return { status: "error", message: FORM_MESSAGES.tooFast, token };
   if (verdict !== "ok") return { status: "error", message: FORM_MESSAGES.expired };
+  if (!deps.limiter.hit(deps.ip, deps.now)) return { status: "error", message: FORM_MESSAGES.rateLimited, token };
   return null;
 }
 
 async function deliver(deps: FormDeps, token: string, mail: Omit<Mail, "to" | "from">): Promise<FormState> {
   if (!deps.to || !deps.from) return { status: "error", message: FORM_MESSAGES.notConfigured };
+  // Claim the nonce BEFORE sending (synchronously with the check) so concurrent submissions of the same
+  // token cannot both send; release it if the send fails so the person can retry.
+  const nonce = tokenNonce(token);
+  if (nonce) {
+    if (deps.nonces.has(nonce, deps.now)) return { status: "error", message: FORM_MESSAGES.expired };
+    deps.nonces.add(nonce, deps.now);
+  }
   try {
     await deps.send({ ...mail, to: deps.to, from: deps.from });
-    const nonce = tokenNonce(token);
-    if (nonce) deps.nonces.add(nonce, deps.now);
     // Fresh token for any further submission from the same page.
     return { status: "success", message: FORM_MESSAGES.success, token: deps.secret ? makeToken(deps.secret, deps.kind, deps.now) : undefined };
   } catch {
+    if (nonce) deps.nonces.delete(nonce);
     return { status: "error", message: FORM_MESSAGES.failure };
   }
 }
