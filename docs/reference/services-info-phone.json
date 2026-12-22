@@ -1,0 +1,31 @@
+{
+ "st": [],
+ "secTopDoc": 1052.75,
+ "secH": 1781.984375,
+ "secW": 353,
+ "spacer": null,
+ "heading": {
+  "fs": "48px",
+  "w": 0,
+  "h": 0,
+  "ff": "\"Space Grotesk\", sans-serif",
+  "fw": "400"
+ },
+ "mobileHeading": {
+  "fs": "48px",
+  "disp": "block"
+ },
+ "docH": 9252,
+ "colors": {
+  "panelBg": "rgb(242, 242, 242)",
+  "titleColor": "rgb(30, 30, 30)",
+  "titleFont": "Geologica, sans-serif",
+  "titleFs": "24px",
+  "fillColor": "rgb(0, 0, 0)",
+  "outlineColor": "rgb(255, 255, 255)",
+  "stroke": "0px rgb(0, 0, 0)",
+  "bodyBg": "rgb(255, 255, 255)",
+  "textFs": "16px / 24px / \"Space Grotesk\", sans-serif",
+  "counter": "17px \"Space Grotesk\", sans-serif"
+ }
+}

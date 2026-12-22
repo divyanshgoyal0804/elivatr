@@ -1,0 +1,61 @@
+{
+ "st": [
+  {
+   "id": null,
+   "trigger": "mk-moving-services-6f9680fc",
+   "start": 1221,
+   "end": 4821,
+   "pin": false,
+   "scrub": true
+  },
+  {
+   "id": "attScroll",
+   "trigger": "mk-moving-services-6f9680fc",
+   "start": 1221,
+   "end": 4731,
+   "pin": true,
+   "scrub": true
+  },
+  {
+   "id": null,
+   "trigger": "",
+   "start": 1167,
+   "end": 4335,
+   "pin": false,
+   "scrub": 0.2
+  }
+ ],
+ "secTopDoc": 1221.171875,
+ "secH": 900,
+ "secW": 1360,
+ "spacer": {
+  "h": 4410,
+  "w": 1360,
+  "top": 1221.171875,
+  "padB": "3510px"
+ },
+ "heading": {
+  "fs": "288px",
+  "w": 1175.859375,
+  "h": 288,
+  "ff": "\"Space Grotesk\", sans-serif",
+  "fw": "400"
+ },
+ "mobileHeading": {
+  "fs": "16px",
+  "disp": "none"
+ },
+ "docH": 11121,
+ "colors": {
+  "panelBg": "rgb(242, 242, 242)",
+  "titleColor": "rgb(30, 30, 30)",
+  "titleFont": "Geologica, sans-serif",
+  "titleFs": "45px",
+  "fillColor": "rgb(0, 0, 0)",
+  "outlineColor": "rgb(255, 255, 255)",
+  "stroke": "1px rgb(0, 0, 0)",
+  "bodyBg": "rgb(255, 255, 255)",
+  "textFs": "16px / 24px / \"Space Grotesk\", sans-serif",
+  "counter": "17px \"Space Grotesk\", sans-serif"
+ }
+}
