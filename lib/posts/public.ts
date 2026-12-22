@@ -1,0 +1,147 @@
+import "server-only";
+import { unstable_cache } from "next/cache";
+import { and, desc, eq, inArray, sql, type SQL } from "drizzle-orm";
+import { getDb } from "@/lib/db/client";
+import { media, postRevisions, posts, type RevisionMeta } from "@/lib/db/schema";
+import { collectMediaIds, type Doc } from "@/lib/editor/schema";
+import { POSTS_TAG, SITEMAP_TAG, postTag } from "./revalidate";
+
+export const PAGE_SIZE = 10;
+const FALLBACK_REVALIDATE = 60;
+
+export interface PostCard {
+  slug: string;
+  title: string;
+  excerpt: string;
+  publishedAt: string; // ISO
+  coverMediaId: string | null;
+  category: { slug: string; name: string } | null;
+  author: { slug: string; name: string } | null;
+}
+
+export type ArchiveFilter =
+  | { kind: "all" }
+  | { kind: "category"; slug: string }
+  | { kind: "tag"; slug: string }
+  | { kind: "author"; slug: string };
+
+const published = () => and(eq(posts.status, "published"), sql`${posts.publishedAt} is not null`);
+
+function filterSql(f: ArchiveFilter): SQL | undefined {
+  switch (f.kind) {
+    case "category": return sql`${postRevisions.meta}->'category'->>'slug' = ${f.slug}`;
+    case "author": return sql`${postRevisions.meta}->'author'->>'slug' = ${f.slug}`;
+    case "tag": return sql`${postRevisions.meta}->'tags' @> ${JSON.stringify([{ slug: f.slug }])}::jsonb`;
+    default: return undefined;
+  }
+}
+
+function toCard(row: { publishedAt: Date | null; meta: RevisionMeta; slug: string }): PostCard {
+  return {
+    slug: row.slug,
+    title: row.meta.title,
+    excerpt: row.meta.excerpt,
+    publishedAt: row.publishedAt!.toISOString(),
+    coverMediaId: row.meta.coverMediaId,
+    category: row.meta.category,
+    author: row.meta.author,
+  };
+}
+
+async function queryArchive(f: ArchiveFilter, page: number, pageSize: number) {
+  const db = getDb();
+  const where = and(published(), filterSql(f));
+  const base = db.select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId));
+  const rows = await base.where(where).orderBy(desc(posts.publishedAt), desc(posts.id)).limit(pageSize).offset((page - 1) * pageSize);
+  const [{ n } = { n: 0 }] = await db.select({ n: sql<number>`count(*)::int` }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId)).where(where);
+  return { items: rows.map(toCard), total: n, page, pageSize, pages: Math.max(1, Math.ceil(n / pageSize)) };
+}
+
+/** Published posts for an archive page, newest first. Cached with tag "posts". */
+export const getArchive = unstable_cache(
+  async (kind: ArchiveFilter["kind"], slug: string, page: number) => {
+    const f = (kind === "all" ? { kind } : { kind, slug }) as ArchiveFilter;
+    return queryArchive(f, page, PAGE_SIZE);
+  },
+  ["archive"],
+  { tags: [POSTS_TAG], revalidate: FALLBACK_REVALIDATE },
+);
+
+/** Display name of a taxonomy/author term, from published revisions only (null → 404). */
+export const getTermName = unstable_cache(
+  async (kind: "category" | "tag" | "author", slug: string): Promise<string | null> => {
+    const db = getDb();
+    const rows = await db.select({ meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId)).where(and(published(), filterSql({ kind, slug } as ArchiveFilter))).limit(1);
+    const m = rows[0]?.meta;
+    if (!m) return null;
+    if (kind === "category") return m.category?.name ?? null;
+    if (kind === "author") return m.author?.name ?? null;
+    return m.tags.find((t) => t.slug === slug)?.name ?? null;
+  },
+  ["term-name"],
+  { tags: [POSTS_TAG], revalidate: FALLBACK_REVALIDATE },
+);
+
+/** Newest published posts (homepage). Shape is a contract with the homepage task. */
+export const getLatestPosts = unstable_cache(
+  async (n: number): Promise<Array<Pick<PostCard, "slug" | "title" | "excerpt" | "publishedAt" | "coverMediaId" | "category">>> => {
+    const { items } = await queryArchive({ kind: "all" }, 1, Math.max(1, Math.floor(n)));
+    return items.map(({ slug, title, excerpt, publishedAt, coverMediaId, category }) => ({ slug, title, excerpt, publishedAt, coverMediaId, category }));
+  },
+  ["latest-posts"],
+  { tags: [POSTS_TAG], revalidate: FALLBACK_REVALIDATE },
+);
+
+export interface PublishedPost {
+  slug: string;
+  meta: RevisionMeta;
+  doc: Doc;
+  publishedAt: string;
+  media: Record<string, { width: number | null; height: number | null }>;
+}
+
+/** The published revision of a post — never the draft. */
+export async function getPublishedPost(slug: string): Promise<PublishedPost | null> {
+  return unstable_cache(
+    async (): Promise<PublishedPost | null> => {
+      const db = getDb();
+      const [row] = await db
+        .select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta, doc: postRevisions.doc })
+        .from(posts)
+        .innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId))
+        .where(and(published(), eq(posts.slug, slug)))
+        .limit(1);
+      if (!row) return null;
+      const doc = row.doc as Doc;
+      const ids = [...new Set([...collectMediaIds(doc), ...(row.meta.coverMediaId ? [row.meta.coverMediaId] : [])])];
+      const dims = ids.length ? await db.select({ id: media.id, width: media.width, height: media.height }).from(media).where(inArray(media.id, ids)) : [];
+      return { slug: row.slug, meta: row.meta, doc, publishedAt: row.publishedAt!.toISOString(), media: Object.fromEntries(dims.map((d) => [d.id, { width: d.width, height: d.height }])) };
+    },
+    ["post", slug],
+    { tags: [POSTS_TAG, postTag(slug)], revalidate: FALLBACK_REVALIDATE },
+  )();
+}
+
+/** Sitemap + static params source: published posts and the terms they use. */
+export const getPublishedIndex = unstable_cache(
+  async () => {
+    const db = getDb();
+    const rows = await db.select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId)).where(published()).orderBy(desc(posts.publishedAt));
+    const cats = new Map<string, string>();
+    const tgs = new Map<string, string>();
+    const auths = new Map<string, string>();
+    for (const r of rows) {
+      if (r.meta.category) cats.set(r.meta.category.slug, r.meta.category.name);
+      if (r.meta.author) auths.set(r.meta.author.slug, r.meta.author.name);
+      for (const t of r.meta.tags) tgs.set(t.slug, t.name);
+    }
+    return {
+      posts: rows.map((r) => ({ slug: r.slug, lastModified: r.meta.modifiedAt ?? r.publishedAt!.toISOString() })),
+      categories: [...cats.keys()],
+      tags: [...tgs.keys()],
+      authors: [...auths.keys()],
+    };
+  },
+  ["published-index"],
+  { tags: [POSTS_TAG, SITEMAP_TAG], revalidate: FALLBACK_REVALIDATE },
+);

@@ -16,11 +16,17 @@
     "db:studio": "drizzle-kit studio",
     "import:source": "tsx scripts/import/index.ts",
     "import:source:reuse": "tsx scripts/import/index.ts --reuse",
-    "import:site": "tsx scripts/import/index.ts --stage=site"
+    "import:site": "tsx scripts/import/index.ts --stage=site",
+    "import:posts": "tsx --conditions=react-server scripts/import-posts.ts",
+    "db:seed:content": "npm run db:migrate && npm run import:posts",
+    "admin:create": "tsx --conditions=react-server scripts/setup-admin.ts"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "better-auth": "^1.7.31",
     "drizzle-orm": "^0.45.4",
     "next": "^15.5.31",
+    "node-html-parser": "^9.0.22",
     "postgres": "^4.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

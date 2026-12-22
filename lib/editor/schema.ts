@@ -1,0 +1,167 @@
+/**
+ * Editor document schema (ProseMirror / Tiptap JSON), versioned.
+ * Single module: Task 10/11 extend it here. Pure (no server-only) so the editor client can import it.
+ */
+import { z } from "zod";
+
+export const DOC_SCHEMA_VERSION = 1 as const;
+
+/* ---------- shared attrs ---------- */
+export const textAlignSchema = z.enum(["left", "center", "right", "justify"]);
+const blockAttrsShape = {
+  textAlign: textAlignSchema.nullish(),
+  indent: z.number().int().min(0).max(8).nullish(),
+  lineHeight: z.string().max(16).nullish(),
+};
+export const blockAttrsSchema = z.object(blockAttrsShape);
+export type BlockAttrs = z.infer<typeof blockAttrsSchema>;
+
+/* ---------- marks ---------- */
+const safeHref = z
+  .string()
+  .max(2048)
+  .refine((h) => /^(https?:\/\/|mailto:|tel:|\/|#)/i.test(h.trim()), "link href must be http(s), mailto, tel, or a relative path");
+
+export const markSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("bold") }),
+  z.object({ type: z.literal("italic") }),
+  z.object({ type: z.literal("underline") }),
+  z.object({ type: z.literal("strike") }),
+  z.object({
+    type: z.literal("link"),
+    attrs: z.object({
+      href: safeHref,
+      target: z.enum(["_blank", "_self"]).nullish(),
+      rel: z.string().max(128).nullish(),
+    }),
+  }),
+  z.object({
+    type: z.literal("textStyle"),
+    attrs: z.object({
+      fontFamily: z.string().max(200).nullish(),
+      fontSize: z.string().max(24).nullish(),
+      color: z.string().max(64).nullish(),
+    }),
+  }),
+  z.object({ type: z.literal("highlight"), attrs: z.object({ color: z.string().max(64).nullish() }) }),
+]);
+export type Mark = z.infer<typeof markSchema>;
+
+/* ---------- media nodes ---------- */
+const mediaLayout = {
+  width: z.number().positive().nullish(),
+  widthUnit: z.enum(["px", "%"]).default("%"),
+  height: z.number().positive().nullish(),
+  align: z.enum(["left", "center", "right"]).default("center"),
+  wrap: z.boolean().default(false),
+  layout: z.enum(["inline", "block"]).default("block"),
+  fit: z.enum(["cover", "contain"]).default("cover"),
+};
+
+export const imageAttrsSchema = z.object({
+  mediaId: z.string().uuid(),
+  alt: z.string().default(""),
+  caption: z.string().nullish(),
+  ...mediaLayout,
+  aspectLocked: z.boolean().default(true),
+  crop: z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() }).nullish(),
+});
+export type ImageAttrs = z.infer<typeof imageAttrsSchema>;
+
+export const trackSchema = z.object({
+  mediaId: z.string().uuid(),
+  label: z.string().max(120),
+  srclang: z.string().max(16),
+  kind: z.enum(["subtitles", "captions", "descriptions", "chapters", "metadata"]).default("subtitles"),
+});
+export const videoAttrsSchema = z.object({
+  mediaId: z.string().uuid(),
+  posterId: z.string().uuid().nullish(),
+  caption: z.string().nullish(),
+  ...mediaLayout,
+  tracks: z.array(trackSchema).default([]),
+});
+export type VideoAttrs = z.infer<typeof videoAttrsSchema>;
+
+/* ---------- nodes ---------- */
+export interface TextNode { type: "text"; text: string; marks?: Mark[] }
+export interface DocNode {
+  type: string;
+  attrs?: Record<string, unknown>;
+  content?: DocNode[];
+  text?: string;
+  marks?: Mark[];
+}
+
+const textNode: z.ZodType<TextNode> = z.object({
+  type: z.literal("text"),
+  text: z.string().min(1),
+  marks: z.array(markSchema).optional(),
+});
+
+const lazyBlock = (): z.ZodType<DocNode> => blockNode;
+const inline = z.union([textNode, z.object({ type: z.literal("hardBreak") })]) as unknown as z.ZodType<DocNode>;
+const inlineContent = z.array(inline).optional();
+const blocks = z.array(z.lazy(lazyBlock));
+
+const paragraph = z.object({ type: z.literal("paragraph"), attrs: blockAttrsSchema.optional(), content: inlineContent });
+const heading = z.object({
+  type: z.literal("heading"),
+  attrs: z.object({ level: z.number().int().min(1).max(4), ...blockAttrsShape }),
+  content: inlineContent,
+});
+const listItem = z.object({ type: z.literal("listItem"), content: blocks });
+const bulletList = z.object({ type: z.literal("bulletList"), content: z.array(listItem).min(1) });
+const orderedList = z.object({
+  type: z.literal("orderedList"),
+  attrs: z.object({ start: z.number().int().min(0).default(1) }).optional(),
+  content: z.array(listItem).min(1),
+});
+const blockquote = z.object({ type: z.literal("blockquote"), content: blocks });
+const horizontalRule = z.object({ type: z.literal("horizontalRule") });
+const image = z.object({ type: z.literal("image"), attrs: imageAttrsSchema });
+const video = z.object({ type: z.literal("video"), attrs: videoAttrsSchema });
+const tableCell = z.object({
+  type: z.enum(["tableCell", "tableHeader"]),
+  attrs: z.object({ colspan: z.number().int().min(1).default(1), rowspan: z.number().int().min(1).default(1) }).optional(),
+  content: blocks,
+});
+const tableRow = z.object({ type: z.literal("tableRow"), content: z.array(tableCell).min(1) });
+const table = z.object({ type: z.literal("table"), content: z.array(tableRow).min(1) });
+
+export const blockNode: z.ZodType<DocNode> = z.union([
+  paragraph, heading, bulletList, orderedList, blockquote, horizontalRule, image, video, table,
+]) as unknown as z.ZodType<DocNode>;
+
+export const docSchema = z.object({
+  type: z.literal("doc"),
+  content: z.array(blockNode).default([]),
+});
+export type Doc = { type: "doc"; content: DocNode[] };
+
+/** Stored envelope: draft/revision rows keep docVersion separately; this is for API payloads. */
+export const versionedDocSchema = z.object({ schemaVersion: z.literal(DOC_SCHEMA_VERSION), doc: docSchema });
+
+export function parseDoc(input: unknown): Doc {
+  return docSchema.parse(input) as Doc;
+}
+export function safeParseDoc(input: unknown) {
+  return docSchema.safeParse(input);
+}
+export const emptyDoc = (): Doc => ({ type: "doc", content: [] });
+
+/** All media ids referenced by a doc (for publish-time media visibility). */
+export function collectMediaIds(doc: { content?: DocNode[] }): string[] {
+  const ids = new Set<string>();
+  const walk = (n: DocNode) => {
+    const a = n.attrs as Record<string, unknown> | undefined;
+    if ((n.type === "image" || n.type === "video") && a) {
+      if (typeof a.mediaId === "string") ids.add(a.mediaId);
+      if (typeof a.posterId === "string") ids.add(a.posterId);
+      if (Array.isArray(a.tracks)) for (const t of a.tracks) if (t && typeof (t as { mediaId?: unknown }).mediaId === "string") ids.add((t as { mediaId: string }).mediaId);
+    }
+    n.content?.forEach(walk);
+  };
+  doc.content?.forEach(walk);
+  return [...ids];
+}
