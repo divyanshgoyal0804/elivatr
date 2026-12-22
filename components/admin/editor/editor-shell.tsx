@@ -174,8 +174,10 @@ export function EditorShell({ post }: { post: EditorPost }) {
       if (e.key.toLowerCase() === "s") { e.preventDefault(); void save(); }
       else if (e.key.toLowerCase() === "k" && editor?.isFocused) { e.preventDefault(); setLinkOpen(true); }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    // Capture phase: the media caption / alt-text inputs stop keydown propagation, which would otherwise swallow Cmd/Ctrl+S
+    // while the caret is in one of them (the shortcut then silently did nothing).
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
   }, [save, editor]);
 
   async function loadLatest() {

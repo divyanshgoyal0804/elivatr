@@ -212,15 +212,18 @@ const EXCL = {
   noText: "no text",
   notBuilt: "route intentionally not built",
   demo: "theme demo / template / orphan page",
-  sidebar: "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)",
+  sidebar: "WordPress sidebar widget that is not rebuilt (archives/meta/calendar)",
+  authorCard: "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)",
 };
 /** Source images deliberately not reproduced (each is a design/owner decision recorded in REPORT / task reports). */
 const MEDIA_DOCUMENTED: Record<string, string> = {
   "2025-06-robin-spielmann-591331-unsplash": "decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")",
   "2025-07-edgar-chaparro-1056818-unsplash": "decorative stock Unsplash section background on /case-studies/ (same ruling; no copy depends on it)",
-  "2025-08-nasha-nawab": "second crop of the Nasha Nawab artwork used only in the live home work swiper; the new Work strip shows the project's own tile image (Nasha-Nawab-2)",
 };
-const SIDEBAR = /^#(categories|recent-posts|search|tag_cloud|mk_about_author_wid|archives|meta|calendar)[-\w]*/;
+/** Sidebar widgets rebuilt by components/site/blog/sidebar.tsx (lead ruling): checked like any other block, not excluded. */
+const SIDEBAR_LIVE = /^#(categories|recent-posts|search|tag_cloud)[-\w]*/;
+const AUTHOR_CARD = /^#mk_about_author_wid[-\w]*/;
+const SIDEBAR = /^#(archives|meta|calendar)[-\w]*|^#mk_about_author_wid[-\w]*/;
 
 function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult[] {
   const results: PageResult[] = [];
@@ -263,6 +266,7 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
     for (const b of blocks) {
       const role = b.role;
       if (b.context === "head" || b.hiddenState === "head") { ex(EXCL.head, b); continue; }
+      if (AUTHOR_CARD.test(b.selector)) { ex(EXCL.authorCard, b); continue; }
       if (SIDEBAR.test(b.selector)) { ex(EXCL.sidebar, b); continue; }
       if (["image", "background-image", "icon", "file-link", "social-image", "embed"].includes(role)) { ex(EXCL.mediaRole, b); continue; }
       const t = norm(b.text);
@@ -279,6 +283,7 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
 
     // ----- added wording (visible blocks only; hidden ones listed only if not explained too)
     const seenAdded = new Set<string>();
+    const sidebarTexts = new Set(manifest.filter((m) => SIDEBAR_LIVE.test(m.selector) && m.text).map((m) => lower(norm(m.text))));
     for (const [vp, pg] of [["desktop", d], ["phone", ph]] as const) {
       for (const b of pg.blocks) {
         if (!b.text || b.role === "option" && false) continue;
@@ -291,6 +296,7 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
         const parts = lt.length >= 2 && mAll.length < 4000 && composedOf(lt, manifestTexts);
         if (parts) continue;
         seenAdded.add(lt);
+        if (sidebarTexts.has(lt)) { (r.addedExplained["blog sidebar wording (source label from the live sidebar; the lead ruling renders it on /blog/ too)"] ??= []).push(b.text); continue; }
         if (systemSet.has(lt) || SYSTEM_TEXT.some((s) => lower(s) === lt)) { (r.addedExplained["documented new system text"] ??= []).push(b.text); continue; }
         if ([...d.hiddenText, ...ph.hiddenText].some((h) => lower(h) === lt)) {
           const src = manifest.find((m) => lower(norm(m.text)) === lt);

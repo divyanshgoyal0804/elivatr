@@ -5,7 +5,7 @@ export const ADMIN = { email: "e2e-admin@example.test", name: "E2E Admin", passw
 export const FIXTURE_FILE = "test-results/fixtures.json";
 
 export default async function globalSetup() {
-  fs.rmSync(".next/cache/images", { recursive: true, force: true }); // stale optimizer entries for re-seeded media ids
+  fs.rmSync(`${process.env.NEXT_DIST_DIR || ".next"}/cache/images`, { recursive: true, force: true }); // stale optimizer entries for re-seeded media ids
   const env = { ...process.env, DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://elivatr:elivatr@localhost:5433/elivatr_test", ADMIN_EMAIL: ADMIN.email, ADMIN_NAME: ADMIN.name, ADMIN_PASSWORD: ADMIN.password };
   const run = (args: string[]) => execFileSync("npx", args, { env, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
   run(["drizzle-kit", "migrate"]);

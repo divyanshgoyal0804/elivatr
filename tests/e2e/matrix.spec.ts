@@ -240,7 +240,10 @@ test.describe("keyboard only", () => {
           return { id: `${el.tagName.toLowerCase()}${el.id ? "#" + el.id : ""}.${(el.className?.toString() ?? "").split(" ")[0]}|${(el.textContent ?? "").trim().slice(0, 24) || el.getAttribute("aria-label") || el.getAttribute("href") || ""}`, ring: ring || wrapRing || afterRing, inView: r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth, hidden, focusVisible: el.matches(":focus-visible") };
         });
         if (!info) { if (i > 3 && seen.size > 3) break; continue; } // focus left the page (browser UI) → full cycle
-        if (info.id === last) { if (++sameCount >= 3) { problems.push(`trap on ${info.id}`); break; } } else sameCount = 0;
+        // A cross-origin iframe (the map) keeps `activeElement` on the <iframe> while Tab moves through ITS focusable controls, so a few
+        // repeats are normal; how many depends on how much of the embed has loaded. A real trap never leaves it.
+        const limit = info.id.startsWith("iframe") ? 40 : 3;
+        if (info.id === last) { if (++sameCount >= limit) { problems.push(`trap on ${info.id}`); break; } } else sameCount = 0;
         last = info.id;
         if (seen.has(info.id) && seen.size > 6 && [...seen][0] === info.id) break; // wrapped around to the first stop
         seen.add(info.id);
@@ -273,6 +276,10 @@ test.describe("console, images, layout shift", () => {
       for (const route of PUBLIC_ROUTES) {
         current = `${route} @${width}`;
         await go(page, route);
+        // Let hydration finish first: flipping `loading` on SSR'd <img>s while React is still hydrating is itself a hydration
+        // mismatch (#418) on slower/loaded runs, which is a test artefact rather than a page defect.
+        await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
+        await page.waitForTimeout(400);
         // force lazy images, scroll through, then require every <img> decoded
         await page.evaluate(async () => {
           document.querySelectorAll<HTMLImageElement>("img[loading=lazy]").forEach((i) => { i.loading = "eager"; });

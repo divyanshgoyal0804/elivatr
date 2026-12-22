@@ -16,5 +16,27 @@
   "archiveMeta": {
     "text": "December 12, 2026Social Media Marketingby Elivatr",
     "src": "author--elivatr.meta.d781b62d"
+  },
+  "sidebar": {
+    "categories": {
+      "text": "Categories",
+      "src": "author--elivatr.heading.9c871072"
+    },
+    "recentPosts": {
+      "text": "Recent Posts",
+      "src": "author--elivatr.heading.7a1e92a1"
+    },
+    "search": {
+      "text": "Search",
+      "src": "author--elivatr.heading.daa646e1"
+    },
+    "tags": {
+      "text": "Tags",
+      "src": "author--elivatr.heading.8fe020ab"
+    },
+    "searchPlaceholder": {
+      "text": "keywords...",
+      "src": "author--elivatr.label.e9d5a7ae"
+    }
   }
 }

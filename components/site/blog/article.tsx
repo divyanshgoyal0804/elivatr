@@ -3,9 +3,10 @@ import { editorFontVars } from "@/lib/editor/fonts";
 import { renderDoc } from "@/lib/editor/renderer";
 import { formatPostDate } from "@/lib/format";
 import type { PublishedPost } from "@/lib/posts/public";
+import { BlogSidebar } from "./sidebar";
 
 /** Editorial article: quiet single reading column, no scroll effects. */
-export function Article({ post }: { post: PublishedPost }) {
+export async function Article({ post }: { post: PublishedPost }) {
   const { meta } = post;
   const media = new Map(Object.entries(post.media));
   const cover = meta.coverMediaId ? media.get(meta.coverMediaId) : undefined;
@@ -38,6 +39,9 @@ export function Article({ post }: { post: PublishedPost }) {
             </header>
             <div className="doc col-span-4 mt-10 md:col-span-10 md:col-start-2 lg:col-span-6 lg:col-start-4">
               {renderDoc(post.doc, { media })}
+            </div>
+            <div className="col-span-4 md:col-span-10 md:col-start-2 lg:col-span-3 lg:col-start-10 lg:row-start-2">
+              <BlogSidebar />
             </div>
           </div>
         </div>

@@ -231,12 +231,12 @@ test("disallowed types and oversize files are rejected before any byte is upload
 });
 
 test("cancel aborts the transfer and removes the pending row + object", async () => {
-  const before = Number((await sql`select count(*)::int as n from media where status = 'pending'`)[0]!.n);
   const r = await upload({ name: "cancel-me.mp4", type: "video/mp4", zeros: 80 * 1024 * 1024, abortOnProgress: true });
   expect(r.ok).toBe(false);
   expect(r.error).toMatchObject({ code: "aborted" });
   await expect.poll(async () => (await sql`select count(*)::int as n from media where filename = 'cancel-me.mp4'`)[0]!.n, { timeout: 10_000 }).toBe(0);
-  expect(Number((await sql`select count(*)::int as n from media where status = 'pending'`)[0]!.n)).toBe(before);
+  // scoped to this file: specs run in parallel and other tests legitimately hold pending rows of their own
+  expect(Number((await sql`select count(*)::int as n from media where status = 'pending' and filename = 'cancel-me.mp4'`)[0]!.n)).toBe(0);
 });
 
 test("files over 100MB use multipart upload (16MB parts) and still verify", async () => {

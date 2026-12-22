@@ -18,7 +18,10 @@ const PHONE_Q =
 /** Original: panels travel 1.186px per scrolled px. */
 const PX_PER_SCROLL = 1.19;
 /** Word timeline in progress units: cascade-in, fill sweep (R→L), trim (R→L), lift-out. */
-const T = { rise: 0.08, fillEnd: 0.38, trimEnd: 0.88 };
+const T = { rise: 0.08, fillEnd: 0.38, trimEnd: 0.8 };
+/** The pin releases while this share of the viewport width of the last panel is still on screen, so the lift-out
+ *  overlaps the last panel's exit and no pinned frame is ever empty; the stage then scrolls away with that panel in it. */
+const TAIL_VW = 0.2;
 
 const NOSCRIPT_CSS = `.svc .svc__stage{height:auto!important;overflow:visible!important}
 .svc .svc__word-wrap{position:relative!important;inset:auto!important;top:auto!important;height:auto!important;padding:clamp(2.5rem,6vw,5rem) var(--gutter) 2rem!important;display:grid!important}
@@ -91,7 +94,7 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
         const viewW = () => stage.clientWidth;
         const trackW = () => track.scrollWidth;
         const stageH = () => stage.clientHeight;
-        const travel = () => viewW() + trackW();
+        const travel = () => viewW() + trackW() - Math.round(TAIL_VW * viewW());
 
         const fit = () => {
           const hh = header ? header.offsetHeight : 68;
@@ -179,7 +182,7 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
           { r: 100, duration: T.trimEnd - T.fillEnd, onUpdate: applyMask, immediateRender: false },
           T.fillEnd,
         );
-        // 4) letters lift out
+        // 4) letters lift out (overlaps the last panel's exit; ends exactly when the pin releases)
         tl.fromTo(
           chars,
           { y: 0 },
@@ -205,7 +208,7 @@ export function ServicesStage({ heading, panels }: { heading: string; panels: Se
           tl.fromTo(
             track,
             { x: () => viewW() },
-            { x: () => -trackW(), duration: 1, immediateRender: true },
+            { x: () => viewW() - travel(), duration: 1, immediateRender: true },
             0,
           );
           const headerH = () => (header ? header.offsetHeight : 68);

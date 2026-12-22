@@ -55,8 +55,12 @@ async function handle(req: Request, { params }: { params: Promise<{ id: string; 
     const obj = await getObject(key, range ? `bytes=${range.start}-${range.end}` : undefined);
     if (!obj.Body) return notFound();
     return new Response(obj.Body.transformToWebStream(), { status, headers });
-  } catch {
-    return notFound();
+  } catch (e) {
+    // A missing object is a 404; any other storage failure must not masquerade as one (it is retryable and would be cached as "gone").
+    const name = (e as { name?: string }).name;
+    if (name === "NoSuchKey" || name === "NotFound") return notFound();
+    console.error("media: storage read failed", key, name, (e as Error).message);
+    return new Response("Storage unavailable", { status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "2" } });
   }
 }
 

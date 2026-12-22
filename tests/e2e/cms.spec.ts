@@ -76,8 +76,9 @@ test.describe("public blog", () => {
   test("/blog/ lists the imported posts", async ({ page }) => {
     await page.goto("/blog/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Discover The Industry Insights");
-    await expect(page.getByRole("link", { name: "How to Choose the Right Social Media Marketing Agency in Noida" })).toBeVisible();
-    await expect(page.getByRole("link", { name: "Social Media Marketing Agency in Noida", exact: true })).toBeVisible();
+    const cards = page.locator("main article"); // the sidebar's Recent Posts repeats these links
+    await expect(cards.getByRole("link", { name: "How to Choose the Right Social Media Marketing Agency in Noida" })).toBeVisible();
+    await expect(cards.getByRole("link", { name: "Social Media Marketing Agency in Noida", exact: true })).toBeVisible();
     await expect(page.getByText("december 12, 2026", { exact: false })).toBeVisible();
     await expect(page.getByText("read more").first()).toBeVisible();
   });

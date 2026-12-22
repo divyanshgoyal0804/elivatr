@@ -10,7 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return { title: seo?.title, description: seo?.description ?? undefined, alternates: { canonical: `/blog/page/${page}/` } };
 }
 
-export default async function BlogPaged({ params }: { params: Promise<{ page: string }> }) {
+export default async function BlogPaged({ params, searchParams }: { params: Promise<{ page: string }>; searchParams: Promise<{ s?: string | string[] }> }) {
   const { page } = await params;
-  return <ArchiveView filter={{ kind: "all" }} page={Number(page)} paged />;
+  const s = (await searchParams).s;
+  return <ArchiveView filter={{ kind: "all" }} page={Number(page)} paged search={s === undefined ? undefined : Array.isArray(s) ? (s[0] ?? "") : s} />;
 }

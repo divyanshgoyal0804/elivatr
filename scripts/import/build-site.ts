@@ -188,8 +188,16 @@ export function buildSite(): void {
   const mappedTexts = new Set([...seenT]);
   for (const b of H) if ((b.role === "testimonial" || b.role === "attribution") && (mappedTexts.has(b.text) || testimonials.some((t) => [t.name, t.title].some((x) => (x as Ref | null)?.text === b.text)))) used.add(b.id);
   const logoImgs = homeMedia.filter((m) => m.media?.kind === "img" && m.selector.includes('[data-id="26db8f3"]'));
+  /** Hero dual slider. Its second swiper (`#swiper-wrapper-30d6b598d3512c52`) repeats work images shown elsewhere, except the
+   *  Nasha-Nawab crop, which exists nowhere else on the page: keep that slide, paired with the Chandigarh slide it sat beside. */
+  const heroSlider = () => {
+    const main = homeMedia.filter((m) => m.selector.includes('[data-id="66c26bca"]') && m.media?.kind === "img").map(media);
+    const nasha = homeMedia.find((m) => m.selector.startsWith("#swiper-wrapper-30d6b598d3512c52") && m.media?.kind === "img" && /2025-08-Nasha-Nawab\.webp$/.test(m.media.localPath ?? ""));
+    if (nasha) main.splice(2, 0, media(nasha));
+    return main;
+  };
   const homeObj = {
-    hero: { heading: T(H[0]!), subheading: T(H[1]!), slider: homeMedia.filter((m) => m.selector.includes('[data-id="66c26bca"]') && m.media?.kind === "img").map(media) },
+    hero: { heading: T(H[0]!), subheading: T(H[1]!), slider: heroSlider() },
     core: { label: T(hb((b) => b.text === "At Core", "At Core")), text: T(hb((b) => b.text.startsWith("We’re passionate brand builders"), "core text")), link: link(hb((b) => b.text === "Know Our Culture", "Know Our Culture")) },
     servicesHeading: svcHeads.map((b) => ({ ...T(b), surface: b.surface })),
     /** homepage pinned-stage panels — independent of navigation.services */

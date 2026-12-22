@@ -8,10 +8,13 @@ import * as schema from "@/lib/db/schema";
 
 export const MIN_PASSWORD_LENGTH = 12;
 
-/** Exact match on the parsed database name (a substring check would also match e.g. `elivatr_test_prod`). */
+/**
+ * Exact match on the parsed database name: `elivatr_test` or an isolated variant such as `elivatr_test_w2`
+ * (lowercase alphanumeric suffix only, so `elivatr_test_prod-x` / `elivatr_prod` never match).
+ */
 export function isTestDatabase(url: string | undefined): boolean {
   try {
-    return !!url && new URL(url).pathname === "/elivatr_test";
+    return !!url && /^\/elivatr_test(_[a-z0-9]+)?$/.test(new URL(url).pathname);
   } catch {
     return false;
   }

@@ -9,17 +9,17 @@
 
 | Check | Count |
 | --- | ---: |
-| Manifest blocks compared (visible, text, built routes) | 1572 |
-| … matched as a rendered block | 1547 |
-| … matched inside a differently-structured block (text present, block boundaries differ) | 25 |
+| Manifest blocks compared (visible, text, built routes) | 1640 |
+| … matched as a rendered block | 1613 |
+| … matched inside a differently-structured block (text present, block boundaries differ) | 27 |
 | **… missing from new site** | **0** |
 | CSS-hidden source blocks also present on new site | 763 |
 | CSS-hidden source blocks absent on new site (excluded, listed in the JSON) | 626 |
 | **New-site wording not in manifest (unexplained)** | **0** |
-| New-site wording explained (system text etc.) | 35 |
-| Links checked / ok / differing | 1305 / 1294 / 11 |
+| New-site wording explained (system text etc.) | 40 |
+| Links checked / ok / differing | 1336 / 1325 / 11 |
 | … differing and NOT a documented mapping | 0 |
-| Media (source files) checked / present / missing | 130 / 126 / 0 |
+| Media (source files) checked / present / missing | 130 / 127 / 0 |
 | Redirects checked / ok | 7 / 7 |
 | Anonymous public checks ok | 4 / 4 |
 
@@ -32,20 +32,20 @@
 | 2026--12 | /2026/12/ (redirect) | 0 | 227 | 0 | 0 | 0 | 0 | 0/0 | 0/0 | 0 | 0/0 |
 | 2026--12--12 | /2026/12/12/ (redirect) | 0 | 227 | 0 | 0 | 0 | 0 | 0/0 | 0/0 | 0 | 0/0 |
 | about | /about/ | 200 | 217 | 120 | 105 | 15 | 0 | 23/0 | 0/1 | 0 | 0/0 |
-| author--elivatr | /author/elivatr/ | 200 | 228 | 28 | 27 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
-| author--thegauravpy | /author/thegauravpy/ | 200 | 278 | 28 | 27 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
-| blog | /blog/ | 200 | 92 | 28 | 26 | 2 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| author--elivatr | /author/elivatr/ | 200 | 228 | 38 | 37 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
+| author--thegauravpy | /author/thegauravpy/ | 200 | 278 | 38 | 37 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
+| blog | /blog/ | 200 | 92 | 28 | 26 | 2 | 0 | 23/0 | 0/6 | 0 | 0/0 |
 | blum-ice-cream | /blum-ice-cream/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | brand-identity | /brand-identity/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | career | /career/ | 200 | 99 | 38 | 38 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | case-studies | /case-studies/ | 200 | 93 | 23 | 23 | 0 | 0 | 25/2 | 0/1 | 0 | 0/0 |
-| category--social-media-marketing | /category/social-media-marketing/ | 200 | 233 | 32 | 30 | 2 | 0 | 30/114 | 0/1 | 0 | 0/0 |
+| category--social-media-marketing | /category/social-media-marketing/ | 200 | 233 | 42 | 40 | 2 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | chandigarh-sweets-packging-design | /chandigarh-sweets-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | contact | /contact/ | 200 | 105 | 43 | 43 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
 | fineart-packaging-design | /fineart-packaging-design/ | 200 | 84 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | google-meta-ads | /google-meta-ads/ | 200 | 157 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | home | / | 200 | 293 | 125 | 123 | 2 | 0 | 15/0 | 0/6 | 0 | 0/0 |
-| how-to-choose-the-right-social-media-marketing-agency-in-noida | /how-to-choose-the-right-social-media-marketing-agency-in-noida/ | 200 | 226 | 142 | 142 | 0 | 0 | 29/0 | 0/1 | 1 | 0/0 |
+| how-to-choose-the-right-social-media-marketing-agency-in-noida | /how-to-choose-the-right-social-media-marketing-agency-in-noida/ | 200 | 226 | 151 | 150 | 1 | 0 | 29/0 | 0/1 | 1 | 0/0 |
 | nasha-nawab-whisky-packging-design | /nasha-nawab-whisky-packging-design/ | 200 | 82 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | packaging-design | /packaging-design/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | portfolio-item--about-intraglobe | /portfolio-item/about-intraglobe/ | 200 | 110 | 41 | 41 | 0 | 0 | 23/0 | 0/1 | 3 | 0/0 |
@@ -54,9 +54,9 @@
 | saldah-whisky-packging-design | /saldah-whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | seo | /seo/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | social-media-marketing | /social-media-marketing/ | 200 | 197 | 80 | 80 | 0 | 0 | 30/0 | 0/1 | 0 | 0/0 |
-| social-media-marketing-agency-in-noida-2 | /social-media-marketing-agency-in-noida-2/ | 200 | 294 | 162 | 162 | 0 | 0 | 36/0 | 0/1 | 7 | 0/0 |
-| tag--social-media-marketing | /tag/social-media-marketing/ | 200 | 277 | 28 | 27 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
-| tag--social-media-marketing-agency-in-noida | /tag/social-media-marketing-agency-in-noida/ | 200 | 227 | 28 | 27 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
+| social-media-marketing-agency-in-noida-2 | /social-media-marketing-agency-in-noida-2/ | 200 | 294 | 171 | 170 | 1 | 0 | 36/0 | 0/1 | 7 | 0/0 |
+| tag--social-media-marketing | /tag/social-media-marketing/ | 200 | 277 | 38 | 37 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
+| tag--social-media-marketing-agency-in-noida | /tag/social-media-marketing-agency-in-noida/ | 200 | 227 | 38 | 37 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | terms-of-service | /terms-of-service/ | 200 | 132 | 67 | 67 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
 | website-development | /website-development/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | whisky-packging-design | /whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
@@ -64,42 +64,42 @@
 
 ## Exclusions (counts by category, every page)
 
-| Page | documented clone (clones.json canonical) | CSS-hidden / hidden-state duplicate in source (reported separately, not required) | head metadata (title/og/description – checked in the Head section) | media block (checked in the media section) | no text | route intentionally not built | theme demo / template / orphan page | WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026--09 | 0 | 0 | 0 | 0 | 0 | 277 | 0 | 0 |
-| 2026--09--25 | 0 | 0 | 0 | 0 | 0 | 277 | 0 | 0 |
-| 2026--12 | 0 | 0 | 0 | 0 | 0 | 227 | 0 | 0 |
-| 2026--12--12 | 0 | 0 | 0 | 0 | 0 | 227 | 0 | 0 |
-| about | 0 | 0 | 12 | 43 | 19 | 0 | 0 | 0 |
-| author--elivatr | 0 | 114 | 10 | 8 | 21 | 0 | 0 | 17 |
-| author--thegauravpy | 0 | 141 | 10 | 25 | 27 | 0 | 0 | 17 |
-| blog | 0 | 0 | 12 | 9 | 20 | 0 | 0 | 0 |
-| blum-ice-cream | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 |
-| brand-identity | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 |
-| career | 0 | 0 | 12 | 8 | 18 | 0 | 0 | 0 |
-| case-studies | 0 | 2 | 12 | 11 | 20 | 0 | 0 | 0 |
-| category--social-media-marketing | 0 | 114 | 9 | 9 | 22 | 0 | 0 | 17 |
-| chandigarh-sweets-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 |
-| contact | 0 | 0 | 12 | 9 | 18 | 0 | 0 | 0 |
-| fineart-packaging-design | 0 | 0 | 11 | 11 | 18 | 0 | 0 | 0 |
-| google-meta-ads | 0 | 0 | 12 | 30 | 24 | 0 | 0 | 0 |
-| home | 0 | 0 | 12 | 98 | 43 | 0 | 0 | 0 |
-| how-to-choose-the-right-social-media-marketing-agency-in-noida | 0 | 0 | 11 | 8 | 20 | 0 | 0 | 16 |
-| nasha-nawab-whisky-packging-design | 0 | 0 | 11 | 9 | 18 | 0 | 0 | 0 |
-| packaging-design | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 |
-| portfolio-item--about-intraglobe | 0 | 0 | 11 | 16 | 19 | 0 | 0 | 0 |
-| privacy-policy | 0 | 0 | 10 | 6 | 20 | 0 | 0 | 0 |
-| saldah-ad-whisky-packaging | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 |
-| saldah-whisky-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 |
-| seo | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 |
-| social-media-marketing | 0 | 0 | 12 | 51 | 24 | 0 | 0 | 0 |
-| social-media-marketing-agency-in-noida-2 | 0 | 0 | 11 | 43 | 26 | 0 | 0 | 16 |
-| tag--social-media-marketing | 0 | 141 | 9 | 25 | 27 | 0 | 0 | 17 |
-| tag--social-media-marketing-agency-in-noida | 0 | 114 | 9 | 8 | 21 | 0 | 0 | 17 |
-| terms-of-service | 0 | 0 | 10 | 6 | 20 | 0 | 0 | 0 |
-| website-development | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 |
-| whisky-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 |
-| work | 0 | 0 | 11 | 13 | 32 | 0 | 0 | 0 |
+| Page | documented clone (clones.json canonical) | CSS-hidden / hidden-state duplicate in source (reported separately, not required) | head metadata (title/og/description – checked in the Head section) | media block (checked in the media section) | no text | route intentionally not built | theme demo / template / orphan page | WordPress sidebar widget that is not rebuilt (archives/meta/calendar) | template-filler "about author" sidebar card (lead ruling: excluded, lorem ipsum) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026--09 | 0 | 0 | 0 | 0 | 0 | 277 | 0 | 0 | 0 |
+| 2026--09--25 | 0 | 0 | 0 | 0 | 0 | 277 | 0 | 0 | 0 |
+| 2026--12 | 0 | 0 | 0 | 0 | 0 | 227 | 0 | 0 | 0 |
+| 2026--12--12 | 0 | 0 | 0 | 0 | 0 | 227 | 0 | 0 | 0 |
+| about | 0 | 0 | 12 | 43 | 19 | 0 | 0 | 0 | 0 |
+| author--elivatr | 0 | 114 | 10 | 8 | 21 | 0 | 0 | 0 | 7 |
+| author--thegauravpy | 0 | 141 | 10 | 25 | 27 | 0 | 0 | 0 | 7 |
+| blog | 0 | 0 | 12 | 9 | 20 | 0 | 0 | 0 | 0 |
+| blum-ice-cream | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 | 0 |
+| brand-identity | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 | 0 |
+| career | 0 | 0 | 12 | 8 | 18 | 0 | 0 | 0 | 0 |
+| case-studies | 0 | 2 | 12 | 11 | 20 | 0 | 0 | 0 | 0 |
+| category--social-media-marketing | 0 | 114 | 9 | 9 | 22 | 0 | 0 | 0 | 7 |
+| chandigarh-sweets-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 | 0 |
+| contact | 0 | 0 | 12 | 9 | 18 | 0 | 0 | 0 | 0 |
+| fineart-packaging-design | 0 | 0 | 11 | 11 | 18 | 0 | 0 | 0 | 0 |
+| google-meta-ads | 0 | 0 | 12 | 30 | 24 | 0 | 0 | 0 | 0 |
+| home | 0 | 0 | 12 | 98 | 43 | 0 | 0 | 0 | 0 |
+| how-to-choose-the-right-social-media-marketing-agency-in-noida | 0 | 0 | 11 | 8 | 20 | 0 | 0 | 0 | 7 |
+| nasha-nawab-whisky-packging-design | 0 | 0 | 11 | 9 | 18 | 0 | 0 | 0 | 0 |
+| packaging-design | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 | 0 |
+| portfolio-item--about-intraglobe | 0 | 0 | 11 | 16 | 19 | 0 | 0 | 0 | 0 |
+| privacy-policy | 0 | 0 | 10 | 6 | 20 | 0 | 0 | 0 | 0 |
+| saldah-ad-whisky-packaging | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 | 0 |
+| saldah-whisky-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 | 0 |
+| seo | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 | 0 |
+| social-media-marketing | 0 | 0 | 12 | 51 | 24 | 0 | 0 | 0 | 0 |
+| social-media-marketing-agency-in-noida-2 | 0 | 0 | 11 | 43 | 26 | 0 | 0 | 0 | 7 |
+| tag--social-media-marketing | 0 | 141 | 9 | 25 | 27 | 0 | 0 | 0 | 7 |
+| tag--social-media-marketing-agency-in-noida | 0 | 114 | 9 | 8 | 21 | 0 | 0 | 0 | 7 |
+| terms-of-service | 0 | 0 | 10 | 6 | 20 | 0 | 0 | 0 | 0 |
+| website-development | 0 | 0 | 12 | 32 | 24 | 0 | 0 | 0 | 0 |
+| whisky-packging-design | 0 | 0 | 11 | 10 | 18 | 0 | 0 | 0 | 0 |
+| work | 0 | 0 | 11 | 13 | 32 | 0 | 0 | 0 | 0 |
 
 Documented clones (clones.json): 2739 duplicates of 1049 canonical blocks – excluded from the manifest block list by construction, and also accepted as source wording in the "added" check.
 Routes intentionally not built (permanent redirect to /blog/): /2026/09/, /2026/09/25/, /2026/12/, /2026/12/12/.
@@ -147,6 +147,12 @@ None.
   - "Skip to main content" (website-development)
   - "Skip to main content" (whisky-packging-design)
   - "Skip to main content" (work)
+- **blog sidebar wording (source label from the live sidebar; the lead ruling renders it on /blog/ too)** (5):
+  - "Categories" (blog)
+  - "Recent Posts" (blog)
+  - "Search" (blog)
+  - "Tags" (blog)
+  - "keywords..." (blog)
 - **visually-hidden accessible name (screen-reader only; text traced to /saldah-whisky-packging-design/ heading)** (1):
   - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (home)
 - **visually-hidden accessible name (screen-reader only; text traced to /nasha-nawab-whisky-packging-design/ heading)** (1):
@@ -809,7 +815,6 @@ None.
 
 - **about** 2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: "imported as a source asset only; flag for design before reuse")
 - **case-studies** 2025-07-edgar-chaparro-1056818-unsplash (background) — decorative stock Unsplash section background on /case-studies/ (same ruling; no copy depends on it)
-- **home** 2025-08-nasha-nawab (img) — second crop of the Nasha Nawab artwork used only in the live home work swiper; the new Work strip shows the project's own tile image (Nasha-Nawab-2)
 - **home** 2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: "imported as a source asset only; flag for design before reuse")
 
 ## (a2) Matched inside a differently-structured block (text present, block boundaries differ)
@@ -837,6 +842,8 @@ None.
 - **category--social-media-marketing** "September 25, 2026Social Media Marketingby Elivatr Creative Agency"
 - **home** "December 12, 2026Social Media Marketing"
 - **home** "+91 9310766684 hello@elivatr.com"
+- **how-to-choose-the-right-social-media-marketing-agency-in-noida** "Social Media Marketing Social Media Marketing Agency in Noida"
+- **social-media-marketing-agency-in-noida-2** "Social Media Marketing Social Media Marketing Agency in Noida"
 - **tag--social-media-marketing** "September 25, 2026Social Media Marketingby Elivatr Creative Agency"
 - **tag--social-media-marketing-agency-in-noida** "December 12, 2026Social Media Marketingby Elivatr"
 

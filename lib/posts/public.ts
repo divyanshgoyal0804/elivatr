@@ -82,6 +82,48 @@ export const getTermName = unstable_cache(
   { tags: [POSTS_TAG], revalidate: FALLBACK_REVALIDATE },
 );
 
+/** Escape `%`, `_` and `\` so user input is matched literally by ILIKE. */
+export const escapeLike = (term: string) => term.replace(/[\\%_]/g, (c) => `\\${c}`);
+
+/**
+ * GET /blog/?s=term — server-side ILIKE over the PUBLISHED revision only: title, excerpt and body text (every `text`
+ * node of the doc). Never reads drafts. Not cached: the term is unbounded user input.
+ */
+export async function searchPosts(rawTerm: string, page: number, pageSize = PAGE_SIZE) {
+  const term = rawTerm.trim().slice(0, 100);
+  if (!term) return { items: [] as PostCard[], total: 0, page, pageSize, pages: 1 };
+  const like = `%${escapeLike(term)}%`;
+  const db = getDb();
+  const match = sql`(${postRevisions.meta}->>'title' ilike ${like} or ${postRevisions.meta}->>'excerpt' ilike ${like} or jsonb_path_query_array(${postRevisions.doc}, 'strict $.**.text')::text ilike ${like})`;
+  const where = and(published(), match);
+  const from = db.select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId));
+  const rows = await from.where(where).orderBy(desc(posts.publishedAt), desc(posts.id)).limit(pageSize).offset((page - 1) * pageSize);
+  const [{ n } = { n: 0 }] = await db.select({ n: sql<number>`count(*)::int` }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId)).where(where);
+  return { items: rows.map(toCard), total: n, page, pageSize, pages: Math.max(1, Math.ceil(n / pageSize)) };
+}
+
+/** Blog sidebar data, derived from published posts only. */
+export const getSidebarData = unstable_cache(
+  async () => {
+    const db = getDb();
+    const rows = await db.select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId)).where(published()).orderBy(desc(posts.publishedAt), desc(posts.id));
+    const cats = new Map<string, string>();
+    const tags = new Map<string, string>();
+    for (const r of rows) {
+      if (r.meta.category) cats.set(r.meta.category.slug, r.meta.category.name);
+      for (const t of r.meta.tags) tags.set(t.slug, t.name);
+    }
+    const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name);
+    return {
+      categories: [...cats].map(([slug, name]) => ({ slug, name })).sort(byName),
+      tags: [...tags].map(([slug, name]) => ({ slug, name })).sort(byName),
+      recent: rows.slice(0, 5).map((r) => ({ slug: r.slug, title: r.meta.title })),
+    };
+  },
+  ["blog-sidebar"],
+  { tags: [POSTS_TAG], revalidate: FALLBACK_REVALIDATE },
+);
+
 /** Newest published posts (homepage). Shape is a contract with the homepage task. */
 export const getLatestPosts = unstable_cache(
   async (n: number): Promise<Array<Pick<PostCard, "slug" | "title" | "excerpt" | "publishedAt" | "coverMediaId" | "category">>> => {

@@ -57,7 +57,8 @@ describe("token / honeypot", () => {
   });
   it("min-time: too fast, ok, expired (2h), tampered", () => {
     const t0 = 1_700_000_000_000;
-    const tok = makeToken(SECRET, "contact", t0);
+    // fixed nonce: with a random one, the ".9" tamper below was a no-op whenever the nonce happened to start with 9
+    const tok = makeToken(SECRET, "contact", t0, "a".repeat(24));
     expect(verifyToken(SECRET, tok, "contact", t0 + 500)).toBe("too-fast");
     expect(verifyToken(SECRET, tok, "contact", t0 + 10_000)).toBe("ok");
     expect(verifyToken(SECRET, tok, "contact", t0 + 1.9 * 3600_000)).toBe("ok");

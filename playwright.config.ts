@@ -12,10 +12,16 @@ export default defineConfig({
   use: { baseURL: `http://localhost:${port}`, trace: "retain-on-failure" },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
   webServer: {
-    command: `npm run build && npx next start -p ${port}`,
+    // The tagged data cache (unstable_cache) is persisted under <dist>/cache/fetch-cache and outlives the server: after the
+    // DB is recreated it would serve the previous run's post list (old media ids -> 404). Start every run with it empty.
+    command: `npm run build && rm -rf "${process.env.NEXT_DIST_DIR || ".next"}/cache/fetch-cache" && npx next start -p ${port}`,
     // Tests always run against the isolated elivatr_test database.
     env: {
       DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://elivatr:elivatr@localhost:5433/elivatr_test",
+      ...(process.env.NEXT_DIST_DIR ? { NEXT_DIST_DIR: process.env.NEXT_DIST_DIR } : {}),
+      // pinned: a developer's .env.local may raise these, and the over-limit upload tests assume the documented defaults
+      UPLOAD_MAX_IMAGE_MB: "20",
+      UPLOAD_MAX_VIDEO_MB: "500",
       UV_THREADPOOL_SIZE: "16", // sharp conversions otherwise starve fs reads and stall page responses
       E2E_DISABLE_AUTH_RATE_LIMIT: "1",
       BETTER_AUTH_URL: `http://localhost:${port}`,

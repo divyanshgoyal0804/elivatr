@@ -53,7 +53,7 @@ test("new post opens to a focused title, Enter moves to the body", async () => {
   await page.keyboard.type("A calm editor for long articles");
   await page.keyboard.press("Enter");
   await expect(body()).toBeFocused();
-  await expect(stateText()).toHaveText(/Unsaved changes|Saving…/); // autosave may already be on its way
+  await expect(stateText()).toHaveText(/Unsaved changes|Saving…|Saved/); // the title blur flushes at once, so the autosave may already be done
   await page.keyboard.type("Hello brave new world");
   await page.keyboard.press("Enter");
   await page.keyboard.type("Second paragraph");
@@ -226,17 +226,18 @@ test("draft API validates: rejects unknown nodes, unsafe links and bad attrs; co
 /** Every static chunk file a route's build manifests can load: its entry files plus (via the client-reference manifest) lazily loaded ones. */
 function chunksFor(routeKeyPrefix: string, manifestDirs: string[]): string[] {
   const out = new Set<string>();
-  const app = JSON.parse(fs.readFileSync(".next/app-build-manifest.json", "utf8")) as { pages: Record<string, string[]> };
+  const app = JSON.parse(fs.readFileSync(path.join(DIST, "app-build-manifest.json"), "utf8")) as { pages: Record<string, string[]> };
   for (const [route, files] of Object.entries(app.pages)) if (route.startsWith(routeKeyPrefix)) files.filter((f) => f.endsWith(".js")).forEach((f) => out.add(f));
   for (const dir of manifestDirs) {
-    const f = path.join(".next/server/app", dir, "page_client-reference-manifest.js");
+    const f = path.join(DIST, "server/app", dir, "page_client-reference-manifest.js");
     if (!fs.existsSync(f)) continue;
     for (const m of fs.readFileSync(f, "utf8").matchAll(/static\/chunks\/[A-Za-z0-9_\-./()[\]%~]+?\.js/g)) out.add(m[0]);
   }
   return [...out];
 }
 const EDITOR_CODE = /prosemirror|@tiptap|tiptap/i;
-const chunkText = (rel: string) => { const f = path.join(".next", rel); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""; };
+const DIST = process.env.NEXT_DIST_DIR || ".next";
+const chunkText = (rel: string) => { const f = path.join(DIST, rel); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""; };
 
 test("bundle isolation: public routes ship no editor code, including lazily loaded chunks; the admin editor chunk does (positive control)", async ({ request }) => {
   // (a) what a visitor's browser downloads for real pages
@@ -255,7 +256,7 @@ test("bundle isolation: public routes ship no editor code, including lazily load
   for (const c of publicChunks) expect(chunkText(c), `public chunk ${c}`).not.toMatch(EDITOR_CODE);
   // (c) positive control: chunks that DO contain tiptap/prosemirror exist, and none of them is reachable from a public route
   const allChunks = (dir: string): string[] => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? allChunks(path.join(dir, e.name)) : e.name.endsWith(".js") ? [path.join(dir, e.name)] : []));
-  const editorChunks = allChunks(".next/static/chunks").filter((f) => EDITOR_CODE.test(fs.readFileSync(f, "utf8"))).map((f) => f.replace(/^\.next\//, ""));
+  const editorChunks = allChunks(path.join(DIST, "static/chunks")).filter((f) => EDITOR_CODE.test(fs.readFileSync(f, "utf8"))).map((f) => path.relative(DIST, f));
   expect(editorChunks.length, "the editor chunk must exist and contain tiptap (else this test proves nothing)").toBeGreaterThan(0);
   for (const c of publicChunks) expect(editorChunks, `public route chunk ${c}`).not.toContain(c);
   // (d) …and a real browser session on the editor does download it

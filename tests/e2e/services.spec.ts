@@ -79,10 +79,40 @@ test.describe("desktop 1440x900", () => {
     expect(await tr()).toBe(initial);
     const cardScales = await page.locator(".svc-panel__card").evaluateAll((els) => els.map((e) => getComputedStyle(e).transform));
     expect(cardScales.every((s) => s === "none" || s === "matrix(1, 0, 0, 1, 0, 0)")).toBe(true);
-    // the last panel clears the viewport by the time the pin releases
+    // the pin releases as the last panel clears: only its trailing edge (≤ 20% of the viewport) is still on screen…
     await scrollTo(page, start + len);
     const last = await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().right);
-    expect(last).toBeLessThanOrEqual(2);
+    expect(last).toBeGreaterThan(40);
+    expect(last).toBeLessThanOrEqual(1440 * 0.2 + 2);
+    // …and it is gone once the stage has scrolled a further viewport
+    await scrollTo(page, start + len + 900);
+    expect(await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().bottom)).toBeLessThan(0);
+  });
+
+  test("no pinned frame is ever empty: letters or a panel are on stage at every progress, forwards and in reverse", async ({ page }) => {
+    await ready(page);
+    const { start, len } = await pinRange(page);
+    const probe = () =>
+      page.evaluate(() => {
+        const stage = document.querySelector(".svc__stage")!.getBoundingClientRect();
+        const vw = window.innerWidth;
+        const panel = [...document.querySelectorAll(".svc-panel__card")].some((e) => {
+          const r = e.getBoundingClientRect();
+          return r.right > 24 && r.left < vw - 24 && r.bottom > stage.top && r.top < stage.bottom;
+        });
+        const letters = [...document.querySelectorAll(".svc__layer--outline .svc__char")].some((e) => {
+          const r = e.getBoundingClientRect();
+          return r.bottom > stage.top + 8 && r.top < stage.bottom && r.right > 0 && r.left < vw;
+        });
+        return { panel, letters };
+      });
+    const ps = Array.from({ length: 41 }, (_, i) => i / 40);
+    for (const p of [...ps, ...[...ps].reverse()]) {
+      await scrollTo(page, start + p * len);
+      await page.waitForTimeout(60);
+      const v = await probe();
+      expect(v.panel || v.letters, `progress ${p}`).toBe(true);
+    }
   });
 
   test("apparent size follows scroll velocity and settles to 1 at rest", async ({ page }) => {

@@ -4500,8 +4500,8 @@
    "path": "/author/elivatr/",
    "status": 200,
    "manifestTotal": 228,
-   "compared": 28,
-   "matchedExact": 27,
+   "compared": 38,
+   "matchedExact": 37,
    "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
@@ -4963,43 +4963,7 @@
       "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus"
      }
     ],
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "author--elivatr.heading.9c871072",
-      "text": "Categories"
-     },
-     {
-      "id": "author--elivatr.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "author--elivatr.heading.7a1e92a1",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "author--elivatr.paragraph.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "author--elivatr.paragraph.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "author--elivatr.heading.daa646e1",
-      "text": "Search"
-     },
-     {
-      "id": "author--elivatr.heading.8fe020ab",
-      "text": "Tags"
-     },
-     {
-      "id": "author--elivatr.link.e44ae490",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "author--elivatr.link.a54a0392",
-      "text": "Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "author--elivatr.heading.2d5d21cf",
       "text": "olivia smith"
@@ -5007,10 +4971,6 @@
      {
       "id": "author--elivatr.paragraph.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "author--elivatr.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "author--elivatr.link.ba3e73e6",
@@ -5205,8 +5165,8 @@
     ]
    },
    "linkDiffs": [],
-   "linksChecked": 41,
-   "linksOk": 41,
+   "linksChecked": 46,
+   "linksOk": 46,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 2,
@@ -5222,8 +5182,8 @@
    "path": "/author/thegauravpy/",
    "status": 200,
    "manifestTotal": 278,
-   "compared": 28,
-   "matchedExact": 27,
+   "compared": 38,
+   "matchedExact": 37,
    "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
@@ -5793,43 +5753,7 @@
       "text": "Elivatr Creative Marketing Agency Noida, Uttar Pradesh"
      }
     ],
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "author--thegauravpy.heading.9c871072",
-      "text": "Categories"
-     },
-     {
-      "id": "author--thegauravpy.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "author--thegauravpy.heading.7a1e92a1",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "author--thegauravpy.paragraph.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "author--thegauravpy.paragraph.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "author--thegauravpy.heading.daa646e1",
-      "text": "Search"
-     },
-     {
-      "id": "author--thegauravpy.heading.8fe020ab",
-      "text": "Tags"
-     },
-     {
-      "id": "author--thegauravpy.link.e44ae490",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "author--thegauravpy.link.a54a0392",
-      "text": "Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "author--thegauravpy.heading.2d5d21cf",
       "text": "olivia smith"
@@ -5837,10 +5761,6 @@
      {
       "id": "author--thegauravpy.paragraph.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "author--thegauravpy.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "author--thegauravpy.link.ba3e73e6",
@@ -6127,8 +6047,8 @@
     ]
    },
    "linkDiffs": [],
-   "linksChecked": 41,
-   "linksOk": 41,
+   "linksChecked": 46,
+   "linksOk": 46,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 2,
@@ -6326,6 +6246,13 @@
    "addedExplained": {
     "documented new system text": [
      "Skip to main content"
+    ],
+    "blog sidebar wording (source label from the live sidebar; the lead ruling renders it on /blog/ too)": [
+     "Categories",
+     "Recent Posts",
+     "Search",
+     "Tags",
+     "keywords..."
     ]
    },
    "linkDiffs": [],
@@ -7255,8 +7182,8 @@
    "path": "/category/social-media-marketing/",
    "status": 200,
    "manifestTotal": 233,
-   "compared": 32,
-   "matchedExact": 30,
+   "compared": 42,
+   "matchedExact": 40,
    "matchedWithinBlock": 2,
    "missing": [],
    "excluded": {
@@ -7718,43 +7645,7 @@
       "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus"
      }
     ],
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "category--social-media-marketing.heading.9c871072",
-      "text": "Categories"
-     },
-     {
-      "id": "category--social-media-marketing.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "category--social-media-marketing.heading.7a1e92a1",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "category--social-media-marketing.meta.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "category--social-media-marketing.meta.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "category--social-media-marketing.heading.daa646e1",
-      "text": "Search"
-     },
-     {
-      "id": "category--social-media-marketing.heading.8fe020ab",
-      "text": "Tags"
-     },
-     {
-      "id": "category--social-media-marketing.meta.e44ae490",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "category--social-media-marketing.meta.a54a0392",
-      "text": "Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "category--social-media-marketing.heading.2d5d21cf",
       "text": "olivia smith"
@@ -7762,10 +7653,6 @@
      {
       "id": "category--social-media-marketing.meta.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "category--social-media-marketing.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "category--social-media-marketing.link.ba3e73e6",
@@ -7964,8 +7851,8 @@
     ]
    },
    "linkDiffs": [],
-   "linksChecked": 44,
-   "linksOk": 44,
+   "linksChecked": 49,
+   "linksOk": 49,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 3,
@@ -9517,10 +9404,9 @@
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 38,
-   "mediaOk": 36,
+   "mediaOk": 37,
    "headDiffs": [],
    "mediaDocumented": [
-    "2025-08-nasha-nawab (img) — second crop of the Nasha Nawab artwork used only in the live home work swiper; the new Work strip shows the project's own tile image (Nasha-Nawab-2)",
     "2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")"
    ],
    "withinBlock": [
@@ -9533,44 +9419,12 @@
    "path": "/how-to-choose-the-right-social-media-marketing-agency-in-noida/",
    "status": 200,
    "manifestTotal": 226,
-   "compared": 142,
-   "matchedExact": 142,
-   "matchedWithinBlock": 0,
+   "compared": 151,
+   "matchedExact": 150,
+   "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.heading.f57a2b16",
-      "text": "Categories"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.heading.ec045935",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.heading.f197bfd2",
-      "text": "Search"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.heading.689f76c1",
-      "text": "Tags"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.1989b525",
-      "text": "Social Media Marketing Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.heading.2d5d21cf",
       "text": "olivia smith"
@@ -9578,10 +9432,6 @@
      {
       "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.meta.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "how-to-choose-the-right-social-media-marketing-agency-in-noida.link.ba3e73e6",
@@ -9784,15 +9634,17 @@
      "documented": "WordPress date archive: route not built, permanent redirect to /blog/ (link is plain text on the new site)"
     }
    ],
-   "linksChecked": 40,
-   "linksOk": 39,
+   "linksChecked": 43,
+   "linksOk": 42,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],
    "mediaDocumented": [],
-   "withinBlock": []
+   "withinBlock": [
+    "Social Media Marketing Social Media Marketing Agency in Noida"
+   ]
   },
   {
    "slug": "nasha-nawab-whisky-packging-design",
@@ -11793,44 +11645,12 @@
    "path": "/social-media-marketing-agency-in-noida-2/",
    "status": 200,
    "manifestTotal": 294,
-   "compared": 162,
-   "matchedExact": 162,
-   "matchedWithinBlock": 0,
+   "compared": 171,
+   "matchedExact": 170,
+   "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "social-media-marketing-agency-in-noida-2.heading.f57a2b16",
-      "text": "Categories"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.heading.ec045935",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.meta.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.meta.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.heading.f197bfd2",
-      "text": "Search"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.heading.689f76c1",
-      "text": "Tags"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.meta.1989b525",
-      "text": "Social Media Marketing Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "social-media-marketing-agency-in-noida-2.heading.2d5d21cf",
       "text": "olivia smith"
@@ -11838,10 +11658,6 @@
      {
       "id": "social-media-marketing-agency-in-noida-2.meta.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "social-media-marketing-agency-in-noida-2.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "social-media-marketing-agency-in-noida-2.link.ba3e73e6",
@@ -12250,23 +12066,25 @@
      "documented": "lightbox/original upload link on a body image: originals are served as /media/ variants, image not wrapped in a link"
     }
    ],
-   "linksChecked": 46,
-   "linksOk": 39,
+   "linksChecked": 49,
+   "linksOk": 42,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 8,
    "mediaOk": 8,
    "headDiffs": [],
    "mediaDocumented": [],
-   "withinBlock": []
+   "withinBlock": [
+    "Social Media Marketing Social Media Marketing Agency in Noida"
+   ]
   },
   {
    "slug": "tag--social-media-marketing",
    "path": "/tag/social-media-marketing/",
    "status": 200,
    "manifestTotal": 277,
-   "compared": 28,
-   "matchedExact": 27,
+   "compared": 38,
+   "matchedExact": 37,
    "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
@@ -12836,43 +12654,7 @@
       "text": "Elivatr Creative Marketing Agency Noida, Uttar Pradesh"
      }
     ],
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "tag--social-media-marketing.heading.9c871072",
-      "text": "Categories"
-     },
-     {
-      "id": "tag--social-media-marketing.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "tag--social-media-marketing.heading.7a1e92a1",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "tag--social-media-marketing.paragraph.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "tag--social-media-marketing.paragraph.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "tag--social-media-marketing.heading.daa646e1",
-      "text": "Search"
-     },
-     {
-      "id": "tag--social-media-marketing.heading.8fe020ab",
-      "text": "Tags"
-     },
-     {
-      "id": "tag--social-media-marketing.link.e44ae490",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "tag--social-media-marketing.link.a54a0392",
-      "text": "Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "tag--social-media-marketing.heading.2d5d21cf",
       "text": "olivia smith"
@@ -12880,10 +12662,6 @@
      {
       "id": "tag--social-media-marketing.paragraph.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "tag--social-media-marketing.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "tag--social-media-marketing.link.ba3e73e6",
@@ -13166,8 +12944,8 @@
     ]
    },
    "linkDiffs": [],
-   "linksChecked": 41,
-   "linksOk": 41,
+   "linksChecked": 46,
+   "linksOk": 46,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 2,
@@ -13183,8 +12961,8 @@
    "path": "/tag/social-media-marketing-agency-in-noida/",
    "status": 200,
    "manifestTotal": 227,
-   "compared": 28,
-   "matchedExact": 27,
+   "compared": 38,
+   "matchedExact": 37,
    "matchedWithinBlock": 1,
    "missing": [],
    "excluded": {
@@ -13646,43 +13424,7 @@
       "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus"
      }
     ],
-    "WordPress blog sidebar widget (not rebuilt – task-8 ruling #5; owner/lead decision open)": [
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.heading.9c871072",
-      "text": "Categories"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.meta.2882e86a",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.heading.7a1e92a1",
-      "text": "Recent Posts"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.paragraph.d6a412b8",
-      "text": "How to Choose the Right Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.paragraph.c8f91f7a",
-      "text": "Social Media Marketing Agency in Noida"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.heading.daa646e1",
-      "text": "Search"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.heading.8fe020ab",
-      "text": "Tags"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.link.e44ae490",
-      "text": "Social Media Marketing"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.link.a54a0392",
-      "text": "Social Media Marketing Agency in Noida"
-     },
+    "template-filler \"about author\" sidebar card (lead ruling: excluded, lorem ipsum)": [
      {
       "id": "tag--social-media-marketing-agency-in-noida.heading.2d5d21cf",
       "text": "olivia smith"
@@ -13690,10 +13432,6 @@
      {
       "id": "tag--social-media-marketing-agency-in-noida.paragraph.4e96dba7",
       "text": "lorem ipsum dolor sit amet constetur adipiscing elit sed faucibus velit at pulvinar luctus lorem"
-     },
-     {
-      "id": "tag--social-media-marketing-agency-in-noida.label.e9d5a7ae",
-      "text": "keywords..."
      },
      {
       "id": "tag--social-media-marketing-agency-in-noida.link.ba3e73e6",
@@ -13884,8 +13622,8 @@
     ]
    },
    "linkDiffs": [],
-   "linksChecked": 41,
-   "linksOk": 41,
+   "linksChecked": 46,
+   "linksOk": 46,
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 2,
