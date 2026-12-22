@@ -1,8 +1,9 @@
 import "server-only";
 import { and, eq } from "drizzle-orm";
 import { getDb } from "@/lib/db/client";
-import { authors, categories, postRevisionMedia, postRevisions, postTags, posts, redirects, tags, type RevisionMeta } from "@/lib/db/schema";
+import { authors, categories, media, postRevisionMedia, postRevisions, postTags, posts, redirects, tags, type RevisionMeta } from "@/lib/db/schema";
 import { collectMediaIds, parseDoc } from "@/lib/editor/schema";
+import { inArray } from "drizzle-orm";
 import { deriveExcerpt, deriveSlug, isAutoSlug, uniqueSlug } from "./derive";
 import { mergeScopes, revalidateSafely, type RevalidateScope } from "./revalidate";
 import { takenWithPrefix } from "./slugs";
@@ -45,7 +46,7 @@ export async function recordRevisionMedia(db: Db, revisionId: string, doc: Param
 }
 
 export class PostStateError extends Error {
-  constructor(public code: "not_found" | "trashed" | "no_title" | "not_trashed", message: string) {
+  constructor(public code: "not_found" | "trashed" | "no_title" | "not_trashed" | "media_not_ready", message: string) {
     super(message);
   }
 }
@@ -85,6 +86,15 @@ export async function publishPostDetailed(postId: string, opts: { createdBy?: st
     if (p.status === "trashed") throw new PostStateError("trashed", "Restore this post from the trash before publishing.");
     if (!p.title.trim() && !opts.createdBy?.startsWith("import")) throw new PostStateError("no_title", "Add a title before publishing.");
     const doc = parseDoc(p.draftDoc ?? { type: "doc", content: [] });
+
+    // every referenced file must be fully uploaded and verified: never publish a broken image
+    const wanted = [...new Set([...collectMediaIds(doc), p.coverMediaId, p.ogImageMediaId].filter((x): x is string => !!x))];
+    if (wanted.length) {
+      const ready = await tx.select({ id: media.id }).from(media).where(and(inArray(media.id, wanted), eq(media.status, "ready")));
+      const ok = new Set(ready.map((r) => r.id));
+      const bad = wanted.filter((x) => !ok.has(x));
+      if (bad.length) throw new PostStateError("media_not_ready", `${bad.length} image or video in this article (or its cover/social image) is still uploading, failed, or missing. Wait for uploads to finish or remove it, then publish again.`);
+    }
 
     let slug = p.slug;
     let previousSlug: string | null = null;

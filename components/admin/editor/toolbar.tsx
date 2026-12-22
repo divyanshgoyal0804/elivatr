@@ -25,7 +25,7 @@ const restore = (editor: Editor, s: Sel | null) => {
   return c;
 };
 
-function Btn({ label, tooltip, pressed, disabled, onClick, children, className = "" }: { label: string; tooltip?: string; pressed?: boolean; disabled?: boolean; onClick: () => void; children: ReactNode; className?: string }) {
+function Btn({ label, tooltip, pressed, expanded, controls, disabled, onClick, children, className = "" }: { label: string; tooltip?: string; pressed?: boolean; expanded?: boolean; controls?: string; disabled?: boolean; onClick: () => void; children: ReactNode; className?: string }) {
   return (
     <button
       type="button"
@@ -34,6 +34,8 @@ function Btn({ label, tooltip, pressed, disabled, onClick, children, className =
       aria-label={label}
       title={tooltip ?? label}
       aria-pressed={pressed}
+      aria-expanded={expanded}
+      aria-controls={controls}
       disabled={disabled}
       onMouseDown={(e) => e.preventDefault()}
       onClick={onClick}
@@ -43,8 +45,10 @@ function Btn({ label, tooltip, pressed, disabled, onClick, children, className =
   );
 }
 
+const SECONDARY_LABELS = ["Font", "More character styles", "Colour", "Alignment", "Lists and quote", "Insert and layout"];
+const secondaryId = (label: string) => `tb-g-${label.toLowerCase().replace(/\W+/g, "-")}`;
 const Group = ({ label, children, secondary }: { label: string; children: ReactNode; secondary?: boolean }) => (
-  <div role="group" aria-label={label} className={`tb-group${secondary ? " tb-secondary" : ""}`}>{children}</div>
+  <div role="group" id={secondary ? secondaryId(label) : undefined} aria-label={label} className={`tb-group${secondary ? " tb-secondary" : ""}`}>{children}</div>
 );
 
 /** Toolbar button + hidden file chooser: inserts at the caret (splitting the paragraph when mid-sentence). */
@@ -401,12 +405,6 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
         <Btn label="Strikethrough" tooltip={`Strikethrough (${k(`${shift()}X`)})`} pressed={s.strike} onClick={() => editor.chain().focus().toggleStrike().run()}><s className="tb-glyph">S</s></Btn>
       </Group>
 
-      <div className="tb-group tb-more">
-        <Btn label={moreOpen ? "Fewer tools" : "More tools"} tooltip="More formatting tools" pressed={moreOpen} onClick={() => setMoreOpen((v) => !v)}>
-          <span className="tb-medialabel tb-morelabel" aria-hidden="true">More</span>
-        </Btn>
-      </div>
-
       <Group label="Colour" secondary>
         <ColorMenu editor={editor} kind="text" current={s.color} />
         <ColorMenu editor={editor} kind="highlight" current={s.highlight} />
@@ -429,6 +427,12 @@ export function Toolbar({ editor, linkOpen, setLinkOpen }: { editor: Editor; lin
         <MediaPicker editor={editor} kind="image" label="Photo" accept="image/jpeg,image/png,image/webp,image/avif,image/gif"><IconPhoto /></MediaPicker>
         <MediaPicker editor={editor} kind="video" label="Video" accept="video/mp4,video/webm"><IconVideo /></MediaPicker>
       </Group>
+
+      <div className="tb-group tb-more">
+        <Btn label="More tools" tooltip="More formatting tools" expanded={moreOpen} controls={SECONDARY_LABELS.map(secondaryId).join(" ")} onClick={() => setMoreOpen((v) => !v)}>
+          <span className="tb-medialabel tb-morelabel" aria-hidden="true">More</span>
+        </Btn>
+      </div>
 
       <Group label="Insert and layout" secondary>
         <LinkMenu editor={editor} active={s.link} open={linkOpen} setOpen={setLinkOpen} />

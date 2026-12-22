@@ -22,7 +22,13 @@ export const GET = withAdminApi(async () => {
 
 /** POST { name } → creates (or returns the existing) category. */
 export const POST = withAdminApi(async (_s, req: Request) => {
-  const parsed = z.object({ name: z.string().trim().min(1).max(80) }).safeParse(JSON.parse((await readTextLimited(req, 2048)) || "{}"));
+  let raw: unknown;
+  try {
+    raw = JSON.parse((await readTextLimited(req, 2048)) || "{}");
+  } catch {
+    return Response.json({ error: { code: "bad_json", message: "Request body must be JSON." } }, { status: 400, headers: NO_STORE });
+  }
+  const parsed = z.object({ name: z.string().trim().min(1).max(80) }).safeParse(raw);
   if (!parsed.success) return Response.json({ error: { code: "invalid", message: "Enter a category name." } }, { status: 422, headers: NO_STORE });
   const db = getDb();
   const slug = slugify(parsed.data.name) || "category";

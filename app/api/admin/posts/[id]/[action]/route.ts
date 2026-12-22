@@ -33,7 +33,8 @@ export const POST = withAdminApi(async (session, req: Request, ctx: { params: Pr
   try {
     switch (action) {
       case "publish":
-        if (body.baseRevision !== undefined && body.baseRevision !== p.draftRevision) return err(409, "conflict", "The draft changed since you last saved. Save again, then publish.");
+        if (body.baseRevision === undefined) return err(400, "base_revision_required", "baseRevision is required to publish.");
+        if (body.baseRevision !== p.draftRevision) return err(409, "conflict", "The draft changed since you last saved. Save again, then publish.");
         await publishPostDetailed(id, { createdBy: session.user.id });
         break;
       case "unpublish": await unpublishPost(id); break;
@@ -43,6 +44,9 @@ export const POST = withAdminApi(async (session, req: Request, ctx: { params: Pr
     }
   } catch (e) {
     if (e instanceof PostStateError) return err(e.code === "not_found" ? 404 : 422, e.code, e.message);
+    // two publishes racing for the same new address: the loser gets a clear 409
+    const pg = e as { code?: string; cause?: { code?: string } };
+    if ((pg.code ?? pg.cause?.code) === "23505") return err(409, "slug_conflict", "Another post just took that address. Choose a different one in Settings and publish again.");
     throw e;
   }
   const [after] = await db.select().from(posts).where(eq(posts.id, id));

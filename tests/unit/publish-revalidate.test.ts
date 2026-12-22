@@ -101,4 +101,17 @@ describe("publish / unpublish / trash always revalidate", () => {
     expect(b!.publishedAt!.toISOString()).toBe(d.toISOString());
     expect(b!.excerpt).toBe("Body text of the test post."); // default excerpt filled from the first paragraph
   });
+  it("refuses to publish while a referenced image is not ready (doc, cover)", async () => {
+    const { eq } = await import("drizzle-orm");
+    const id = await newPost("rv-unit-media");
+    const [pend] = await m.db.getDb().insert(m.schema.media).values({ key: "unit/pending.png", kind: "image", mime: "image/png", bytes: 1, status: "pending" }).returning({ id: m.schema.media.id });
+    await m.db.getDb().update(m.schema.posts).set({ draftDoc: { type: "doc", content: [{ type: "image", attrs: { mediaId: pend!.id, alt: "" } }] } }).where(eq(m.schema.posts.id, id));
+    await expect(m.pub.publishPost(id)).rejects.toMatchObject({ code: "media_not_ready" });
+    await m.db.getDb().update(m.schema.posts).set({ draftDoc: { type: "doc", content: [{ type: "paragraph" }] }, coverMediaId: pend!.id }).where(eq(m.schema.posts.id, id));
+    await expect(m.pub.publishPost(id)).rejects.toMatchObject({ code: "media_not_ready" });
+    await m.db.getDb().update(m.schema.media).set({ status: "ready" }).where(eq(m.schema.media.id, pend!.id));
+    await expect(m.pub.publishPost(id)).resolves.toBeTruthy();
+    await m.db.getDb().update(m.schema.posts).set({ coverMediaId: null }).where(eq(m.schema.posts.id, id));
+    await m.db.getDb().delete(m.schema.media).where(eq(m.schema.media.id, pend!.id));
+  });
 });

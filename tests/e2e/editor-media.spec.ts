@@ -340,11 +340,13 @@ test("evidence + 390px toolbar: clean doc, labels visible, Photo reachable, More
   await expect(tb.getByRole("button", { name: "Video" })).toBeVisible();
   await expect(tb.getByRole("button", { name: "Bold" })).toBeVisible();
   await expect(tb.getByRole("button", { name: /^Font:/ })).toBeHidden();
+  await expect(tb.getByRole("button", { name: "More tools" })).toHaveAttribute("aria-expanded", "false");
   await tb.getByRole("button", { name: "More tools" }).click();
+  await expect(tb.getByRole("button", { name: "More tools" })).toHaveAttribute("aria-expanded", "true");
   await expect(tb.getByRole("button", { name: /^Font:/ })).toContainText("Default font");
   await expect(tb.getByRole("button", { name: "Align left" })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/more-open-390.png` });
-  await tb.getByRole("button", { name: "Fewer tools" }).click();
+  await tb.getByRole("button", { name: "More tools" }).click();
   await expect(tb.getByRole("button", { name: /^Font:/ })).toBeHidden();
 
   await photo().locator("img").click({ position: { x: 90, y: 60 } });

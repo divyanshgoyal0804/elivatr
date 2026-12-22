@@ -101,7 +101,7 @@ test("trash → restore, and Delete permanently exists only in Trash and needs a
 
 test("a published post with draft edits is flagged 'has unpublished changes'", async () => {
   const id = await insertPost(sql, { slug: "plt-flagged", title: "Flagged post", texts: ["v1"] });
-  const pub = await page.request.post(`/api/admin/posts/${id}/publish/`, { data: {}, headers: ORIGIN });
+  const pub = await page.request.post(`/api/admin/posts/${id}/publish/`, { data: { baseRevision: 0 }, headers: ORIGIN });
   expect(pub.ok()).toBe(true);
   await page.goto("/admin/posts/?q=flagged");
   await expect(rows().first()).not.toContainText("unpublished changes");

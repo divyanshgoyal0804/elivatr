@@ -2,6 +2,7 @@
  * Browser-side safety net: the unsaved draft is mirrored to localStorage, keyed by post id + the server revision it is
  * based on, so an expired session, a crash or a failed network never costs the author their text.
  */
+import { docSchema } from "@/lib/editor/schema";
 import type { PostSettings } from "@/lib/posts/settings-types";
 
 export interface MirrorData {
@@ -55,7 +56,7 @@ export function readMirror(id: string): MirrorData | null {
   for (const k of keysFor(s, id)) {
     try {
       const d = JSON.parse(s.getItem(k) ?? "null") as MirrorData | null;
-      if (d && typeof d.at === "number" && (!best || d.at > best.at)) best = d;
+      if (d && typeof d.at === "number" && typeof d.title === "string" && docSchema.safeParse(d.doc).success) { if (!best || d.at > best.at) best = d; } else s.removeItem(k); // invalid copies are dropped silently
     } catch {
       s.removeItem(k);
     }
