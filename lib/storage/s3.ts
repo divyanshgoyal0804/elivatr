@@ -47,8 +47,10 @@ export async function headObject(key: string): Promise<{ size: number; contentTy
   try {
     const r = await getS3().send(new HeadObjectCommand({ Bucket: bucket(), Key: key }));
     return { size: r.ContentLength ?? 0, contentType: r.ContentType };
-  } catch {
-    return null;
+  } catch (e) {
+    const err = e as { name?: string; $metadata?: { httpStatusCode?: number } };
+    if (err.name === "NotFound" || err.name === "NoSuchKey" || err.$metadata?.httpStatusCode === 404) return null;
+    throw e; // transient/unknown storage errors must not be mistaken for "missing"
   }
 }
 
@@ -90,6 +92,8 @@ export async function completeMultipart(key: string, uploadId: string, parts: Ar
     }),
   );
 }
+
+export const isNoSuchUpload = (e: unknown) => (e as { name?: string })?.name === "NoSuchUpload";
 
 export async function abortMultipart(key: string, uploadId: string): Promise<void> {
   try {

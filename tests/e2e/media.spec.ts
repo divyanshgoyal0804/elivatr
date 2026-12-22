@@ -259,6 +259,42 @@ test("files over 100MB use multipart upload (16MB parts) and still verify", asyn
   expect(await objectExists(row!.key)).toBe(false);
 });
 
+test("concurrent /complete calls on one multipart upload leave exactly one intact ready row", async () => {
+  test.setTimeout(240_000);
+  const hdr = { Origin: origin(page) };
+  const head = fx("tiny.mp4");
+  const free = Buffer.alloc(8 + 101 * 1024 * 1024);
+  free.writeUInt32BE(free.length, 0);
+  free.write("free", 4, "ascii");
+  const file = Buffer.concat([head, free]);
+  const create = await page.request.post("/api/admin/media/", { data: { filename: "race.mp4", mime: "video/mp4", bytes: file.length, kind: "video" }, headers: hdr });
+  expect(create.status()).toBe(201);
+  const { id, upload } = await create.json();
+  expect(upload.type).toBe("multipart");
+  const parts: Array<{ partNumber: number; etag: string }> = [];
+  for (const p of upload.parts as Array<{ partNumber: number; url: string; size: number }>) {
+    const start = (p.partNumber - 1) * upload.partSize;
+    const r = await fetch(p.url, { method: "PUT", body: file.subarray(start, start + p.size) });
+    expect(r.ok).toBe(true);
+    parts.push({ partNumber: p.partNumber, etag: r.headers.get("etag")! });
+  }
+  const results = await Promise.all([1, 2, 3].map(() => page.request.post(`/api/admin/media/${id}/complete/`, { data: { parts }, headers: hdr })));
+  const codes = results.map((r) => r.status());
+  expect(codes.every((c) => c === 200 || c === 409)).toBe(true); // never 422/5xx from a duplicate
+  expect(codes).toContain(200);
+  const row = await rowOf(id);
+  expect(row!.status).toBe("ready");
+  expect(row!.error).toBeNull();
+  expect(await objectExists(row!.key)).toBe(true);
+  // a late duplicate is idempotent and the object is still there
+  const late = await page.request.post(`/api/admin/media/${id}/complete/`, { data: { parts }, headers: hdr });
+  expect(late.status()).toBe(200);
+  expect((await late.json()).media.id).toBe(id);
+  expect((await rowOf(id))!.status).toBe("ready");
+  expect(await objectExists(row!.key)).toBe(true);
+  expect((await page.request.delete(`/api/admin/media/${id}/`, { headers: hdr })).status()).toBe(200);
+});
+
 test("admin API: CSRF and auth", async ({ request }) => {
   const body = { filename: "a.png", mime: "image/png", bytes: 100, kind: "image" };
   // logged-in cookies but a foreign Origin → blocked

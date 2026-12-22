@@ -118,7 +118,8 @@ describe("range parsing", () => {
     expect(parseRange("bytes=-10", 100)).toEqual({ start: 90, end: 99 });
     expect(parseRange("bytes=50-500", 100)).toEqual({ start: 50, end: 99 });
     expect(parseRange("bytes=100-", 100)).toBeNull();
-    expect(parseRange("bytes=9-3", 100)).toBeNull();
+    expect(parseRange("bytes=9-3", 100)).toBeUndefined(); // RFC 9110: ignored → full 200
+    expect(parseRange("bytes=5-2", 100)).toBeUndefined();
     expect(parseRange("garbage", 100)).toBeUndefined();
   });
 });

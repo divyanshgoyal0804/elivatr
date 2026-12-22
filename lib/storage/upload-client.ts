@@ -184,12 +184,24 @@ export async function uploadMedia(file: File, opts: UploadOptions = {}): Promise
     report(file.size);
 
     onStage?.("processing");
-    let done: Response;
-    try {
-      done = await fetch(`${API}${id}/complete/`, { method: "POST", headers: JSON_HEADERS, body: JSON.stringify(parts ? { parts } : {}), signal });
-    } catch {
-      throw signal?.aborted ? new UploadError("aborted", "Upload cancelled.") : new UploadError("network", "Lost connection while finishing the upload.", undefined, true);
+    let done: Response | undefined;
+    for (let attempt = 0; attempt <= retries; attempt++) {
+      try {
+        done = await fetch(`${API}${id}/complete/`, { method: "POST", headers: JSON_HEADERS, body: JSON.stringify(parts ? { parts } : {}), signal });
+      } catch {
+        if (signal?.aborted) throw new UploadError("aborted", "Upload cancelled.");
+        if (attempt >= retries) throw new UploadError("network", "Lost connection while finishing the upload. Please try again.");
+        await sleep(500 * 2 ** attempt, signal);
+        continue;
+      }
+      // 409 = another request is finalising this upload; 503 = temporary storage trouble. Both are safe to repeat.
+      if ((done.status === 409 || done.status === 503) && attempt < retries) {
+        await sleep(Math.max(1000, 500 * 2 ** attempt), signal);
+        continue;
+      }
+      break;
     }
+    if (!done) throw new UploadError("network", "Lost connection while finishing the upload.");
     if (done.status === 422) {
       const j = (await done.json().catch(() => null)) as { error?: { code?: string; message?: string } } | null;
       id = null; // server already deleted the object

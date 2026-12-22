@@ -14,6 +14,8 @@ function create() {
   return betterAuth({
     secret: env.BETTER_AUTH_SECRET,
     baseURL: env.BETTER_AUTH_URL,
+    // Better Auth's built-in limiter stays ON everywhere except the isolated e2e server (several specs sign in at once).
+    ...(process.env.E2E_DISABLE_AUTH_RATE_LIMIT === "1" && process.env.DATABASE_URL?.includes("elivatr_test") ? { rateLimit: { enabled: false } } : {}),
     database: drizzleAdapter(getDb(), {
       provider: "pg",
       schema: { user: schema.user, session: schema.session, account: schema.account, verification: schema.verification },

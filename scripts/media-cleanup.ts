@@ -18,7 +18,7 @@ async function main() {
   const apply = process.argv.includes("--apply");
   const db = getDb();
   const now = Date.now();
-  const stale = await db.select().from(media).where(or(eq(media.status, "failed"), and(eq(media.status, "pending"), lt(media.createdAt, new Date(now - DAY)))));
+  const stale = await db.select().from(media).where(or(eq(media.status, "failed"), and(eq(media.status, "pending"), lt(media.createdAt, new Date(now - DAY))), and(eq(media.status, "processing"), lt(media.createdAt, new Date(now - DAY)))));
   const readyOld = await db.select().from(media).where(and(eq(media.status, "ready"), isNull(media.sourceRef), lt(media.createdAt, new Date(now - 7 * DAY))));
   const referenced = await findReferencedMediaIds();
   const orphans = readyOld.filter((m) => !referenced.has(m.id));

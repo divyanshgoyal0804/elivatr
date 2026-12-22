@@ -84,7 +84,7 @@ export const media = pgTable("media", {
   width: integer("width"),
   height: integer("height"),
   duration: doublePrecision("duration"),
-  status: text("status", { enum: ["pending", "ready", "failed"] }).notNull().default("pending"),
+  status: text("status", { enum: ["pending", "processing", "ready", "failed"] }).notNull().default("pending"),
   ownerPostId: uuid("owner_post_id"),
   /** Idempotency key for imported assets (e.g. original asset id / source URL). */
   sourceRef: text("source_ref").unique(),

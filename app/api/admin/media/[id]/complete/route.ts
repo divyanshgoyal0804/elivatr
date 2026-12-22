@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { withAdminApi } from "@/lib/auth/guard";
 import { getMediaRow } from "@/lib/storage/media-access";
-import { failUpload, mediaDto, UploadFailure, verifyAndFinalise } from "@/lib/storage/media-service";
+import { claimForProcessing, failUpload, mediaDto, releaseClaim, UploadFailure, verifyAndFinalise } from "@/lib/storage/media-service";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 120;
@@ -17,17 +17,29 @@ export const POST = withAdminApi(async (_s, req: Request, ctx: { params: Promise
   const { id } = await ctx.params;
   const row = UUID.test(id) ? await getMediaRow(id) : null;
   if (!row) return Response.json({ error: "Not found" }, { status: 404, headers: NO_STORE });
-  if (row.status === "ready") return Response.json({ media: mediaDto(row) }, { headers: NO_STORE });
-  if (row.status === "failed") return Response.json({ error: { code: row.error ?? "failed", message: "This upload already failed. Please upload the file again." } }, { status: 422, headers: NO_STORE });
   const parsed = bodySchema.safeParse(await req.json().catch(() => ({})));
   if (!parsed.success) return Response.json({ error: { code: "bad_request", message: "Invalid request." } }, { status: 400, headers: NO_STORE });
+
+  // Atomic claim: only one request ever finalises a row; duplicates/retries just observe the settled state.
+  const claimed = await claimForProcessing(id);
+  if (!claimed) {
+    const cur = await getMediaRow(id);
+    if (!cur) return Response.json({ error: "Not found" }, { status: 404, headers: NO_STORE });
+    if (cur.status === "ready") return Response.json({ media: mediaDto(cur) }, { headers: NO_STORE });
+    if (cur.status === "failed") return Response.json({ error: { code: cur.error ?? "failed", message: "This upload already failed. Please upload the file again." } }, { status: 422, headers: NO_STORE });
+    return Response.json({ error: { code: "processing", message: "This upload is still being processed. Try again in a moment." } }, { status: 409, headers: { ...NO_STORE, "Retry-After": "2" } });
+  }
   try {
-    const done = await verifyAndFinalise(row, parsed.data.parts);
+    const done = await verifyAndFinalise(claimed, parsed.data.parts);
     return Response.json({ media: mediaDto(done) }, { headers: NO_STORE });
   } catch (e) {
-    const f = e instanceof UploadFailure ? e : new UploadFailure("internal", "The file could not be processed. Please try again.");
-    if (!(e instanceof UploadFailure)) console.error("media complete failed", e);
-    await failUpload(row, f.code);
-    return Response.json({ error: { code: f.code, message: f.message } }, { status: 422, headers: NO_STORE });
+    if (e instanceof UploadFailure) {
+      await failUpload(claimed, e.code);
+      return Response.json({ error: { code: e.code, message: e.message } }, { status: 422, headers: NO_STORE });
+    }
+    // Transient storage/DB problem: keep the object, let the client retry /complete.
+    console.error("media complete: transient error", e);
+    await releaseClaim(id).catch(() => undefined);
+    return Response.json({ error: { code: "temporary", message: "Storage is temporarily unavailable. Please try again." } }, { status: 503, headers: { ...NO_STORE, "Retry-After": "3" } });
   }
 });

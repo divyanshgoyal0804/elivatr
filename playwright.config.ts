@@ -14,6 +14,7 @@ export default defineConfig({
     // Tests always run against the isolated elivatr_test database.
     env: {
       DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://elivatr:elivatr@localhost:5433/elivatr_test",
+      E2E_DISABLE_AUTH_RATE_LIMIT: "1",
       BETTER_AUTH_URL: `http://localhost:${port}`,
       SITE_URL: `http://localhost:${port}`,
     },

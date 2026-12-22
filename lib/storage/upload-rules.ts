@@ -117,6 +117,7 @@ export function parseRange(header: string | null, size: number): { start: number
     start = Number(m[1]);
     end = m[2] === "" ? size - 1 : Math.min(Number(m[2]), size - 1);
   }
+  if (m[1] !== "" && m[2] !== "" && Number(m[1]) > Number(m[2])) return undefined; // RFC 9110: invalid range spec is ignored
   if (start >= size || start > end) return null;
   return { start, end };
 }
