@@ -23,12 +23,14 @@ cp .env.example .env.local
 # edit .env.local and set BETTER_AUTH_SECRET to the output of:
 openssl rand -base64 32
 
-docker compose up -d        # Postgres :5433, MinIO :9000 (console :9001), Mailpit SMTP :1025 / UI :8025
 npm ci
+npm run services:up         # Postgres :5433, MinIO :9000 (console :9001), Mailpit SMTP :1025 / UI :8025
 npm run db:seed:content     # = db:migrate + import the real blog posts (and their media) into Postgres/MinIO
 npm run admin:create        # prompts for email, name and a password of 12+ characters (hidden input)
-npm run dev
+npm run dev                 # website + blog CMS (/admin) together, on one port
 ```
+
+After the first setup, `npm run dev` on its own is the whole stack: it starts the Docker services (Postgres, MinIO, Mailpit), applies pending migrations, then starts the site and the CMS as one Next.js app. Docker Desktop must be running. `npm run services:down` stops the containers (data is kept).
 
 Then open <http://localhost:3000> (site) and <http://localhost:3000/admin/login> (sign in with the admin you just created).
 Mailpit (<http://localhost:8025>) shows mail sent by the forms; the MinIO console is <http://localhost:9001> (`minioadmin` / `minioadmin`, local only).
@@ -44,7 +46,7 @@ Notes
 
 Run `npm ci && npm run db:migrate` whenever `package-lock.json` or `drizzle/` changed. A database that is behind the code does not fail loudly: for example, a dev database left at an old migration made every `/media/` request return 500.
 
-`npm run dev` has a `predev` hook that runs `drizzle-kit migrate` first, so a normal dev start applies pending migrations for you. It uses the `DATABASE_URL` from `.env.local` / `.env` (or your shell), the same database `next dev` will use, and nothing else. `build`, `start` and the e2e suite do not run it; the e2e suite migrates only its own `elivatr_test` database (`tests/e2e/global-setup.ts`). In production, run `npm run db:migrate` as a deploy step (see `docs/production.md`).
+`npm run dev` has a `predev` hook that starts the Docker services and runs `drizzle-kit migrate` first, so a normal dev start applies pending migrations for you. It uses the `DATABASE_URL` from `.env.local` / `.env` (or your shell), the same database `next dev` will use, and nothing else. `build`, `start` and the e2e suite do not run it; the e2e suite migrates only its own `elivatr_test` database (`tests/e2e/global-setup.ts`). In production, run `npm run db:migrate` as a deploy step (see `docs/production.md`).
 
 ## Scripts
 

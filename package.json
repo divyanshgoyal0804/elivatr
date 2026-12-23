@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "drizzle-kit migrate",
+    "services:up": "docker compose up -d --wait postgres minio mailpit && docker compose up -d minio-init",
+    "services:down": "docker compose stop",
+    "predev": "npm run services:up && drizzle-kit migrate",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
