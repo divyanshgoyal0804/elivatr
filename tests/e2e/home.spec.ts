@@ -287,7 +287,8 @@ test("clients: logos drift and wrap (each logo exists once, no cloned track), ca
   await p2.goto("/");
   await expect(p2.locator(".clients__list img")).toHaveCount(19);
   expect(await p2.locator(".clients__tile").first().evaluate((e) => getComputedStyle(e).transform)).toBe("none");
-  expect(await p2.locator(".clients__tile img").first().evaluate((e) => getComputedStyle(e).filter)).toContain("grayscale"); // monochrome until hovered
+  expect(await p2.locator(".clients__tile img").first().evaluate((e) => decodeURIComponent((e as HTMLImageElement).src))).toContain("/media/derived/logos/"); // pre-processed one-colour marks, no blend mode
+  expect(await p2.locator(".clients__tile img").first().evaluate((e) => getComputedStyle(e).mixBlendMode)).toBe("normal");
   await expect(p2.getByRole("button", { name: "Pause" })).toHaveCount(0);
   await rm.close();
 });

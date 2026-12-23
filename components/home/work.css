@@ -7,7 +7,7 @@
   display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.25rem, 2.6vw, 2.75rem) clamp(1rem, 2.5vw, 2.5rem);
   transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
 }
-.work-row__title { font-size: clamp(1.3rem, 0.6rem + 2.3vw, 3.5rem); line-height: 0.98; font-stretch: 112%; letter-spacing: -0.03em; max-width: 52%; text-wrap: balance; position: relative; z-index: 4; }
+.work-row__title { font-size: clamp(1.3rem, 0.6rem + 2.3vw, 3.5rem); line-height: 0.98; font-stretch: 112%; letter-spacing: -0.03em; max-width: 30em; text-wrap: balance; position: relative; z-index: 4; }
 .work-row__arrow { flex: none; display: grid; place-items: center; width: clamp(3rem, 5vw, 4.75rem); height: clamp(3rem, 5vw, 4.75rem); border-radius: 50%; background: var(--lime); color: var(--ink-deep); transition: rotate 0.4s var(--ease-out); position: relative; z-index: 2; }
 .work-row__link:hover, .work-row__link:focus-visible { background: var(--lime); color: var(--ink-deep); }
 .work-row__link:hover .work-row__arrow, .work-row__link:focus-visible .work-row__arrow { background: var(--ink-deep); color: var(--lime); rotate: 45deg; }
@@ -17,7 +17,7 @@
 .work-row__img { margin: 0; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink-deep); }
 .work-row__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (min-width: 768px) {
-  .work-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: stretch; }
+  .work-row { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); align-items: stretch; }
   .work-row__img { aspect-ratio: auto; min-height: 100%; order: 2; }
   .work-row__link { order: 1; }
 }
@@ -31,5 +31,6 @@
   }
   html.js .work-row[data-hover="true"] .work-row__img { opacity: 1; scale: 1; }
   html.js .work-row__link { padding-block: clamp(1.75rem, 3.4vw, 3.5rem); }
+  html.js .work-row__title { max-width: 52%; } /* leaves the right field free for the following artwork */
 }
 @media (prefers-reduced-motion: reduce) { .work-row__link, .work-row__arrow { transition: none; } }

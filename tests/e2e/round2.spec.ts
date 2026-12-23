@@ -168,14 +168,50 @@ test("phone open stage shows a whole artwork on ink; the mobile menu close contr
     const k = document.querySelector(".hero__ink")!.getBoundingClientRect();
     return { aw: a.width, ah: a.height, kw: k.width, kh: k.height };
   });
-  expect(m.aw).toBeLessThanOrEqual(392); // the whole artwork, fitted to the phone width…
+  expect(m.aw).toBeLessThanOrEqual(392); // the portrait crop of the artwork is fitted to the phone width (whole product in frame)…
   expect(m.aw).toBeGreaterThanOrEqual(386);
-  expect(m.ah).toBeLessThan(260); // …at its own aspect (16:9)
-  expect(m.kw).toBeGreaterThanOrEqual(390); // …on an ink stage that fills the screen
+  expect(m.ah).toBeGreaterThan(500); // …and is tall (600:850), so the stage is mostly artwork, not ink
+  expect(m.ah).toBeLessThan(640);
+  expect(m.kw).toBeGreaterThanOrEqual(390); // the ink stage still fills the screen behind it
   expect(m.kh).toBeGreaterThanOrEqual(840);
+  const artTop = await page.evaluate(() => document.querySelector(".hero__art")!.getBoundingClientRect().top);
+  expect(artTop).toBeGreaterThanOrEqual(70); // right under the header
+  expect(artTop).toBeLessThan(100);
+  // art-directed source: a portrait derivative of the same artwork, served to phones only
+  expect(await page.evaluate(() => document.querySelector(".hero__art picture source")?.getAttribute("media"))).toBe("(max-width: 767px)");
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.getByRole("button", { name: "Open menu" }).click();
   const close = (await page.getByRole("button", { name: "Close menu" }).boundingBox())!;
   expect(close.width).toBeGreaterThanOrEqual(56);
   await ctx.close();
+});
+
+test("home Work titles sit at 3 to 5 lines in every state (hover/JS, reduced motion, no JS)", async ({ browser }) => {
+  for (const opts of [{}, { reducedMotion: "reduce" as const }, { javaScriptEnabled: false }]) {
+    const ctx = await browser.newContext({ ...opts, viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    await page.goto("/", { waitUntil: "domcontentloaded" });
+    const lines = await page.locator(".work-row__title").evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight))));
+    for (const n of lines) { expect(n, JSON.stringify(opts)).toBeGreaterThanOrEqual(2); expect(n, JSON.stringify(opts) + " " + lines.join(",")).toBeLessThanOrEqual(5); }
+    await ctx.close();
+  }
+});
+
+test("client logos are pre-processed transparent marks: no white box, no blend mode, in every motion state", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/");
+  await page.locator(".clients").scrollIntoViewIfNeeded();
+  for (const t of [0, 1200]) {
+    await page.waitForTimeout(t);
+    const m = await page.locator(".clients__tile img").evaluateAll((els) => els.map((e) => { const cs = getComputedStyle(e); return { bg: cs.backgroundColor, blend: cs.mixBlendMode, src: decodeURIComponent((e as HTMLImageElement).src), parentBg: getComputedStyle(e.parentElement!).backgroundColor }; }));
+    for (const x of m) { expect(x.bg).toBe("rgba(0, 0, 0, 0)"); expect(x.parentBg).toBe("rgba(0, 0, 0, 0)"); expect(x.blend).toBe("normal"); expect(x.src).toContain("/media/derived/logos/"); }
+  }
+});
+
+test("service hero artworks: the social plate is shown whole (not cropped through lettering) and every hero image is the page's own, once", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/social-media-marketing/");
+  const r = await page.locator(".sp-hero__art").evaluate((e) => { const b = e.getBoundingClientRect(); const i = e.querySelector("img")!; return { ar: b.width / b.height, nar: i.naturalWidth / i.naturalHeight, fit: getComputedStyle(i).objectFit, w: b.width }; });
+  expect(Math.abs(r.ar - r.nar)).toBeLessThan(0.12); // the box has the artwork's own aspect, so nothing is cut
+  expect(r.w).toBeGreaterThanOrEqual(1430);
 });

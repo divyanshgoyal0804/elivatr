@@ -83,7 +83,8 @@ export default function Home() {
       />
       <Clients
         heading={home.clients.heading.text}
-        logos={home.clients.logos.map((l) => ({ path: l.path, width: l.width, height: l.height, alt: l.text }))}
+        // one-colour transparent derivatives of the same logos (scripts/make-derived-assets.mjs): no blend mode, so they stay knocked out on lime in every motion state
+        logos={home.clients.logos.map((l) => ({ path: l.path.replace("/media/source/", "/media/derived/logos/"), width: l.width, height: l.height, alt: l.text }))}
       />
       <Process
         heading={home.process.heading.text}

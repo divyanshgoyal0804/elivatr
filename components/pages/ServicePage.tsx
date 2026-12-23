@@ -64,8 +64,8 @@ export function ServicePage({ path }: { path: string }) {
         <div className="container-site sp-hero__in">
           <h1 className="display sp-hero__h" data-reveal="lines">{txt(h1)}</h1>
           {lead ? (
-            <figure className="sp-hero__art" data-plate>
-              <Image src={lead.path} alt="" width={lead.width} height={lead.height} priority sizes="(min-width: 900px) 46vw, 100vw" />
+            <figure className="sp-hero__art" data-plate data-wide={lead.width / lead.height > 1.9 ? "true" : undefined}>
+              <Image src={lead.path} alt={altByPath.get(lead.path) ?? ""} width={lead.width} height={lead.height} loading="eager" fetchPriority="high" sizes={lead.width / lead.height > 1.9 ? "100vw" : "(min-width: 900px) 46vw, 100vw"} />
             </figure>
           ) : null}
           <nav className="sp-toc" aria-label="On this page">

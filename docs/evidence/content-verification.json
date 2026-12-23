@@ -1,5 +1,5 @@
 {
- "base": "http://localhost:3100",
+ "base": "http://localhost:3110",
  "results": [
   {
    "slug": "2026--09",
@@ -8764,7 +8764,7 @@
    "linksOk": 67,
    "mediaMissing": [],
    "mediaExtra": [
-    "2024-03-whatsapp-image-2026-09-18-at-17.41.57-2 (img)",
+    "2026-11-whatsapp-image-2026-11-04-at-03.57.35-2 (img)",
     "2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)",
     "2026-11-whatsapp-image-2026-11-04-at-03.57.34 (img)",
     "2026-11-whatsapp-image-2026-11-04-at-22.02.54 (img)",
@@ -11298,7 +11298,7 @@
    "linksOk": 67,
    "mediaMissing": [],
    "mediaExtra": [
-    "2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)",
+    "2024-03-13-100 (img)",
     "2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)",
     "2026-12-whatsapp-image-2026-12-12-at-1.15.40-pm (img)",
     "2024-03-whatsapp-image-2026-09-18-at-17.41.57 (img)"
@@ -11687,8 +11687,8 @@
    "linksOk": 70,
    "mediaMissing": [],
    "mediaExtra": [
-    "2024-03-whatsapp-image-2026-09-18-at-17.41.57-2 (img)",
     "2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)",
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)",
     "2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)"
    ],
    "mediaChecked": 3,
@@ -14173,7 +14173,7 @@
    "linksOk": 68,
    "mediaMissing": [],
    "mediaExtra": [
-    "2024-03-slide-3 (img)",
+    "2024-03-slide-7 (img)",
     "2024-03-13-100 (img)",
     "2026-11-whatsapp-image-2026-11-04-at-03.57.35-1 (img)"
    ],
@@ -14732,7 +14732,7 @@
   {
    "what": "robots.txt disallows /admin",
    "ok": true,
-   "detail": "User-Agent: * Allow: / Disallow: /admin Disallow: /api Disallow: /preview Sitemap: http://localhost:3100/sitemap.xml "
+   "detail": "User-Agent: * Allow: / Disallow: /admin Disallow: /api Disallow: /preview Sitemap: http://localhost:3110/sitemap.xml "
   }
  ]
 }

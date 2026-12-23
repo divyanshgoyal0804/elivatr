@@ -9,12 +9,12 @@
 .clients__pause:hover { background: var(--bone); color: var(--ink-deep); }
 .clients__pause:active { transform: scale(0.93); }
 
-/* Logos are large and monochrome on the lime field: greyscale + multiply turns white backgrounds into lime and colour into ink; colour returns on hover. */
+/* Logos are large one-colour ink marks on the lime field. They are pre-processed transparent assets (no blend mode), so they never gain a box in motion. */
 .clients__rail { padding-inline: var(--gutter); }
 .clients__list { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(1rem, 2.5vw, 2.5rem) clamp(1.5rem, 4vw, 4rem); margin: 0; padding: 0; list-style: none; }
 .clients__tile { display: grid; place-items: center; flex: 0 1 15rem; height: clamp(6rem, 9vw, 9rem); }
-.clients__tile img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(1) contrast(1.15); mix-blend-mode: multiply; transition: filter 0.4s var(--ease-out); }
-.clients__tile:hover img { filter: none; }
+.clients__tile img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; opacity: 0.82; transition: opacity 0.3s var(--ease-out), scale 0.4s var(--ease-out); }
+.clients__tile:hover img { opacity: 1; scale: 1.06; }
 
 /* running: one row of logos, wrapped by script. The layout is set from first paint under html.js so arming it never shifts the page. */
 @media (prefers-reduced-motion: no-preference) {

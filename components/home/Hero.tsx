@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import Link from "next/link";
 import { Fragment, useRef, useState } from "react";
 import gsap from "gsap";
@@ -30,6 +30,28 @@ function wipesFor(n: number): [number, number][] {
   if (n < 2) return [];
   const seg = (1 - FIRST_WIPE) / (n - 2 + 0.6);
   return Array.from({ length: n - 1 }, (_, i) => [FIRST_WIPE + i * seg, FIRST_WIPE + i * seg + 0.6 * seg] as [number, number]);
+}
+
+/** Phone art direction: a portrait crop (derived from the same original, see scripts/make-derived-assets.mjs) centred on the product, so a whole product reads in a portrait frame. */
+const PHONE_CROP: Record<string, string> = {
+  "2025-08-Fineart-4.webp": "/media/derived/hero-phone-tubes.webp",
+  "2025-08-Nasha-Nawab.webp": "/media/derived/hero-phone-nasha.webp",
+  "2025-08-Saldah-AD-1.webp": "/media/derived/hero-phone-saldah.webp",
+};
+
+/** One <img> per artwork (so nothing repeats); on phones its <picture> source swaps to the portrait crop. */
+function HeroArt({ slide, priority }: { slide: HeroSlide; priority?: boolean }) {
+  const common = { alt: slide.alt, fill: true, sizes: "100vw", quality: 90, priority } as const;
+  const { props } = getImageProps({ ...common, src: slide.path });
+  const crop = PHONE_CROP[slide.path.split("/").pop() ?? ""];
+  const { srcSet: phoneSet } = crop ? getImageProps({ ...common, src: crop }).props : { srcSet: undefined };
+  const { srcSet, src, alt, ...img } = props;
+  return (
+    <picture>
+      {phoneSet ? <source media="(max-width: 767px)" srcSet={phoneSet} /> : null}
+      <img {...img} src={src} srcSet={srcSet} alt={alt} className="hero-slide__img" />
+    </picture>
+  );
 }
 
 const ENHANCED_Q = "(min-height: 620px) and (prefers-reduced-motion: no-preference)";
@@ -73,22 +95,28 @@ export function Hero({
 
         // The first artwork's one <img> lives in the window. Scrolling scales that same element up (transform only, so no layout shift)
         // until it covers the pin; the pin clips the overflow.
-        const m = { dx: 0, dy: 0, cover: 1, art: 1 };
+        const m = { dx: 0, dy: 0, adx: 0, ady: 0, cover: 1, art: 1 };
         const measure = () => {
           const pr = pin.getBoundingClientRect();
           const wr = win.getBoundingClientRect();
-          m.dx = pr.left + pr.width / 2 - (wr.left + wr.width / 2);
-          m.dy = pr.top + pr.height / 2 - (wr.top + wr.height / 2);
+          const cx = wr.left + wr.width / 2;
+          const cy = wr.top + wr.height / 2;
+          m.dx = pr.left + pr.width / 2 - cx;
+          m.dy = pr.top + pr.height / 2 - cy;
           m.cover = Math.max(pr.width / wr.width, pr.height / wr.height) * 1.01; // 1% over, so no hairline of lime shows at the edge
-          // phones: the whole artwork is shown (fitted to the width) on an ink stage, so a whole product reads; wider screens fill the stage
-          m.art = window.matchMedia("(max-width: 767px)").matches ? pr.width / wr.width : m.cover;
+          const phone = window.matchMedia("(max-width: 767px)").matches;
+          // phones: the portrait crop is fitted to the width (the whole product shows) and sits right under the header, with the controls in the ink below it
+          m.art = phone ? pr.width / wr.width : m.cover;
+          const header = document.querySelector<HTMLElement>(".site-header")?.getBoundingClientRect().bottom ?? 0;
+          m.adx = m.dx;
+          m.ady = phone ? pr.top + Math.max(header, 0) + 8 + (wr.height * m.art) / 2 - cy : m.dy;
         };
         const open = { p: 0 };
         const apply = () => {
           const p = open.p;
-          const t = (s: number) => (p === 0 ? "" : `translate3d(${m.dx * p}px, ${m.dy * p}px, 0) scale(${1 + (s - 1) * p})`);
-          art.style.transform = t(m.art);
-          ink.style.transform = t(m.cover);
+          const t = (s: number, dx: number, dy: number) => (p === 0 ? "" : `translate3d(${dx * p}px, ${dy * p}px, 0) scale(${1 + (s - 1) * p})`);
+          art.style.transform = t(m.art, m.adx, m.ady);
+          ink.style.transform = t(m.cover, m.dx, m.dy);
         };
         measure();
         apply();
@@ -178,7 +206,7 @@ export function Hero({
                         <span className="hero__window" aria-hidden="true">
                           <span className="hero__ink" />
                           <span className="hero__art">
-                            <Image src={first.path} alt={first.alt} fill sizes="100vw" quality={90} priority className="hero-slide__img" />
+                            <HeroArt slide={first} priority />
                           </span>
                         </span>
                       </>
@@ -205,7 +233,7 @@ export function Hero({
                 return (
                   <li key={s.path} className="hero-slide" aria-hidden={on ? undefined : true}>
                     <Link href={s.href ?? "/work/"} tabIndex={enhanced && !(expanded && i === active) ? -1 : undefined}>
-                      <Image src={s.path} alt={s.alt} fill sizes="100vw" quality={90} className="hero-slide__img" />
+                      <HeroArt slide={s} />
                     </Link>
                   </li>
                 );

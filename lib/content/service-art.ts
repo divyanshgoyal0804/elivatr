@@ -40,7 +40,7 @@ export const SERVICE_ART: Record<string, Art[][]> = {
   ],
   "/social-media-marketing/": [
     [wb("56-1", 1536, 1024), svc1],
-    [wa("03.57.34-1")],
+    [wb("57-1", 1536, 1024)],
     [wa("03.57.34-2")],
     [wa("22.02.54"), svc2],
     [wb("55", 1600, 1066)],
@@ -68,8 +68,9 @@ export const SERVICE_ART: Record<string, Art[][]> = {
 export const SERVICE_LEAD: Record<string, Art> = {
   "/packaging-design/": a("2025-08-Saldah-AD-1.webp", 1550, 850),
   "/brand-identity/": a("2024-03-Slide-6.webp", 1600, 900),
-  "/website-development/": a("2024-03-Slide-3.webp", 1600, 900),
-  "/social-media-marketing/": wb("57-2", 1536, 1024),
-  "/seo/": wb("55", 1600, 1066),
-  "/google-meta-ads/": wb("57-2", 1536, 1024),
+  "/website-development/": a("2024-03-Slide-7.webp", 1600, 900),
+  // the social creative-post plate (the page owns it; it moved here from a topic slot) is shown whole, never cropped through lettering
+  "/social-media-marketing/": wa("03.57.34-1"),
+  "/seo/": a("2024-03-13-100.webp", 1600, 900),
+  "/google-meta-ads/": wa("03.57.35-2"),
 };
