@@ -57,13 +57,42 @@ export function zodFieldErrors(error: z.ZodError): FieldErrors {
   return out;
 }
 
-/* ---------- resume file checks ---------- */
+/* ---------- resume file checks ----------
+ * The CV never travels through a server action (Vercel caps request bodies at 4.5 MB): the browser PUTs it straight to a
+ * private `career/` prefix in the bucket via a presigned URL, and the action receives only the object key. */
 const ALLOWED_EXT = ["pdf", "doc", "docx"] as const;
 export type ResumeExt = (typeof ALLOWED_EXT)[number];
+
+export const RESUME_MIME: Record<ResumeExt, string> = {
+  pdf: "application/pdf",
+  doc: "application/msword",
+  docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+};
+export const RESUME_PREFIX = "career/";
+export const RESUME_UPLOAD_TTL_SECONDS = 10 * 60;
 
 export function resumeExtension(filename: string): ResumeExt | null {
   const ext = filename.toLowerCase().split(".").pop() ?? "";
   return (ALLOWED_EXT as readonly string[]).includes(ext) ? (ext as ResumeExt) : null;
+}
+
+/** `career/<form-token nonce>/<uuid>.<ext>`: bound to the form token that requested it, nothing client-chosen in the path. */
+export const resumeKeyFor = (nonce: string, uuid: string, ext: ResumeExt) => `${RESUME_PREFIX}${nonce}/${uuid}.${ext}`;
+
+/** The extension when `key` is exactly a key issued for this nonce; null otherwise (path tricks, other tokens, other prefixes). */
+export function parseResumeKey(key: unknown, nonce: string | null): ResumeExt | null {
+  if (typeof key !== "string" || !nonce) return null;
+  const m = /^career\/([0-9a-f]{8,64})\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\.(pdf|doc|docx)$/.exec(key);
+  return m && m[1] === nonce ? (m[2] as ResumeExt) : null;
+}
+
+/** Validate what the browser DECLARES before issuing an upload URL. */
+export function validateResumeDeclared(input: { filename: unknown; bytes: unknown }): { ok: true; ext: ResumeExt; mime: string; bytes: number } | { ok: false; error: string } {
+  const ext = typeof input.filename === "string" && input.filename.length <= 255 ? resumeExtension(input.filename) : null;
+  if (!ext) return { ok: false, error: "Upload a PDF, DOC or DOCX file" };
+  if (typeof input.bytes !== "number" || !Number.isInteger(input.bytes) || input.bytes <= 0) return { ok: false, error: "The file is empty" };
+  if (input.bytes > RESUME_MAX_BYTES) return { ok: false, error: "The file is larger than 5 MB" };
+  return { ok: true, ext, mime: RESUME_MIME[ext], bytes: input.bytes };
 }
 
 const startsWith = (b: Uint8Array, sig: number[]) => sig.every((v, i) => b[i] === v);
@@ -75,7 +104,9 @@ export function resumeMagicOk(ext: ResumeExt, bytes: Uint8Array): boolean {
   return startsWith(bytes, [0x50, 0x4b, 0x03, 0x04]); // docx = zip
 }
 
+/** Verify the STORED object (size from HEAD, first bytes from a ranged GET). */
 export function validateResume(file: { name: string; size: number }, bytes: Uint8Array): string | null {
+  if (file.size <= 0) return "The file is empty";
   if (file.size > RESUME_MAX_BYTES) return "The file is larger than 5 MB";
   const ext = resumeExtension(file.name);
   if (!ext) return "Upload a PDF, DOC or DOCX file";

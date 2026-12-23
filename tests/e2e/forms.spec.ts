@@ -170,3 +170,41 @@ test("career: rejects a spoofed resume file", async ({ page }) => {
   await page.getByRole("button", { name: "submit" }).click();
   await expect(page.getByLabel("Upload Resume:")).toHaveAttribute("aria-invalid", "true");
 });
+
+test("career: a valid CV goes straight to storage (presigned PUT), not through the server action", async ({ page }) => {
+  await page.goto("/career/");
+  await page.getByLabel("Your Name").fill("Cand");
+  await page.getByLabel("Your E-mail").fill("cand@example.test");
+  await page.getByLabel("Phone Number").fill("9310766684");
+  await page.getByLabel("Job Profile").fill("Designer");
+  await page.getByLabel("Upload Resume:").setInputFiles({ name: "cv.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4\n% resume body") });
+  await page.waitForTimeout(MIN_WAIT);
+  const presign = page.waitForResponse((r) => r.url().includes("/api/career/resume/") && r.request().method() === "POST");
+  const put = page.waitForResponse((r) => r.request().method() === "PUT" && /\/career\//.test(r.url()));
+  const action = page.waitForRequest((r) => r.method() === "POST" && r.url().endsWith("/career/") && !!r.headers()["next-action"]);
+  await page.getByRole("button", { name: "submit" }).click();
+  const pj = (await (await presign).json()) as { key: string };
+  expect(pj.key).toMatch(/^career\/[0-9a-f]+\/[0-9a-f-]{36}\.pdf$/);
+  expect((await put).ok()).toBe(true);
+  // the action request carries text fields only (no file part)
+  expect((await action).postData() ?? "").not.toContain("%PDF");
+  // CAREER_TO is unset in e2e, so delivery honestly fails, but the CV itself was accepted (no resume field error)
+  await expect(page.locator(".pf-status [data-status=error]")).toContainText("not available");
+  await expect(page.getByLabel("Upload Resume:")).not.toHaveAttribute("aria-invalid", "true");
+});
+
+test("career: the presign endpoint is gated by a signed token, type and size", async ({ page, request }) => {
+  await page.goto("/career/");
+  const token = await page.locator('input[name="form_token"]').inputValue();
+  const post = (data: object) => request.post("/api/career/resume/", { data });
+  expect((await post({ token: "junk", filename: "cv.pdf", bytes: 100 })).status()).toBe(400);
+  expect((await post({ token: token.replace(/^career/, "contact"), filename: "cv.pdf", bytes: 100 })).status()).toBe(400);
+  expect((await post({ token, filename: "cv.exe", bytes: 100 })).status()).toBe(422);
+  expect((await post({ token, filename: "cv.pdf", bytes: 5 * 1024 * 1024 + 1 })).status()).toBe(422);
+  expect((await post({ token, filename: "cv.pdf", bytes: 100, hp_confirm: "bot" })).status()).toBe(400);
+  expect((await request.post("/api/career/resume/", { form: { token } })).status()).toBe(415);
+  const ok = await post({ token, filename: "cv.pdf", bytes: 100 });
+  expect(ok.status()).toBe(200);
+  expect(ok.headers()["cache-control"]).toBe("no-store");
+  expect(((await ok.json()) as { key: string }).key).toMatch(/^career\//);
+});

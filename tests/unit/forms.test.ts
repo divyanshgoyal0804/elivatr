@@ -1,7 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
 import { careerSchema, contactSchema, resumeMagicOk, validateResume, RESUME_MAX_BYTES } from "@/lib/forms/schemas";
-import { HONEYPOT_FIELD, TOKEN_FIELD, createNonceStore, isHoneypotFilled, makeToken, tokenNonce, verifyToken } from "@/lib/forms/guard";
+import { HONEYPOT_FIELD, TOKEN_FIELD, checkToken, createNonceStore, isHoneypotFilled, makeToken, tokenNonce, verifyToken } from "@/lib/forms/guard";
 import { SHARED_BUCKET, rateLimitKey, trustedHops } from "@/lib/forms/ip";
+import { validateResumeDeclared } from "@/lib/forms/schemas";
 import { createRateLimiter } from "@/lib/forms/ratelimit";
 import { handleCareer, handleContact, type FormDeps } from "@/lib/forms/handle";
 
@@ -79,14 +80,16 @@ describe("token / honeypot", () => {
     expect(tokenNonce(a)).not.toBe(tokenNonce(b));
     expect(tokenNonce(a)).toMatch(/^[0-9a-f]{24}$/);
   });
-  it("a used nonce is rejected until its TTL passes", () => {
+  it("a used nonce is rejected until its TTL passes", async () => {
     const t0 = 1_700_000_000_000;
     const store = createNonceStore(1000);
     const tok = makeToken(SECRET, "contact", t0);
-    expect(verifyToken(SECRET, tok, "contact", t0 + 5000, store)).toBe("ok");
-    store.add(tokenNonce(tok)!, t0 + 5000);
-    expect(verifyToken(SECRET, tok, "contact", t0 + 5500, store)).toBe("replayed");
-    expect(store.has(tokenNonce(tok)!, t0 + 6001)).toBe(false); // TTL elapsed
+    const nonce = tokenNonce(tok)!;
+    expect(await checkToken(SECRET, tok, "contact", t0 + 5000, store)).toBe("ok");
+    expect(await store.claim(nonce, t0 + 5000)).toBe(true);
+    expect(await store.claim(nonce, t0 + 5100)).toBe(false); // single use
+    expect(await checkToken(SECRET, tok, "contact", t0 + 5500, store)).toBe("replayed");
+    expect(await store.has(nonce, t0 + 6001)).toBe(false); // TTL elapsed
     expect(store.size()).toBe(0);
   });
 });
@@ -112,27 +115,27 @@ describe("rate-limit key (ip.ts)", () => {
     expect(rateLimitKey({ trustProxy: "1", xForwardedFor: null })).toBe(SHARED_BUCKET);
     expect(trustedHops("2")).toBe(2);
   });
-  it("a spoofed leftmost hop cannot dodge the limiter", () => {
+  it("a spoofed leftmost hop cannot dodge the limiter", async () => {
     const l = createRateLimiter({ limit: 2, windowMs: 1000 });
     const hit = (spoof: string) => l.hit(rateLimitKey({ trustProxy: "1", xForwardedFor: `${spoof}, 203.0.113.9` }), 0);
-    expect([hit("1.1.1.1"), hit("2.2.2.2"), hit("3.3.3.3")]).toEqual([true, true, false]);
+    expect([await hit("1.1.1.1"), await hit("2.2.2.2"), await hit("3.3.3.3")]).toEqual([true, true, false]);
     const shared = (spoof: string) => l.hit(rateLimitKey({ trustProxy: undefined, xForwardedFor: spoof }), 5000);
-    expect([shared("a"), shared("b"), shared("c")]).toEqual([true, true, false]);
+    expect([await shared("a"), await shared("b"), await shared("c")]).toEqual([true, true, false]);
   });
 });
 
 describe("rate limiter", () => {
-  it("allows `limit` hits per window then blocks, per key", () => {
+  it("allows `limit` hits per window then blocks, per key", async () => {
     const l = createRateLimiter({ limit: 2, windowMs: 1000 });
-    expect([l.hit("a", 0), l.hit("a", 1), l.hit("a", 2)]).toEqual([true, true, false]);
-    expect(l.hit("b", 3)).toBe(true);
-    expect(l.hit("a", 1001)).toBe(true); // new window
+    expect([await l.hit("a", 0), await l.hit("a", 1), await l.hit("a", 2)]).toEqual([true, true, false]);
+    expect(await l.hit("b", 3)).toBe(true);
+    expect(await l.hit("a", 1001)).toBe(true); // new window
   });
-  it("evicts least-recently-used keys past maxKeys", () => {
+  it("evicts least-recently-used keys past maxKeys", async () => {
     const l = createRateLimiter({ limit: 1, windowMs: 1e9, maxKeys: 2 });
-    l.hit("a", 0); l.hit("b", 0); l.hit("c", 0);
+    await l.hit("a", 0); await l.hit("b", 0); await l.hit("c", 0);
     expect(l.size()).toBe(2);
-    expect(l.hit("a", 1)).toBe(true); // "a" was evicted so it starts fresh
+    expect(await l.hit("a", 1)).toBe(true); // "a" was evicted so it starts fresh
   });
 });
 
@@ -216,7 +219,7 @@ describe("handleContact token rules", () => {
   it("junk POSTs without a valid token do not consume the rate limit", async () => {
     const d = deps();
     for (let i = 0; i < 20; i++) await handleContact(contactForm({ [TOKEN_FIELD]: "garbage" }), d);
-    expect(d.limiter.size()).toBe(0);
+    expect((d.limiter as ReturnType<typeof createRateLimiter>).size()).toBe(0);
     const ok = await handleContact(contactForm(), d);
     expect(ok.status).toBe("success");
   });
@@ -262,32 +265,87 @@ describe("handleContact token rules", () => {
   });
 });
 
-describe("handleCareer", () => {
-  const form = (file?: File, extra: Record<string, string> = {}) => {
+describe("handleCareer (CV arrives as an object key, never as a request body)", () => {
+  const NONCE = tokenNonce(careerTokenAt)!;
+  const UUID = "0b0c0d0e-1111-4222-8333-444455556666";
+  const keyFor = (ext = "pdf", nonce = NONCE) => `career/${nonce}/${UUID}.${ext}`;
+  const form = (key?: string, extra: Record<string, string> = {}) => {
     const fd = new FormData();
     for (const [k, v] of Object.entries({ name: "Ravi", email: "r@b.co", phone: "9310766684", jobProfile: "Designer", [TOKEN_FIELD]: careerTokenAt, ...extra })) fd.set(k, v);
-    if (file) fd.set("resume", file);
+    if (key) { fd.set("resumeKey", key); fd.set("resumeName", "My CV.pdf"); }
     return fd;
   };
-  it("attaches a valid PDF to the mail", async () => {
-    const d = deps({ to: "hr@example.test", kind: "career" });
-    const pdf = new File([new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 1, 2])], "cv.pdf", { type: "application/pdf" });
-    const r = await handleCareer(form(pdf), d);
+  function store(objects: Record<string, Uint8Array>) {
+    const removed: string[] = [];
+    const resumes = {
+      head: async (k: string) => (k in objects ? { size: objects[k]!.length } : null),
+      readHead: async (k: string) => objects[k]!.subarray(0, 16),
+      read: async (k: string) => Buffer.from(objects[k]!),
+      remove: async (k: string) => { removed.push(k); delete objects[k]; },
+    };
+    return { resumes, removed };
+  }
+  const pdf = new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 1, 2]);
+  it("attaches the stored PDF to the mail and then deletes the object", async () => {
+    const { resumes, removed } = store({ [keyFor()]: pdf });
+    const d = deps({ to: "hr@example.test", kind: "career", resumes });
+    const r = await handleCareer(form(keyFor()), d);
     expect(r.status).toBe("success");
     const mail = d.sent.mock.calls[0]![0];
-    expect(mail.attachments?.[0]?.filename).toBe("cv.pdf");
+    expect(mail.attachments?.[0]?.filename).toBe("My CV.pdf");
+    expect(mail.attachments?.[0]?.content.equals(Buffer.from(pdf))).toBe(true);
+    expect(removed).toEqual([keyFor()]);
   });
-  it("rejects a spoofed file and sends nothing", async () => {
-    const d = deps({ to: "hr@example.test", kind: "career" });
-    const r = await handleCareer(form(new File([new Uint8Array([1, 2, 3, 4])], "cv.pdf")), d);
+  it("rejects stored bytes that are not what the extension says, deletes them, sends nothing", async () => {
+    const { resumes, removed } = store({ [keyFor()]: new Uint8Array([1, 2, 3, 4]) });
+    const d = deps({ to: "hr@example.test", kind: "career", resumes });
+    const r = await handleCareer(form(keyFor()), d);
     expect(r.status).toBe("error");
     expect(r.fieldErrors).toHaveProperty("resume");
     expect(d.sent).not.toHaveBeenCalled();
+    expect(removed).toEqual([keyFor()]);
+  });
+  it("rejects an over-size object", async () => {
+    const big = new Uint8Array(5 * 1024 * 1024 + 1); big.set(pdf);
+    const { resumes } = store({ [keyFor()]: big });
+    const d = deps({ to: "hr@example.test", kind: "career", resumes });
+    const r = await handleCareer(form(keyFor()), d);
+    expect(r.fieldErrors?.resume).toMatch(/5 MB/);
+    expect(d.sent).not.toHaveBeenCalled();
+  });
+  it("only honours keys issued for this form token (other nonce, other prefix, traversal)", async () => {
+    const other = keyFor("pdf", "ab".repeat(12));
+    const { resumes } = store({ [other]: pdf, [`uploads/${UUID}.pdf`]: pdf, [keyFor()]: pdf });
+    for (const bad of [other, `uploads/${UUID}.pdf`, `career/${NONCE}/../${UUID}.pdf`, keyFor("exe")]) {
+      const d = deps({ to: "hr@example.test", kind: "career", resumes });
+      const r = await handleCareer(form(bad), d);
+      expect(r.fieldErrors, bad).toHaveProperty("resume");
+      expect(d.sent).not.toHaveBeenCalled();
+    }
+  });
+  it("a missing object (upload never finished) is a field error", async () => {
+    const d = deps({ to: "hr@example.test", kind: "career", resumes: store({}).resumes });
+    expect((await handleCareer(form(keyFor()), d)).fieldErrors).toHaveProperty("resume");
+  });
+  it("no resume is fine", async () => {
+    const d = deps({ to: "hr@example.test", kind: "career", resumes: store({}).resumes });
+    expect((await handleCareer(form(), d)).status).toBe("success");
   });
   it("CAREER_TO unset → honest failure (no fallback to the contact recipient)", async () => {
     const d = deps({ to: undefined, kind: "career" });
     const r = await handleCareer(form(), d);
     expect(r.status).toBe("error");
     expect(d.sent).not.toHaveBeenCalled();
+  });
+});
+
+describe("resume upload rules", () => {
+  it("declared uploads: type, size and emptiness", () => {
+    expect(validateResumeDeclared({ filename: "cv.PDF", bytes: 1000 })).toMatchObject({ ok: true, mime: "application/pdf" });
+    expect(validateResumeDeclared({ filename: "cv.docx", bytes: 5 * 1024 * 1024 })).toMatchObject({ ok: true });
+    expect(validateResumeDeclared({ filename: "cv.exe", bytes: 10 })).toMatchObject({ ok: false });
+    expect(validateResumeDeclared({ filename: "cv.pdf", bytes: 5 * 1024 * 1024 + 1 })).toMatchObject({ ok: false });
+    expect(validateResumeDeclared({ filename: "cv.pdf", bytes: 0 })).toMatchObject({ ok: false });
+    expect(validateResumeDeclared({ filename: "cv.pdf", bytes: 1.5 })).toMatchObject({ ok: false });
   });
 });

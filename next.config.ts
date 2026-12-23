@@ -6,8 +6,16 @@ const nextConfig: NextConfig = {
   distDir: process.env.NEXT_DIST_DIR || ".next",
   reactStrictMode: true,
   poweredByHeader: false,
-  experimental: { serverActions: { bodySizeLimit: "6mb" } }, // career form resume (≤5 MB) + multipart overhead
+  // No raised server-action body limit: the career CV goes straight to storage (presigned PUT), so actions only carry small text fields
+  // (Vercel caps request bodies at 4.5 MB regardless).
   serverExternalPackages: ["@ffprobe-installer/ffprobe", "sharp"],
+  // The upload-verification route runs ffprobe and sharp. @ffprobe-installer/ffprobe finds its platform binary with a computed
+  // require.resolve (`@ffprobe-installer/${platform}-${arch}/ffprobe`), which the file tracer cannot follow, and sharp's native
+  // addon is likewise a computed require. List both explicitly (only the installed platform's packages exist, so on Vercel this
+  // is linux-x64) and only for this route, so no other function carries the ~40 MB of binaries.
+  outputFileTracingIncludes: {
+    "/api/admin/media/[id]/complete": ["./node_modules/@ffprobe-installer/**/*", "./node_modules/@img/**/*", "./node_modules/sharp/**/*"],
+  },
   trailingSlash: true, // original Elivatr paths all end in a slash
   async headers() {
     // Admin pages and APIs hold drafts: never cached, never indexed.
