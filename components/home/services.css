@@ -1,9 +1,9 @@
 /* ================= SERVICES: pinned scroll stack ================= */
 .svc { background: var(--ink-deep); }
-.svc-head, .svc-panel { position: relative; display: flex; align-items: stretch; min-height: min(100svh, 52rem); overflow: clip; }
-.svc__in { display: grid; width: 100%; padding-block: calc(var(--header-h) + 1.25rem) clamp(1.25rem, 2.5vw, 2.5rem); transform-origin: 50% 100%; }
+.svc-head { position: relative; padding: clamp(3.5rem, 7vw, 7rem) 0 clamp(2rem, 4vw, 4rem); }
+.svc-panel { position: relative; display: flex; align-items: stretch; min-height: min(100svh, 52rem); overflow: clip; }
+.svc-panel .svc__in { display: grid; width: 100%; padding-block: calc(var(--header-h) + 1.25rem) clamp(1.25rem, 2.5vw, 2.5rem); transform-origin: 50% 100%; }
 
-.svc-head .svc__in { align-content: end; }
 .svc-head__h { --fit-d: 6.4; --fit-m: 6.4; margin: 0; line-height: 0.82; font-stretch: 122%; color: var(--lime); }
 
 .svc-panel .svc__in { grid-template-rows: 1fr auto; row-gap: 2rem; align-content: stretch; }
@@ -33,7 +33,7 @@
 
 /* Stack: sticky full-viewport panels, each sliding over the last. CSS only, so it works without JS. */
 @media (prefers-reduced-motion: no-preference) and (min-height: 700px) {
-  .svc-head, .svc-panel { position: sticky; top: 0; height: 100svh; min-height: 0; }
+  .svc-panel { position: sticky; top: 0; height: 100svh; min-height: 0; }
 }
 
 /* Each panel carries one distinct artwork, full-bleed to the panel edge; the copy sits on the other half. */

@@ -1,36 +1,35 @@
-/* ================= WORK: near-black, artwork at poster scale ================= */
+/* ================= WORK: near-black rows, project titles at display scale, artwork follows the cursor ================= */
 .work { position: relative; padding-block: var(--spacing-section); }
-.work__h { --fit-d: 7.05; --fit-m: 4.05; margin: 0 0 clamp(2.5rem, 6vw, 7rem); line-height: 0.84; font-stretch: 122%; color: var(--bone); }
-.work__grid { list-style: none; margin: 0; padding: 0; row-gap: clamp(2.5rem, 7vw, 8rem); }
-.work-t__link { display: block; position: relative; cursor: pointer; }
-.work-t__frame { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--ink-deep); clip-path: inset(0 0 0 0); transition: clip-path 1s var(--ease-out); }
-.work-t--wide .work-t__frame { aspect-ratio: 16 / 10; }
-.work-t--cine .work-t__frame { aspect-ratio: 21 / 9; }
-.work-t--port .work-t__frame { aspect-ratio: 4 / 5; }
-/* The zoom lives on the wrapper (CSS `scale`); the cursor pan lives on the image (GSAP transform), so the two never fight. */
-.work-t__zoom { display: block; width: 100%; height: 100%; scale: 1.12; transition: scale 1.1s var(--ease-out); }
-.work-t__img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.work-t__link:hover .work-t__zoom, .work-t__link:focus-visible .work-t__zoom { scale: 1.2; }
-.work-t__link:focus-visible { outline-offset: 6px; }
+.work__h { --fit-d: 7.05; --fit-m: 4.05; margin: 0 0 clamp(2.5rem, 6vw, 6rem); line-height: 0.84; font-stretch: 122%; color: var(--bone); }
+.work__rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.work-row { position: relative; background: #1b1b1b; }
+.work-row__link {
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.25rem, 2.6vw, 2.75rem) clamp(1rem, 2.5vw, 2.5rem);
+  transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
+}
+.work-row__title { font-size: clamp(1.4rem, 0.7rem + 2.8vw, 4.25rem); line-height: 0.98; font-stretch: 112%; letter-spacing: -0.03em; max-width: 26ch; text-wrap: balance; position: relative; z-index: 2; }
+.work-row__arrow { flex: none; display: grid; place-items: center; width: clamp(3rem, 5vw, 4.75rem); height: clamp(3rem, 5vw, 4.75rem); border-radius: 50%; background: var(--lime); color: var(--ink-deep); transition: rotate 0.4s var(--ease-out); position: relative; z-index: 2; }
+.work-row__link:hover, .work-row__link:focus-visible { background: var(--lime); color: var(--ink-deep); }
+.work-row__link:hover .work-row__arrow, .work-row__link:focus-visible .work-row__arrow { background: var(--ink-deep); color: var(--lime); rotate: 45deg; }
+.work-row__link:focus-visible { outline-offset: -3px; }
+
+/* still image in the row (touch, reduced motion, no JS): artwork sits under the title */
+.work-row__img { margin: 0; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink-deep); }
+.work-row__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (min-width: 768px) {
-  .work-t--push { margin-top: clamp(4rem, 12vw, 14rem); }
-  .work-t--push-lg { margin-top: clamp(3rem, 8vw, 9rem); }
+  .work-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: stretch; }
+  .work-row__img { aspect-ratio: auto; min-height: 100%; order: 2; }
+  .work-row__link { order: 1; }
 }
 
-/* reveal: frames wipe open from the top once, armed only while the effect is running */
-.work[data-reveal="armed"] .work-t__frame:not([data-in="true"]) { clip-path: inset(0 0 100% 0); }
-.work[data-reveal="armed"] .work-t__frame:not([data-in="true"]) .work-t__zoom { scale: 1.3; }
-
-/* cursor puck (fine pointers only) */
-.work__puck {
-  position: fixed; left: 0; top: 0; z-index: 40; display: none; place-items: center; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem;
-  border-radius: 50%; background: var(--lime); color: var(--ink-deep); pointer-events: none;
-  scale: 0; transition: scale 0.45s var(--ease-out);
-}
-.work__puck[data-on="true"] { scale: 1; }
+/* following reveal: fine pointer + motion allowed (the same <img>, lifted out of the row and chasing the cursor) */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .work__puck { display: grid; scale: 0; }
-  .work__puck[data-on="true"] { scale: 1; }
-  .work-t__link { cursor: none; }
+  html.js .work-row { display: block; }
+  html.js .work-row__img {
+    position: absolute; left: 0; top: 0; z-index: 3; width: clamp(15rem, 26vw, 28rem); aspect-ratio: 3 / 2; min-height: 0; pointer-events: none;
+    opacity: 0; scale: 0.85; transition: opacity 0.3s var(--ease-out), scale 0.45s var(--ease-out);
+  }
+  html.js .work-row[data-hover="true"] .work-row__img { opacity: 1; scale: 1; }
+  html.js .work-row__link { padding-block: clamp(1.75rem, 3.4vw, 3.5rem); }
 }
-@media (prefers-reduced-motion: reduce) { .work-t__frame, .work-t__zoom { transition: none; } .work-t__zoom { scale: 1; } }
+@media (prefers-reduced-motion: reduce) { .work-row__link, .work-row__arrow { transition: none; } }

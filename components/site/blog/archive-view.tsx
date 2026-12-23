@@ -34,19 +34,13 @@ export async function ArchiveView({ filter, page, paged = false, search }: { fil
   const pageHref = (n: number) => (n === 1 ? `${base}${qs}` : `${base}page/${n}/${qs}`);
 
   return (
-    <main id="main" tabIndex={-1} className={filter.kind === "all" ? "pg-under" : undefined}>
-      {filter.kind === "all" ? (
-        <header className="po on-lime">
-          <div className="container-site po__in">
-            <h1 className="display po__h po__h--xl">{labels.heading.text}</h1>
-          </div>
-        </header>
-      ) : (
-        <>
-          {/* The live archive pages carry no heading; the term name is kept for assistive tech only. */}
-          <h1 className="visually-hidden">{term}</h1>
-        </>
-      )}
+    <main id="main" tabIndex={-1} className="pg-under">
+      <header className="po on-lime">
+        <div className="container-site po__in">
+          {/* The blog index shows the source heading; category / tag / author archives show their own term name (database data). */}
+          <h1 className="display po__h po__h--xl">{filter.kind === "all" ? labels.heading.text : term}</h1>
+        </div>
+      </header>
       <div className="bl on-bone">
         <div className="container-site bl__grid">
           <div className="bl__main">

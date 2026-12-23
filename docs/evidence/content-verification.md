@@ -153,10 +153,15 @@ None.
   - "Search" (blog)
   - "Tags" (blog)
   - "keywords..." (blog)
-- **lead ruling 2026-12-23: project titles on /work/ tiles and next-project bands, verbatim from the project page** (11):
+- **lead ruling 2026-12-23: project titles on /work/ tiles and next-project bands, verbatim from the project page** (16):
   - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (blum-ice-cream)
   - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (chandigarh-sweets-packging-design)
   - "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR" (fineart-packaging-design)
+  - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (home)
+  - "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR" (home)
+  - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (home)
+  - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (home)
+  - "Ice Cream Packaging Design & Branding Project in India" (home)
   - "Whisky Label Design and Premium Liquor Packaging" (nasha-nawab-whisky-packging-design)
   - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (saldah-ad-whisky-packaging)
   - "Ice Cream Packaging Design & Branding Project in India" (whisky-packging-design)
@@ -165,16 +170,6 @@ None.
   - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (work)
   - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (work)
   - "Ice Cream Packaging Design & Branding Project in India" (work)
-- **visually-hidden accessible name (screen-reader only; text traced to /saldah-whisky-packging-design/ heading)** (1):
-  - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (home)
-- **visually-hidden accessible name (screen-reader only; text traced to /nasha-nawab-whisky-packging-design/ heading)** (1):
-  - "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR" (home)
-- **visually-hidden accessible name (screen-reader only; text traced to /fineart-packaging-design/ heading)** (1):
-  - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (home)
-- **visually-hidden accessible name (screen-reader only; text traced to /chandigarh-sweets-packging-design/ heading)** (1):
-  - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (home)
-- **visually-hidden accessible name (screen-reader only; text traced to /blum-ice-cream/ heading)** (1):
-  - "Ice Cream Packaging Design & Branding Project in India" (home)
 
 ## (c) Link target differences
 

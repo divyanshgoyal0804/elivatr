@@ -25,10 +25,9 @@
 .hero__line { display: block; white-space: nowrap; }
 /* phones: the two-word line splits so the type can run larger (11.9vw) */
 @media (max-width: 767px) {
-  .hero__h1 { --hero-fs: min(calc((100vw - 2 * var(--gutter)) / 7.95), 19svh); }
+  .hero__h1 { --hero-fs: min(calc((100vw - 2 * var(--gutter)) / 7.7), 19svh); }
   .hero__line[data-split="true"] .hero-w { display: block; }
   .hero__line[data-split="true"] .hero-w:last-child { text-align: right; }
-  .hero__window { width: 0.8em; }
 }
 .hero__line[data-end="true"] { text-align: right; }
 .hero-w { display: inline-block; overflow: clip; vertical-align: top; padding-block: 0.04em 0.02em; margin-block: -0.04em -0.02em; }
@@ -48,6 +47,10 @@
   vertical-align: baseline;
   overflow: hidden;
   background: var(--ink-deep);
+}
+@media (max-width: 767px) {
+  /* the window takes its own line at about half the width (16:9), so the artwork reads at rest */
+  .hero__window { display: block; width: 52%; height: auto; aspect-ratio: 16 / 9; margin: 0.12em 0 0.1em; }
 }
 .hero__art { position: absolute; inset: 0; display: block; transform-origin: 50% 50%; }
 .hero__art img { object-fit: cover; }

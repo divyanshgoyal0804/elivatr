@@ -43,7 +43,7 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
       lefts = tiles.map((t) => t.offsetLeft);
       tileW = tiles[0]?.offsetWidth ?? 1;
       const last = tiles[tiles.length - 1]!;
-      total = last.offsetLeft + last.offsetWidth + 12 - (tiles[0]?.offsetLeft ?? 0);
+      total = last.offsetLeft + last.offsetWidth - (tiles[0]?.offsetLeft ?? 0);
     };
     measure();
     let shift = 0;
@@ -95,7 +95,7 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
         <ul ref={rail} className="clients__list">
           {logos.map((l, i) => (
             <li key={l.path + i} className="clients__tile">
-              <Image src={l.path} alt={l.alt} width={l.width} height={l.height} sizes="14rem" />
+              <Image src={l.path} alt={l.alt} width={l.width} height={l.height} sizes="22rem" />
             </li>
           ))}
         </ul>

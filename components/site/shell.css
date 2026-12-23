@@ -231,3 +231,10 @@ html.js .site-header[data-top="true"] .header-pill:hover { background: var(--bon
   }
   .mobile-menu__item { opacity: 1; transform: none; }
 }
+
+/* Home closing: one composition. The lockup runs at poster scale; the closer's own line and the call text lead into the pill. */
+.site-footer__h--home { --fit-d: 11; --fit-m: 5.7; display: grid; gap: 0.1em; }
+.site-footer__h1, .site-footer__h2 { display: block; }
+.site-footer__lead { display: grid; gap: 1rem; margin-top: clamp(2rem, 4vw, 4rem); max-width: 52rem; }
+.site-footer__lead-sub { margin: 0; max-width: none; font-family: var(--font-display); font-weight: 800; font-stretch: 112%; font-size: clamp(1.5rem, 1rem + 2vw, 3rem); letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
+.site-footer__lead-text { margin: 0; font-size: var(--text-lead); font-weight: 500; line-height: 1.5; max-width: 40ch; }

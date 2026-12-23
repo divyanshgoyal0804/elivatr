@@ -24,8 +24,9 @@ const scrollTo = async (page: Page, y: number) => {
 /** Page-absolute top of the stack and the height of one panel. */
 const stackBox = (page: Page) =>
   page.evaluate(() => {
-    const root = document.querySelector(".svc__root") as HTMLElement;
-    return { top: root.getBoundingClientRect().top + window.scrollY, panel: (document.querySelector(".svc-head") as HTMLElement).offsetHeight, vh: window.innerHeight };
+    // the heading block is ordinary flow; the stack starts at the first panel (read before any scroll, while it is not yet stuck)
+    const first = document.querySelector(".svc-panel") as HTMLElement;
+    return { top: first.getBoundingClientRect().top + window.scrollY - (document.documentElement.scrollTop ? 0 : 0), panel: first.offsetHeight, vh: window.innerHeight };
   });
 const position = (page: Page, sel: string) => page.locator(sel).first().evaluate((e) => getComputedStyle(e).position);
 
@@ -69,17 +70,17 @@ test.describe("desktop 1440x900", () => {
     const covering = () => page.evaluate(() => {
       // which panel is on top at the centre of the viewport
       const el = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2);
-      const p = el?.closest(".svc-head, .svc-panel");
-      return p ? [...document.querySelectorAll(".svc-head, .svc-panel")].indexOf(p) : -1;
+      const p = el?.closest(".svc-panel");
+      return p ? [...document.querySelectorAll(".svc-panel")].indexOf(p) : -1;
     });
     const forward: number[] = [];
-    for (let i = 0; i <= PANELS.length; i++) {
+    for (let i = 0; i < PANELS.length; i++) {
       await scrollTo(page, top + i * panel);
       forward.push(await covering());
     }
-    expect(forward).toEqual([0, 1, 2, 3, 4, 5]); // every panel becomes the visible one, in order
+    expect(forward).toEqual([0, 1, 2, 3, 4]); // every panel becomes the visible one, in order
     // mid-slide: the next panel is partly over the current one
-    await scrollTo(page, top + 1.5 * panel);
+    await scrollTo(page, top + 0.5 * panel);
     const rects = await page.locator(".svc-panel").nth(0).evaluate((e) => e.getBoundingClientRect().top);
     expect(rects).toBeLessThanOrEqual(1); // panel 01 has stuck at the top…
     const next = await page.locator(".svc-panel").nth(1).evaluate((e) => e.getBoundingClientRect().top);
@@ -87,13 +88,13 @@ test.describe("desktop 1440x900", () => {
     expect(next).toBeLessThan(vh - 100);
     // reverse
     const back: number[] = [];
-    for (let i = PANELS.length; i >= 0; i--) {
+    for (let i = PANELS.length - 1; i >= 0; i--) {
       await scrollTo(page, top + i * panel);
       back.push(await covering());
     }
-    expect(back).toEqual([5, 4, 3, 2, 1, 0]);
+    expect(back).toEqual([4, 3, 2, 1, 0]);
     // after the last panel the stack scrolls away normally
-    await scrollTo(page, top + (PANELS.length + 1) * panel + 400);
+    await scrollTo(page, top + PANELS.length * panel + 400);
     expect(await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().bottom)).toBeLessThan(vh);
   });
 
@@ -101,11 +102,11 @@ test.describe("desktop 1440x900", () => {
     await ready(page);
     const { top, panel } = await stackBox(page);
     const scale = () => page.locator(".svc-panel").first().locator(".svc__in").evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
-    await scrollTo(page, top + 1.0 * panel);
+    await scrollTo(page, top);
     const rest = await scale();
-    await scrollTo(page, top + 1.9 * panel);
+    await scrollTo(page, top + 0.9 * panel);
     expect(await scale()).toBeLessThan(rest - 0.03);
-    await scrollTo(page, top + 1.0 * panel);
+    await scrollTo(page, top);
     await page.waitForTimeout(300);
     expect(await scale()).toBeCloseTo(rest, 2);
   });
@@ -157,12 +158,12 @@ test.describe("panel content clears the sticky header and stays inside its panel
       await ready(page);
       const { top, panel } = await stackBox(page);
       const hh = await page.locator(".site-header").evaluate((e) => e.getBoundingClientRect().bottom);
-      for (let i = 0; i <= PANELS.length; i++) {
+      for (let i = 0; i < PANELS.length; i++) {
         await scrollTo(page, top + i * panel);
         const r = await page.evaluate((k) => {
-          const el = document.querySelectorAll(".svc-head, .svc-panel")[k] as HTMLElement;
+          const el = document.querySelectorAll(".svc-panel")[k] as HTMLElement;
           const pr = el.getBoundingClientRect();
-          const parts = [...el.querySelectorAll(".svc-head__h, .svc-panel__num, .svc-panel__title, .svc-panel__text")].map((c) => c.getBoundingClientRect());
+          const parts = [...el.querySelectorAll(".svc-panel__num, .svc-panel__title, .svc-panel__text")].map((c) => c.getBoundingClientRect());
           return { pt: pr.top, pb: pr.bottom, minTop: Math.min(...parts.map((c) => c.top)), maxBottom: Math.max(...parts.map((c) => c.bottom)), vh: innerHeight };
         }, i);
         if (await page.locator(".svc__root[data-enhanced]").count()) expect(r.minTop, `panel ${i} content top vs header`).toBeGreaterThanOrEqual(hh - 1);
@@ -189,7 +190,7 @@ test.describe("phone 390x844", () => {
     await expectContentMatchesData(page);
     await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "stack");
     const { top, panel } = await stackBox(page);
-    for (const y of [0, 1.5, 3, 4.5, 6].map((k) => top + k * panel)) {
+    for (const y of [0, 1.5, 3, 4.5, 5.5].map((k) => top + k * panel)) {
       await scrollTo(page, y);
       const o = await page.evaluate(() => ({ s: document.documentElement.scrollWidth, c: document.documentElement.clientWidth }));
       expect(o.s).toBe(o.c);

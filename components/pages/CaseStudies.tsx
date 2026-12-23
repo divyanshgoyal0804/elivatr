@@ -58,7 +58,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
   const impact = sec("d08a500");
   const intro = sec("ff32b2b");
   const nav = sec("6e09cdd0");
-  const Story = ({ h, children, tone }: { h: string; children: React.ReactNode; tone: "bone" | "ink" }) => (
+  const Story = ({ h, children, tone }: { h: string; children: React.ReactNode; tone: "bone" | "ink" | "lime" }) => (
     <section className={`ps on-${tone}`}>
       <div className="container-site pg-story">
         <h2 className="display pg-story__h">{h}</h2>
@@ -70,7 +70,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h">{intro[0]!.text}</h1>
+          <h1 className="display po__h po__h--xl">{intro[0]!.text}</h1>
           <p className="po__lead">{intro[1]!.text}</p>
         </div>
       </header>
@@ -89,7 +89,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
         ))}
       </div>
 
-      <Story h={sec("540e1c6")[0]!.text!} tone="bone"><p>{sec("ee5e24e")[0]!.text}</p></Story>
+      <Story h={sec("540e1c6")[0]!.text!} tone="lime"><p>{sec("ee5e24e")[0]!.text}</p></Story>
 
       <Story h={impact[0]!.text!} tone="ink">
         <p>{impact[1]!.text}</p>

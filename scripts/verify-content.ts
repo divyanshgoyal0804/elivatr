@@ -286,7 +286,7 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
     const seenAdded = new Set<string>();
     // lead ruling 2026-12-23: project titles on /work/ tiles and on the next-project band of a project page, verbatim from the project page's own source text
     const projectTitles = new Set(manifest.filter((m) => m.text && WORK_DETAIL_PATHS.some((w) => pathOf(m.sourceUrl) === w)).map((m) => lower(norm(m.text))));
-    const showsProjectTitles = p === "/work/" || (WORK_DETAIL_PATHS as readonly string[]).includes(p);
+    const showsProjectTitles = p === "/work/" || p === "/" || (WORK_DETAIL_PATHS as readonly string[]).includes(p);
     const sidebarTexts = new Set(manifest.filter((m) => SIDEBAR_LIVE.test(m.selector) && m.text).map((m) => lower(norm(m.text))));
     for (const [vp, pg] of [["desktop", d], ["phone", ph]] as const) {
       for (const b of pg.blocks) {

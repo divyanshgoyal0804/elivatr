@@ -27,12 +27,14 @@
 .tm__btn:hover { background: var(--bone); }
 .tm__btn:active { transform: scale(0.93); }
 
-/* With JS: one slide at a time, stacked in the same grid cell */
-html.js .tm__stage .tm-slide { grid-area: 1 / 1; align-content: end; margin: 0; visibility: hidden; opacity: 0; transition: opacity 0.4s var(--ease-out), visibility 0s 0.4s; }
-html.js .tm__stage .tm-slide[data-active="true"] { visibility: visible; opacity: 1; transition: opacity 0.6s var(--ease-out) 0.15s, visibility 0s; }
+/* With JS: one slide at a time, anchored to the top (only the active slide takes space, so no spacer sits under the heading) */
+html.js .tm__stage .tm-slide { display: none; margin: 0; }
+html.js .tm__stage .tm-slide[data-active="true"] { display: grid; animation: tm-in 0.6s var(--ease-out) both; }
+@keyframes tm-in { from { opacity: 0; } to { opacity: 1; } }
 html.js .tm__ctrl { display: flex; }
 @media (prefers-reduced-motion: reduce) {
-  html.js .tm__stage .tm-slide, html.js .tm__stage .tm-slide[data-active="true"], .tm__marks span { transition: none; }
+  html.js .tm__stage .tm-slide[data-active="true"] { animation: none; }
+  .tm__marks span { transition: none; }
 }
 
 /* Monogram stand-in for a missing photo: the person's letters in the display face, lime block */

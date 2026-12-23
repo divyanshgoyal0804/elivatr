@@ -25,7 +25,8 @@ function leaves(): Leaf[] {
 const norm = (s: string) => s.replace(/\s+/g, " ").replace(/\u200b/g, "").trim().toLowerCase();
 
 async function assertAllCopy(page: import("@playwright/test").Page) {
-  const body = norm(await page.locator("main").evaluate((m) => (m as HTMLElement).textContent ?? ""));
+  // the home page closes in the footer (its contact call to action is merged into it), so read main and the closer together
+  const body = norm(await page.locator("main, footer").evaluateAll((els) => els.map((e) => e.textContent ?? "").join(" ")));
   const alts = (await page.locator("main img").evaluateAll((els) => els.map((e) => (e as HTMLImageElement).alt))).map(norm);
   const missing = leaves().filter((l) => (l.kind === "img" ? !alts.includes(norm(l.text)) : !body.includes(norm(l.text))));
   expect(missing.map((m) => m.text)).toEqual([]);
@@ -195,57 +196,62 @@ test("blog: one card, live excerpt rule, Read More from data", async ({ page }) 
   expect(words).toBeLessThanOrEqual(19);
 });
 
-test("work: artwork follows the cursor on hover (puck + pan) and leans on keyboard focus", async ({ page }) => {
+test("work: large rows, each with its project title (verbatim) linked; the artwork follows the cursor on hover", async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 900 });
   await page.goto("/");
-  const tile = page.locator(".work-t").nth(1);
-  await tile.scrollIntoViewIfNeeded();
-  await page.waitForTimeout(1600); // frames wipe open once
-  const puck = page.locator(".work__puck");
-  const img = tile.locator(".work-t__img");
-  const zoom = tile.locator(".work-t__zoom");
-  const scale = () => zoom.evaluate((e) => parseFloat(getComputedStyle(e).scale));
-  const xp = () => img.evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).e);
-  await expect(puck).toHaveAttribute("data-on", "false");
-  const rest = await scale();
-  const box = (await tile.locator("a").boundingBox())!;
-  await page.mouse.move(box.x + box.width * 0.2, box.y + box.height * 0.5);
-  await page.mouse.move(box.x + box.width * 0.25, box.y + box.height * 0.5, { steps: 4 });
-  await page.waitForTimeout(1300);
-  await expect(puck).toHaveAttribute("data-on", "true");
-  expect(await scale()).toBeGreaterThan(rest);
-  const p1 = (await puck.boundingBox())!;
-  expect(Math.abs(p1.x + p1.width / 2 - (box.x + box.width * 0.25))).toBeLessThan(40); // the puck is at the cursor
-  const left = await xp();
-  await page.mouse.move(box.x + box.width * 0.8, box.y + box.height * 0.5, { steps: 6 });
-  await page.waitForTimeout(1300);
-  expect(await xp()).toBeLessThan(left); // the artwork leans toward the cursor as it moves right
-  const p2 = (await puck.boundingBox())!;
-  expect(p2.x).toBeGreaterThan(p1.x + 100);
+  const rows = page.locator(".work-row");
+  expect(await rows.count()).toBe(6);
+  for (let i = 0; i < 6; i++) {
+    const link = rows.nth(i).locator("a");
+    const href = (await link.getAttribute("href"))!;
+    const shown = ((await rows.nth(i).locator(".work-row__title").innerText()) ?? "").replace(/\s+/g, " ").trim().toLowerCase();
+    const html = await (await page.request.get(href)).text();
+    const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(html)![1]!.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+    expect(shown).toBe(h1); // visible (not visually-hidden), verbatim from the project page
+    await expect(rows.nth(i).locator(".work-row__title")).toBeVisible();
+  }
+  const row = rows.nth(1);
+  await row.scrollIntoViewIfNeeded();
+  const fig = row.locator(".work-row__img");
+  await expect(fig).toHaveCSS("opacity", "0");
+  const box = (await row.boundingBox())!;
+  await page.mouse.move(box.x + box.width * 0.2, box.y + box.height / 2);
+  await page.mouse.move(box.x + box.width * 0.25, box.y + box.height / 2, { steps: 4 });
+  await page.waitForTimeout(1200);
+  await expect(fig).toHaveCSS("opacity", "1");
+  const f1 = (await fig.boundingBox())!;
+  expect(Math.abs(f1.x + f1.width / 2 - (box.x + box.width * 0.25))).toBeLessThan(60); // the image is at the cursor
+  await page.mouse.move(box.x + box.width * 0.8, box.y + box.height / 2, { steps: 6 });
+  await page.waitForTimeout(1200);
+  const f2 = (await fig.boundingBox())!;
+  expect(f2.x).toBeGreaterThan(f1.x + 200); // and it followed
   await page.mouse.move(5, 5);
-  await page.waitForTimeout(1300);
-  await expect(puck).toHaveAttribute("data-on", "false");
-  expect(await scale()).toBeCloseTo(rest, 1);
-  // keyboard focus gets the same zoom (no pointer needed)
-  await page.keyboard.press("Tab");
-  await tile.locator("a").focus();
-  await page.keyboard.press("Shift+Tab");
-  await page.keyboard.press("Tab");
-  await page.waitForTimeout(1300);
-  expect(await scale()).toBeGreaterThan(rest);
+  await page.waitForTimeout(800);
+  await expect(fig).toHaveCSS("opacity", "0");
+  // keyboard: focusing the row's link shows its artwork
+  await row.locator("a").focus();
+  await page.waitForTimeout(800);
+  await expect(fig).toHaveCSS("opacity", "1");
 });
 
-test("work: with reduced motion the artwork rests and no puck is shown", async ({ browser }) => {
+test("work: under reduced motion every row shows its artwork as a still image", async ({ browser }) => {
   const ctx = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1366, height: 900 } });
   const page = await ctx.newPage();
   await page.goto("/");
-  const tile = page.locator(".work-t").nth(1);
-  await tile.scrollIntoViewIfNeeded();
-  expect(await page.locator(".work__puck").evaluate((e) => getComputedStyle(e).display)).toBe("none");
-  const zoom = tile.locator(".work-t__zoom");
-  expect(await zoom.evaluate((e) => getComputedStyle(e).transitionDuration)).toBe("0s"); // nothing animates
-  expect(await page.locator(".work-t__frame").first().evaluate((e) => getComputedStyle(e).clipPath)).toBe("inset(0px)"); // no wipe-in either
-  for (let i = 0; i < 6; i++) await expect(page.locator(".work-t__frame").nth(i)).toBeVisible();
+  const rows = page.locator(".work-row");
+  for (let i = 0; i < 6; i++) {
+    await expect(rows.nth(i).locator(".work-row__img")).toBeVisible();
+    expect(await rows.nth(i).locator(".work-row__img").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
+  }
+  await ctx.close();
+});
+
+test("work: on a touch phone the rows carry still images, no following", async ({ browser }) => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  await expect(page.locator(".work")).not.toHaveAttribute("data-follow", "true");
+  await expect(page.locator(".work-row__img").first()).toBeVisible();
   await ctx.close();
 });
 
@@ -279,6 +285,7 @@ test("clients: logos drift and wrap (each logo exists once, no cloned track), ca
   await p2.goto("/");
   await expect(p2.locator(".clients__list img")).toHaveCount(19);
   expect(await p2.locator(".clients__tile").first().evaluate((e) => getComputedStyle(e).transform)).toBe("none");
+  expect(await p2.locator(".clients__tile img").first().evaluate((e) => getComputedStyle(e).filter)).toContain("grayscale"); // monochrome until hovered
   await expect(p2.getByRole("button", { name: "Pause" })).toHaveCount(0);
   await rm.close();
 });
@@ -316,7 +323,7 @@ test("testimonials: keyboard operable (arrow keys on the group), one quote shown
   expect(await name()).toBe(first);
   await expect(page.locator(".tm-slide[data-active=true]")).toHaveCount(1);
   await page.waitForTimeout(700);
-  expect(await page.locator(".tm-slide:not([data-active=true])").first().evaluate((e) => getComputedStyle(e).visibility)).toBe("hidden");
+  expect(await page.locator(".tm-slide:not([data-active=true])").first().evaluate((e) => getComputedStyle(e).display)).toBe("none"); // only the active quote takes space (no spacer under the heading)
 });
 
 test("CTA reached by Tab is visible, not hidden behind the cover", async ({ page }) => {
@@ -356,3 +363,51 @@ for (const [w, h] of [[1366, 768], [390, 844]] as const) {
     }
   });
 }
+
+test("no dead fields: the testimonial quote sits right under its heading and the Services heading block is compact", async ({ page }) => {
+  for (const [w, h] of [[1366, 768], [390, 844]] as const) {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto("/");
+    const gap = await page.evaluate(() => {
+      const hd = document.querySelector(".tm__h")!.getBoundingClientRect();
+      const q = document.querySelector(".tm-slide[data-active=true]")!.getBoundingClientRect();
+      return q.top - hd.bottom;
+    });
+    expect(gap, `quote under its heading @${w}`).toBeLessThan(160);
+    const head = await page.locator(".svc-head").evaluate((e) => e.getBoundingClientRect().height);
+    expect(head, `Services heading block @${w}`).toBeLessThan(h * 0.55);
+  }
+});
+
+test("one closing composition: the contact call to action lives in the footer with the closer's line, not in a band of its own", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator("main .cta")).toHaveCount(0);
+  const footer = page.getByRole("contentinfo");
+  const lockup = (await footer.locator("h2").innerText()).replace(/\s+/g, " ").trim().toLowerCase();
+  expect(lockup).toBe("have a project! let’s get in touch");
+  await expect(footer.getByText("Let us know what's on your mind")).toBeVisible();
+  await expect(footer.getByText(/one step closer to elevate your brand/)).toBeVisible();
+  expect(await page.locator("footer, .on-black").evaluateAll((els) => els.filter((e) => /let us know what/i.test(e.textContent ?? "")).length)).toBe(1); // the closer's line appears once
+  // other pages keep the standard closer
+  await page.goto("/about/");
+  expect((await page.getByRole("contentinfo").locator("h2").innerText()).toLowerCase()).toContain("let us know what");
+});
+
+test("phone hero: the window has its own line at about half the width and the stage serves sources sharp enough for 2x", async ({ browser }) => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  const m = await page.evaluate(() => {
+    const w = document.querySelector(".hero__window")!.getBoundingClientRect();
+    const h1 = document.querySelector(".hero__h1")!.getBoundingClientRect();
+    const words = [...document.querySelectorAll(".hero-wi")].map((e) => e.getBoundingClientRect());
+    const own = !words.some((r) => r.bottom > w.top + 2 && r.top < w.bottom - 2); // no word shares the window's line
+    const img = document.querySelector(".hero__art img") as HTMLImageElement;
+    return { frac: w.width / h1.width, own, srcW: Number(new URL(img.currentSrc).searchParams.get("w")) };
+  });
+  expect(m.frac).toBeGreaterThan(0.45);
+  expect(m.frac).toBeLessThan(0.62);
+  expect(m.own).toBe(true);
+  expect(m.srcW).toBeGreaterThanOrEqual(1080); // the largest the 1550px source allows is chosen, not a 750w thumbnail scaled up
+  await ctx.close();
+});

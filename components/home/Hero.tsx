@@ -171,7 +171,7 @@ export function Hero({
                         {" "}
                         <span className="hero__window" aria-hidden="true">
                           <span className="hero__art">
-                            <Image src={first.path} alt={first.alt} fill sizes="(min-width: 768px) 100vw, 100vw" priority className="hero-slide__img" />
+                            <Image src={first.path} alt={first.alt} fill sizes="(max-width: 767px) 400vw, 100vw" quality={90} priority className="hero-slide__img" />
                           </span>
                         </span>
                       </>
@@ -198,7 +198,7 @@ export function Hero({
                 return (
                   <li key={s.path} className="hero-slide" aria-hidden={on ? undefined : true}>
                     <Link href={s.href ?? "/work/"} tabIndex={enhanced && !(expanded && i === active) ? -1 : undefined}>
-                      <Image src={s.path} alt={s.alt} fill sizes="100vw" className="hero-slide__img" />
+                      <Image src={s.path} alt={s.alt} fill sizes="(max-width: 767px) 400vw, 100vw" quality={90} className="hero-slide__img" />
                     </Link>
                   </li>
                 );

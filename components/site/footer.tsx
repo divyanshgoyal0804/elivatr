@@ -5,7 +5,9 @@ import { PLATFORM_NAMES, SocialIcon } from "./social-icon";
 import "./shell.css";
 
 /** The closing section: a full lime field, the source line at full width, one step to Schedule a Call. */
-export function SiteFooter() {
+export interface HomeClosing { heading: string; subheading: string; text: string }
+
+export function SiteFooter({ home }: { home?: HomeClosing }) {
   const f = getFooter();
   const nav = getNavigation();
   const { phone, email, address } = f.contact;
@@ -13,7 +15,21 @@ export function SiteFooter() {
   return (
     <footer className="site-footer on-lime">
       <div className="container-site">
-        <h2 className="display site-footer__h fit-h">{t(f.heading)}</h2>
+        {home ? (
+          /* Home: the contact call to action and the closer are ONE composition: the lockup, then the closer's line as its lead. */
+          <>
+            <h2 className="display site-footer__h site-footer__h--home fit-h">
+              <span className="site-footer__h1">{home.subheading}</span>
+              <span className="site-footer__h2">{home.heading}</span>
+            </h2>
+            <div className="site-footer__lead">
+              <p className="site-footer__lead-sub">{t(f.heading)}</p>
+              <p className="site-footer__lead-text">{home.text}</p>
+            </div>
+          </>
+        ) : (
+          <h2 className="display site-footer__h fit-h">{t(f.heading)}</h2>
+        )}
 
         <div className="site-footer__row">
           <a className="cta-button cta-button--lg justify-self-start" href={f.cta.href} target="_blank" rel="noopener noreferrer">

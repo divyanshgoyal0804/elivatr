@@ -6,7 +6,6 @@ import { Process } from "@/components/home/Process";
 import { Work } from "@/components/home/Work";
 import { Testimonials } from "@/components/home/Testimonials";
 import { LatestPosts } from "@/components/home/LatestPosts";
-import { ContactCta } from "@/components/home/ContactCta";
 import type { Metadata } from "next";
 import { getBlogCardRules, getHome, getPageSeo, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 
@@ -101,13 +100,6 @@ export default function Home() {
         }))}
       />
       <LatestPosts heading={home.blogHeading.text} {...getBlogCardRules()} />
-      <ContactCta
-        heading={home.contactCta.heading.text}
-        subheading={home.contactCta.subheading.text}
-        text={home.contactCta.text.text}
-        buttonLabel={home.contactCta.button.label.text}
-        buttonHref={home.contactCta.button.href}
-      />
     </main>
   );
 }

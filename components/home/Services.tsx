@@ -32,7 +32,7 @@ export function Services({ heading, panels }: { heading: string; panels: Panel[]
       mm.add(STACK_Q, () => {
         rootEl.dataset.enhanced = "stack";
         const items = gsap.utils.toArray<HTMLElement>(".svc-panel", rootEl);
-        const heads = [rootEl.querySelector<HTMLElement>(".svc-head")!, ...items];
+        const heads = items; // the heading block above the stack is ordinary flow; only the panels stack
         const triggers: ScrollTrigger[] = [];
         const tweens: gsap.core.Tween[] = [];
         heads.forEach((el, i) => {
@@ -65,7 +65,8 @@ export function Services({ heading, panels }: { heading: string; panels: Panel[]
           const r = target.getBoundingClientRect();
           const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
           if (hit && target.contains(hit)) return; // already on top
-          const slot = rootEl.getBoundingClientRect().top + window.scrollY + k * heads[0]!.offsetHeight;
+          const headH = rootEl.querySelector<HTMLElement>(".svc-head")!.offsetHeight;
+          const slot = rootEl.getBoundingClientRect().top + window.scrollY + headH + k * heads[0]!.offsetHeight;
           window.scrollTo({ top: slot, behavior: "auto" });
         };
         rootEl.addEventListener("focusin", onFocusIn);
@@ -88,7 +89,7 @@ export function Services({ heading, panels }: { heading: string; panels: Panel[]
   return (
     <div ref={root} className="svc__root">
       <div className="svc-head on-ink">
-        <div className="svc__in container-site">
+        <div className="container-site">
           <h2 id="services-heading" className="display svc-head__h fit-h">{heading}</h2>
         </div>
       </div>

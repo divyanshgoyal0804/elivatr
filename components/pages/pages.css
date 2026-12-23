@@ -27,13 +27,12 @@
 .pg-why__arrow { position: absolute; right: 0; top: 0; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: var(--lime); color: var(--ink-deep); transition: rotate 0.4s var(--ease-out); }
 .pg-why__list li:hover .pg-why__arrow { rotate: 45deg; }
 
-/* ---------- Stats (lime band) ---------- */
-.pg-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(2.5rem, 5vw, 4rem) var(--gutter); margin: 0; }
-.pg-stat { display: flex; flex-direction: column-reverse; gap: 0.5rem; margin: 0; }
-.pg-stat dd { margin: 0; }
-.pg-stat__n { font-family: var(--font-display); font-weight: 900; font-stretch: 118%; font-size: clamp(3rem, 1rem + 7vw, 9rem); line-height: 0.9; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
-.pg-stat__l { font-size: var(--text-small); font-weight: 700; }
-@media (min-width: 900px) { .pg-stats { grid-template-columns: repeat(5, 1fr); } .pg-stat__n { font-size: clamp(2.75rem, 1rem + 5.2vw, 7rem); } }
+/* ---------- Stats: set as type in the lime field, each figure and its label inline at the same scale (no metric tiles) ---------- */
+.pg-stats { display: grid; gap: 0.12em; margin: 0; font-family: var(--font-display); font-weight: 900; font-stretch: 118%; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.95; font-size: clamp(2.4rem, 0.9rem + 6.6vw, 8.5rem); }
+.pg-stat { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: baseline; flex-wrap: wrap; gap: 0 0.28em; margin: 0; }
+.pg-stat dd { margin: 0; font-variant-numeric: tabular-nums; }
+.pg-stat__n { font-size: inherit; }
+.pg-stat__l { font-size: inherit; font-weight: inherit; color: transparent; -webkit-text-stroke: 0.035em var(--ink-deep); }
 
 /* ---------- "let's talk" marquee ---------- */
 .pg-talk { overflow: hidden; padding-block: clamp(2.5rem, 6vw, 6rem); }
@@ -55,13 +54,17 @@
 @media (min-width: 900px) { .pg-case__in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
 @media (prefers-reduced-motion: reduce) { .pg-case__cover img { transition: none; } }
 
-.pg-story { display: grid; gap: 1.5rem var(--gutter); }
-.pg-story__h { margin: 0; font-size: clamp(1.75rem, 0.9rem + 3vw, 4rem); line-height: 0.98; font-stretch: 114%; }
+/* Case-study sequence: each chapter is a full-width field (bone, ink, lime, ink) with its heading at poster scale; the artwork runs full-bleed between them. */
+.pg-story { display: grid; gap: clamp(1.5rem, 3vw, 3rem) var(--gutter); }
+.pg-story__h { margin: 0; font-size: min(clamp(2.25rem, 0.9rem + 6vw, 8rem), calc((100vw - 2 * var(--gutter)) / 12.4)); line-height: 0.92; font-stretch: 116%; text-wrap: balance; overflow-wrap: anywhere; }
 .on-ink .pg-story__h { color: var(--lime); }
-.pg-story__body { display: grid; gap: 1.25rem; align-content: start; }
-.pg-story__body p { margin: 0; font-size: var(--text-lead); line-height: 1.55; max-width: 52ch; }
-.pg-story__body ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; max-width: 60ch; }
-@media (min-width: 900px) { .pg-story { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.pg-story__body { display: grid; gap: 1.5rem; align-content: start; }
+.pg-story__body p { margin: 0; font-size: clamp(1.125rem, 1rem + 0.7vw, 1.75rem); line-height: 1.45; font-weight: 500; max-width: 46ch; }
+.pg-story__body ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.9rem; max-width: 52ch; }
+.pg-story__body li { position: relative; padding-left: 2rem; font-size: var(--text-lead); line-height: 1.4; font-weight: 600; }
+.pg-story__body li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 0.85rem; height: 0.85rem; border-radius: 50%; background: currentColor; }
+.on-ink .pg-story__body li::before { background: var(--lime); }
+@media (min-width: 900px) { .pg-story__body { max-width: 64rem; } }
 .pg-casenav { padding-block: clamp(2rem, 5vw, 4rem); }
 .pg-casenav__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .pg-casenav__item { font-size: clamp(1.25rem, 0.8rem + 1.6vw, 2.5rem); font-stretch: 112%; }
@@ -102,10 +105,10 @@
 .pf-row { display: grid; gap: 1.75rem var(--gutter); grid-template-columns: 1fr; }
 @media (min-width: 700px) { .pf-row { grid-template-columns: 1fr 1fr; } }
 .pf-field { display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
-.pf-label { font-size: var(--text-small); font-weight: 800; }
-.pf-input { width: 100%; font: inherit; color: var(--ink-deep); background: #fff; border: 2px solid var(--ink-deep); border-radius: 0; padding: 0.8rem 1rem; min-height: 3.5rem; transition: background-color 0.2s; }
+.pf-label { font-size: 1rem; font-weight: 800; }
+.pf-input { width: 100%; font: inherit; font-size: 1.125rem; font-weight: 600; color: var(--ink-deep); background: #fff; border: 3px solid var(--ink-deep); border-radius: 0; padding: 1rem 1.25rem; min-height: 4rem; transition: background-color 0.2s; }
 .pf-input::placeholder { color: var(--ink-deep); opacity: 0.6; }
-.pf-input:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.pf-input:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; background: var(--lime); }
 .pf-textarea { resize: vertical; min-height: 9rem; }
 .pf-input[aria-invalid="true"] { border-color: var(--red); }
 .pf-file { padding-block: 0.8rem; }
@@ -113,7 +116,8 @@
 .pf-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .pf-fieldset legend { padding: 0; margin-bottom: 0.75rem; }
 .pf-checks { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.pf-check { position: relative; display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3rem; padding: 0 1.25rem; border: 2px solid var(--ink-deep); border-radius: 999px; cursor: pointer; font-weight: 600; transition: background-color 0.2s, color 0.2s; }
+.pf-check { position: relative; display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3.5rem; padding: 0 1.75rem; border: 2px solid var(--ink-deep); border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 1.0625rem; transition: background-color 0.2s, color 0.2s; }
+.pf-check:hover { background: var(--lime); }
 .pf-check:has(input:checked) { background: var(--ink-deep); color: var(--lime); }
 .pf-check:has(input:focus-visible) { outline: 3px solid var(--red); outline-offset: 3px; }
 .pf-check input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
