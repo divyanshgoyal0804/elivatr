@@ -8,8 +8,22 @@ export const dynamic = "force-dynamic";
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const notFound = () => new Response("Not found", { status: 404, headers: { "Cache-Control": "no-store" } });
 
-const PUBLIC_CACHE = "public, max-age=60, stale-while-revalidate=300";
 const PRIVATE_CACHE = "private, no-store";
+const BROWSER_CACHE = "public, max-age=60, stale-while-revalidate=300"; // unchanged: what browsers/shared proxies may keep
+
+/**
+ * Edge (CDN) caching, for hosts that read CDN-Cache-Control / Vercel-CDN-Cache-Control (Vercel); ignored elsewhere.
+ * Only PUBLIC responses ever carry it, so a draft or unpublished upload can never be stored at the edge. Two tiers:
+ *  - site assets (source_ref "site:…": the imported marketing-site images) never get unpublished → long, with SWR;
+ *  - post media is public only while a published revision references it. Unpublishing a post cannot purge Vercel's edge
+ *    (no purge API is wired in), so the window is deliberately short: at most s-maxage + stale-while-revalidate = 5 min.
+ * Only non-video responses (no Range header, 200) are edge-cached; video stays on the function path so partial-content (206) responses
+ * are never stored under a URL-only cache key. The stable /media/:id/:variant URL is the cache key: a media id is immutable
+ * (replacing a file creates a new id), and the cache is varied by nothing a visitor controls.
+ */
+const EDGE_SITE = "public, s-maxage=31536000, stale-while-revalidate=86400";
+const EDGE_POST = "public, s-maxage=240, stale-while-revalidate=60";
+const EDGE_OFF = "no-store";
 
 /**
  * GET|HEAD /media/:id/[:variant]  — variant = original | w480 | w960 | w1600 | w2400 (default original).
@@ -37,12 +51,17 @@ async function handle(req: Request, { params }: { params: Promise<{ id: string; 
     "Content-Type": type,
     "Accept-Ranges": "bytes",
     ETag: etag,
-    "Cache-Control": pub ? PUBLIC_CACHE : PRIVATE_CACHE,
+    "Cache-Control": pub ? BROWSER_CACHE : PRIVATE_CACHE,
     "X-Content-Type-Options": "nosniff",
     "Content-Disposition": "inline",
     "Content-Security-Policy": "default-src 'none'; sandbox",
     Vary: "Range, Cookie",
   };
+
+  const edge = pub && row.kind !== "video" && !req.headers.has("range") ? (row.sourceRef?.startsWith("site:") ? EDGE_SITE : EDGE_POST) : EDGE_OFF;
+  baseHeaders["CDN-Cache-Control"] = edge;
+  baseHeaders["Vercel-CDN-Cache-Control"] = edge;
+  if (edge !== EDGE_OFF) baseHeaders.Vary = "Range"; // the bytes of a public response do not depend on the visitor's cookies; keep the edge key un-fragmented
 
   if (req.headers.get("if-none-match") === etag) return new Response(null, { status: 304, headers: baseHeaders });
 

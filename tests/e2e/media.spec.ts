@@ -113,6 +113,8 @@ test("image upload: direct-to-storage with progress, dimensions and webp variant
   const w480 = await adminGet(`/media/${pngId}/w480/`);
   expect(w480.headers()["content-type"]).toBe("image/webp");
   expect(w480.headers()["cache-control"]).toBe("private, no-store");
+  expect(w480.headers()["cdn-cache-control"]).toBe("no-store"); // unpublished media is never edge-cacheable
+  expect(w480.headers()["vercel-cdn-cache-control"]).toBe("no-store");
   expect(w480.headers()["x-content-type-options"]).toBe("nosniff");
   expect(w480.headers()["content-disposition"]).toBe("inline");
   expect(w480.headers()["accept-ranges"]).toBe("bytes");
@@ -166,6 +168,10 @@ test("once a published post references the media, anonymous can fetch it (short 
   const res = await request.get(`/media/${pngId}/w960/`);
   expect(res.status()).toBe(200);
   expect(res.headers()["cache-control"]).toBe("public, max-age=60, stale-while-revalidate=300");
+  // published post media: short edge window (unpublish cannot purge the edge); a Range request is never edge-cacheable
+  expect(res.headers()["cdn-cache-control"]).toBe("public, s-maxage=240, stale-while-revalidate=60");
+  expect(res.headers()["vercel-cdn-cache-control"]).toBe("public, s-maxage=240, stale-while-revalidate=60");
+  expect((await request.get(`/media/${pngId}/w960/`, { headers: { Range: "bytes=0-9" } })).headers()["cdn-cache-control"]).toBe("no-store");
   expect(res.headers()["content-type"]).toBe("image/webp");
   // a referenced image can't be deleted from the library
   const del = await page.request.delete(`/api/admin/media/${pngId}/`, { headers: { Origin: origin(page) } });
