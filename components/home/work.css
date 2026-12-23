@@ -1,0 +1,36 @@
+/* ================= WORK: near-black, artwork at poster scale ================= */
+.work { position: relative; padding-block: var(--spacing-section); }
+.work__h { --fit-d: 7.05; --fit-m: 4.05; margin: 0 0 clamp(2.5rem, 6vw, 7rem); line-height: 0.84; font-stretch: 122%; color: var(--bone); }
+.work__grid { list-style: none; margin: 0; padding: 0; row-gap: clamp(2.5rem, 7vw, 8rem); }
+.work-t__link { display: block; position: relative; cursor: pointer; }
+.work-t__frame { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--ink-deep); clip-path: inset(0 0 0 0); transition: clip-path 1s var(--ease-out); }
+.work-t--wide .work-t__frame { aspect-ratio: 16 / 10; }
+.work-t--cine .work-t__frame { aspect-ratio: 21 / 9; }
+.work-t--port .work-t__frame { aspect-ratio: 4 / 5; }
+/* The zoom lives on the wrapper (CSS `scale`); the cursor pan lives on the image (GSAP transform), so the two never fight. */
+.work-t__zoom { display: block; width: 100%; height: 100%; scale: 1.12; transition: scale 1.1s var(--ease-out); }
+.work-t__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.work-t__link:hover .work-t__zoom, .work-t__link:focus-visible .work-t__zoom { scale: 1.2; }
+.work-t__link:focus-visible { outline-offset: 6px; }
+@media (min-width: 768px) {
+  .work-t--push { margin-top: clamp(4rem, 12vw, 14rem); }
+  .work-t--push-lg { margin-top: clamp(3rem, 8vw, 9rem); }
+}
+
+/* reveal: frames wipe open from the top once, armed only while the effect is running */
+.work[data-reveal="armed"] .work-t__frame:not([data-in="true"]) { clip-path: inset(0 0 100% 0); }
+.work[data-reveal="armed"] .work-t__frame:not([data-in="true"]) .work-t__zoom { scale: 1.3; }
+
+/* cursor puck (fine pointers only) */
+.work__puck {
+  position: fixed; left: 0; top: 0; z-index: 40; display: none; place-items: center; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem;
+  border-radius: 50%; background: var(--lime); color: var(--ink-deep); pointer-events: none;
+  scale: 0; transition: scale 0.45s var(--ease-out);
+}
+.work__puck[data-on="true"] { scale: 1; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .work__puck { display: grid; scale: 0; }
+  .work__puck[data-on="true"] { scale: 1; }
+  .work-t__link { cursor: none; }
+}
+@media (prefers-reduced-motion: reduce) { .work-t__frame, .work-t__zoom { transition: none; } .work-t__zoom { scale: 1; } }

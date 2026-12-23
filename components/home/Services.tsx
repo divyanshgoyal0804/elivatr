@@ -1,0 +1,112 @@
+"use client";
+
+import Link from "next/link";
+import { useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+import type { ServicePanel } from "@/lib/content";
+import "./services.css";
+
+gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+/** Same query as the CSS: full-viewport sticky panels only with room to show them and motion allowed. */
+const STACK_Q = "(min-height: 620px) and (prefers-reduced-motion: no-preference)";
+
+/**
+ * Services: a scroll stack. Each panel is a full viewport (lime, ink alternating) with a giant numeral, and slides
+ * over the one before it. The stacking itself is CSS `position: sticky` (works with no JS); GSAP adds depth:
+ * the covered panel recedes and each numeral settles into place.
+ */
+export function Services({ heading, panels }: { heading: string; panels: ServicePanel[] }) {
+  const root = useRef<HTMLDivElement>(null);
+
+  useGSAP(
+    () => {
+      const rootEl = root.current;
+      if (!rootEl) return;
+      const mm = gsap.matchMedia();
+      mm.add(STACK_Q, () => {
+        rootEl.dataset.enhanced = "stack";
+        const items = gsap.utils.toArray<HTMLElement>(".svc-panel", rootEl);
+        const heads = [rootEl.querySelector<HTMLElement>(".svc-head")!, ...items];
+        const triggers: ScrollTrigger[] = [];
+        const tweens: gsap.core.Tween[] = [];
+        heads.forEach((el, i) => {
+          const inner = el.querySelector<HTMLElement>(".svc__in");
+          const next = heads[i + 1];
+          if (inner && next) {
+            // the panel being covered recedes as the next one rises over it
+            const tw = gsap.to(inner, {
+              scale: 0.9, opacity: 0.35, ease: "none",
+              scrollTrigger: { trigger: next, start: "top bottom", end: "top top", scrub: true },
+            });
+            tweens.push(tw);
+          }
+          const num = el.querySelector<HTMLElement>(".svc-panel__num");
+          if (num) {
+            const tw = gsap.fromTo(
+              num,
+              { yPercent: 22 },
+              { yPercent: 0, ease: "none", scrollTrigger: { trigger: el, start: "top bottom", end: "top top", scrub: true } },
+            );
+            tweens.push(tw);
+          }
+        });
+        // Keyboard: a sticky panel that is already "on screen" can be covered by the ones stacked above it (Shift+Tab backwards).
+        // When a link inside a covered panel takes focus, bring that panel's own slot to the top so the focus ring is visible.
+        const onFocusIn = (e: FocusEvent) => {
+          const target = e.target as HTMLElement;
+          const k = heads.findIndex((el) => el.contains(target));
+          if (k < 0) return;
+          const r = target.getBoundingClientRect();
+          const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+          if (hit && target.contains(hit)) return; // already on top
+          const slot = rootEl.getBoundingClientRect().top + window.scrollY + k * heads[0]!.offsetHeight;
+          window.scrollTo({ top: slot, behavior: "auto" });
+        };
+        rootEl.addEventListener("focusin", onFocusIn);
+        let dead = false;
+        void document.fonts.ready.then(() => { if (!dead) ScrollTrigger.refresh(); });
+        return () => {
+          dead = true;
+          rootEl.removeEventListener("focusin", onFocusIn);
+          triggers.forEach((t) => t.kill());
+          tweens.forEach((t) => { t.scrollTrigger?.kill(); t.kill(); });
+          gsap.set(rootEl.querySelectorAll(".svc__in, .svc-panel__num"), { clearProps: "all" });
+          delete rootEl.dataset.enhanced;
+        };
+      });
+      return () => mm.revert();
+    },
+    { scope: root },
+  );
+
+  return (
+    <div ref={root} className="svc__root">
+      <div className="svc-head on-ink">
+        <div className="svc__in container-site">
+          <h2 id="services-heading" className="display svc-head__h fit-h">{heading}</h2>
+        </div>
+      </div>
+      {panels.map((p, i) => (
+        <article key={p.number} className={`svc-panel ${i % 2 === 0 ? "on-lime" : "on-ink"}`}>
+          <div className="svc__in container-site">
+            <p className="svc-panel__num display">{p.number}</p>
+            <div className="svc-panel__body">
+              <h3 className="svc-panel__title display">
+                <Link href={p.href} className="svc-panel__link">
+                  {p.title}
+                  <span className="svc-panel__arrow" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2.5" /></svg>
+                  </span>
+                </Link>
+              </h3>
+              <p className="svc-panel__text">{p.description}</p>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}

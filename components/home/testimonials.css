@@ -1,0 +1,36 @@
+/* ================= TESTIMONIALS: ink field, one big quote at a time ================= */
+.tm { padding-block: var(--spacing-section); }
+.tm__h { --fit-d: 9.5; --fit-m: 9.5; margin: 0 0 clamp(2.5rem, 6vw, 6rem); line-height: 0.84; font-stretch: 120%; color: var(--lime); }
+.tm__region { display: grid; gap: clamp(2rem, 4vw, 3.5rem); }
+.tm__stage { display: grid; }
+.tm-slide { margin: 0 0 clamp(3rem, 6vw, 5rem); display: grid; gap: 1.5rem var(--gutter); grid-template-columns: auto 1fr; align-items: end; }
+.tm-slide__photo { grid-row: 1 / span 2; width: clamp(5.5rem, 4rem + 6vw, 10rem); height: clamp(5.5rem, 4rem + 6vw, 10rem); object-fit: cover; align-self: start; }
+.tm-slide__q { margin: 0; grid-column: 2; }
+.tm-slide__q p { max-width: 46ch; margin: 0; font-family: var(--font-display); font-weight: 600; font-stretch: 100%; font-size: clamp(1.5rem, 1rem + 2.4vw, 3.5rem); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance; }
+.tm-slide__who { grid-column: 2; display: grid; gap: 0.2rem; }
+.tm-slide__name { font-family: var(--font-display); font-weight: 800; font-stretch: 112%; font-size: var(--text-subheading); letter-spacing: 0.02em; color: var(--lime); }
+.tm-slide__title { font-size: var(--text-small); font-weight: 600; opacity: 0.85; }
+@media (max-width: 599px) {
+  .tm-slide { grid-template-columns: 1fr; }
+  .tm-slide__photo { grid-row: auto; }
+  .tm-slide__q, .tm-slide__who { grid-column: 1; }
+}
+
+.tm__ctrl { display: none; align-items: center; gap: 0.5rem; }
+.tm__marks { display: flex; flex: 1; gap: 0.3rem; margin-right: 1rem; }
+.tm__marks span { flex: 1; max-width: 3rem; height: 0.3rem; background: var(--bone); opacity: 0.3; transition: opacity 0.3s, background-color 0.3s; }
+.tm__marks span[data-on="true"] { background: var(--lime); opacity: 1; }
+.tm__btn {
+  display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border: 0; border-radius: 50%; cursor: pointer;
+  background: var(--lime); color: var(--ink-deep); transition: background-color 0.2s, transform 0.25s var(--ease-out);
+}
+.tm__btn:hover { background: var(--bone); }
+.tm__btn:active { transform: scale(0.93); }
+
+/* With JS: one slide at a time, stacked in the same grid cell */
+html.js .tm__stage .tm-slide { grid-area: 1 / 1; align-content: end; margin: 0; visibility: hidden; opacity: 0; transition: opacity 0.4s var(--ease-out), visibility 0s 0.4s; }
+html.js .tm__stage .tm-slide[data-active="true"] { visibility: visible; opacity: 1; transition: opacity 0.6s var(--ease-out) 0.15s, visibility 0s; }
+html.js .tm__ctrl { display: flex; }
+@media (prefers-reduced-motion: reduce) {
+  html.js .tm__stage .tm-slide, html.js .tm__stage .tm-slide[data-active="true"], .tm__marks span { transition: none; }
+}

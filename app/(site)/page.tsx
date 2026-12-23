@@ -1,6 +1,6 @@
-import { ServicesStage } from "@/components/site/motion/ServicesStage";
 import { Hero } from "@/components/home/Hero";
-import { StudioIntro } from "@/components/home/StudioIntro";
+import { Core } from "@/components/home/Core";
+import { Services } from "@/components/home/Services";
 import { Clients } from "@/components/home/Clients";
 import { Process } from "@/components/home/Process";
 import { Work } from "@/components/home/Work";
@@ -9,7 +9,6 @@ import { LatestPosts } from "@/components/home/LatestPosts";
 import { ContactCta } from "@/components/home/ContactCta";
 import type { Metadata } from "next";
 import { getBlogCardRules, getHome, getPageSeo, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
-import "@/components/home/home.css";
 
 export const dynamic = "force-dynamic"; // blog data is read per request (tagged unstable_cache)
 
@@ -40,25 +39,23 @@ export default function Home() {
     .map((s) => ({ path: s.path, width: s.width, height: s.height, alt: s.text, href: s.href }));
 
   return (
-    <main id="main" tabIndex={-1}>
-      <Hero heading={home.hero.heading.text} subheading={home.hero.subheading.text} slides={slides} />
-      <StudioIntro
+    <main id="main" tabIndex={-1} className="home-main">
+      <Hero
+        heading={home.hero.heading.text}
+        subheading={home.hero.subheading.text}
+        ctaLabel={home.contactCta.button.label.text}
+        ctaHref={home.contactCta.button.href}
+        slides={slides}
+      />
+      <Core
         label={home.core.label.text}
         text={home.core.text.text}
         linkLabel={home.core.link.label.text}
         linkHref={home.core.link.href}
       />
       <section id="services" className="svc" aria-labelledby="services-heading">
-        <ServicesStage heading={services.heading} panels={services.panels} />
+        <Services heading={services.heading} panels={services.panels} />
       </section>
-      <Clients
-        heading={home.clients.heading.text}
-        logos={home.clients.logos.map((l) => ({ path: l.path, width: l.width, height: l.height, alt: l.text }))}
-      />
-      <Process
-        heading={home.process.heading.text}
-        steps={home.process.steps.map((s) => ({ number: s.number.text, title: s.title.text, text: s.text.text }))}
-      />
       <Work
         heading={home.work.heading.text}
         tiles={home.work.tiles.map((t) => ({
@@ -70,28 +67,32 @@ export default function Home() {
           title: getProjectTitleByPath(t.href),
         }))}
       />
-      <div className="home-end">
-        <div className="home-end__cover">
-          <Testimonials
-            heading={home.testimonialsHeading.text}
-            items={home.testimonials.map((x) => ({
-              quote: x.quote.text,
-              name: x.name.text,
-              nameTransform: (x.name as { textTransform?: string }).textTransform,
-              title: x.title.text,
-              image: { path: x.image.path, width: x.image.width, height: x.image.height, alt: x.image.text },
-            }))}
-          />
-          <LatestPosts heading={home.blogHeading.text} {...getBlogCardRules()} />
-        </div>
-        <ContactCta
-          heading={home.contactCta.heading.text}
-          subheading={home.contactCta.subheading.text}
-          text={home.contactCta.text.text}
-          buttonLabel={home.contactCta.button.label.text}
-          buttonHref={home.contactCta.button.href}
-        />
-      </div>
+      <Clients
+        heading={home.clients.heading.text}
+        logos={home.clients.logos.map((l) => ({ path: l.path, width: l.width, height: l.height, alt: l.text }))}
+      />
+      <Process
+        heading={home.process.heading.text}
+        steps={home.process.steps.map((s) => ({ number: s.number.text, title: s.title.text, text: s.text.text }))}
+      />
+      <Testimonials
+        heading={home.testimonialsHeading.text}
+        items={home.testimonials.map((x) => ({
+          quote: x.quote.text,
+          name: x.name.text,
+          nameTransform: (x.name as { textTransform?: string }).textTransform,
+          title: x.title.text,
+          image: { path: x.image.path, width: x.image.width, height: x.image.height, alt: x.image.text },
+        }))}
+      />
+      <LatestPosts heading={home.blogHeading.text} {...getBlogCardRules()} />
+      <ContactCta
+        heading={home.contactCta.heading.text}
+        subheading={home.contactCta.subheading.text}
+        text={home.contactCta.text.text}
+        buttonLabel={home.contactCta.button.label.text}
+        buttonHref={home.contactCta.button.href}
+      />
     </main>
   );
 }

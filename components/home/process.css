@@ -1,0 +1,18 @@
+/* ================= HOW WE WORK: warm white, staggered ================= */
+.proc { padding-block: var(--spacing-section); }
+.proc__h { --fit-d: 9.4; --fit-m: 3.95; margin: 0 0 clamp(3rem, 7vw, 8rem); line-height: 0.84; font-stretch: 120%; }
+.proc__list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(3.5rem, 8vw, 8rem); }
+.proc-step { display: grid; gap: 1.25rem var(--gutter); align-items: end; }
+.proc-num {
+  justify-self: start; padding: 0.04em 0.12em 0; background: var(--lime); color: var(--ink-deep);
+  font-size: clamp(5rem, 1rem + 15vw, 16rem); line-height: 0.82; letter-spacing: -0.05em; font-stretch: 125%;
+}
+.proc-body { display: grid; gap: 1rem; max-width: 40rem; }
+.proc-body__h { margin: 0; font-size: clamp(2.25rem, 1rem + 4.5vw, 5.5rem); line-height: 0.92; }
+.proc-body__p { margin: 0; font-size: var(--text-lead); line-height: 1.5; font-weight: 500; max-width: 42ch; }
+@media (min-width: 768px) {
+  .proc-step { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .proc-step[data-flip="true"] { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .proc-step[data-flip="true"] .proc-num { order: 2; justify-self: end; }
+  .proc-step[data-flip="true"] .proc-body { justify-self: end; }
+}

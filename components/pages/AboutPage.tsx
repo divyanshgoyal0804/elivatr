@@ -3,7 +3,6 @@ import Link from "next/link";
 import { loadPageByPath, sectionById, type PageItem } from "@/lib/content/pages";
 import { Testimonials, type TestimonialItem } from "@/components/home/Testimonials";
 import { Stats, type StatItem } from "./Stats";
-import "@/components/home/home.css";
 import "./pages.css";
 
 const txt = (i?: PageItem) => i?.text ?? "";

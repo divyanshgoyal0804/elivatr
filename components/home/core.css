@@ -1,0 +1,25 @@
+/* ================= AT CORE: warm white, one statement at poster scale ================= */
+.core { padding-block: var(--spacing-section); }
+.core__in { display: grid; gap: clamp(2rem, 4vw, 4rem); }
+@media (min-width: 900px) { .core__in { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gutter); } .core__cta { grid-column: 2; } }
+.core__h { margin: 0; font-size: clamp(3rem, 1rem + 7vw, 9rem); line-height: 0.88; }
+.core__text {
+  margin: 0;
+  max-width: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-stretch: 100%;
+  font-size: clamp(1.75rem, 1rem + 2.9vw, 4.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+/* Flat lime band behind a phrase: a scaled pseudo-element, no gradient. Rests fully drawn (reduced motion, no JS, short windows). */
+.core-mark { position: relative; --on: 1; padding-inline: 0.14em; margin-inline: -0.14em; isolation: isolate; }
+.core-mark::before {
+  content: ""; position: absolute; inset: 0.08em 0 0.02em; z-index: -1; background: var(--lime);
+  transform: scaleX(var(--on)); transform-origin: 0 50%;
+}
+@media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
+  html.js .core-mark { --on: 0; }
+}
