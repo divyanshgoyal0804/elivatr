@@ -59,7 +59,7 @@ const SYSTEM_TEXT = [
   "This field is required", "Too long", "Enter a valid phone number", "Enter a valid email address", "The file is larger than 5 MB",
   "Upload a PDF, DOC or DOCX file", "The file content does not match its type",
   "On this page", "Previous image", "Next image", "Back to the homepage", "Work", "Privacy Policy", "Skip to content", "Skip to main content",
-  "Close", "Close menu", "Menu", "Open menu", "Previous", "Next", "Read more",
+  "Close", "Close menu", "Menu", "Open menu", "Open in maps", "Pause", "Play", "Previous", "Next", "Read more",
 ];
 const systemSet = new Set(SYSTEM_TEXT.map((s) => s.toLowerCase()));
 

@@ -89,46 +89,45 @@ const heroAt = async (page: import("@playwright/test").Page, f: number) => {
   await page.waitForTimeout(900);
   return len;
 };
-/** inset(a [b [c [d]]]) → [top,right,bottom,left] in px (CSS shorthand expanded). */
-const parseInset = (v: string) => {
-  const m = /inset\(([^)]*)\)/.exec(v);
-  if (!m) return null;
-  const n = m[1]!.trim().split(/\s+/).map(parseFloat);
-  return [n[0]!, n[1] ?? n[0]!, n[2] ?? n[0]!, n[3] ?? n[1] ?? n[0]!];
+/** Box of the window's own artwork element (the one <img> that grows into the stage). */
+const artBox = (page: import("@playwright/test").Page) => page.locator(".hero__art").evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height }; });
+const activeAlt = async (page: import("@playwright/test").Page) => {
+  const stage = page.locator(".hero-slide:not([aria-hidden]) img");
+  return (await stage.count()) ? stage.getAttribute("alt") : page.locator(".hero__art img").getAttribute("alt");
 };
-const stageClip = (page: import("@playwright/test").Page) => page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath);
-const activeAlt = (page: import("@playwright/test").Page) => page.locator(".hero-slide:not([aria-hidden]) img").getAttribute("alt");
 
-test("hero: the window opens into a full-bleed stage by scroll progress and the artworks change with scroll, never on a timer", async ({ page }) => {
+test("hero: the window holds real artwork at rest, that same image opens into the full-bleed stage by scroll, and the artworks change with scroll, never on a timer", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/");
-  await expect(page.locator(".hero__stage")).toHaveAttribute("data-ready", "true");
-  // at rest the stage is exactly the window between the heading's words
-  const box = await page.locator(".hero__window").boundingBox();
-  const restClip = await stageClip(page);
-  const rest = parseInset(restClip);
-  expect(rest).not.toBeNull();
-  expect(Math.abs(rest![3]! - box!.x)).toBeLessThan(3); // left inset = window x
-  expect(Math.abs(rest![0]! - box!.y)).toBeLessThan(3); // top inset = window y
+  // at rest the artwork is exactly the window between the heading's words, and it is a real image (loaded, not an empty block)
+  const win = (await page.locator(".hero__window").boundingBox())!;
+  const rest = await artBox(page);
+  expect(Math.abs(rest.x - win.x)).toBeLessThan(2);
+  expect(Math.abs(rest.w - win.width)).toBeLessThan(2);
+  expect(await page.locator(".hero__art img").evaluate((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0)).toBe(true);
+  expect(await page.locator("img").evaluateAll((els, key) => els.filter((e) => decodeURIComponent((e as HTMLImageElement).src).includes(key)).length, "Fineart-4")).toBe(1); // one element, not a window copy plus a stage copy
   const firstAlt = await activeAlt(page);
   // no autoplay: waiting changes nothing
   await page.waitForTimeout(3500);
   expect(await activeAlt(page)).toBe(firstAlt);
-  expect(await stageClip(page)).toContain("px");
-  // scroll opens the stage to the full bleed, then the artworks follow progress
+  const still = await artBox(page);
+  expect(Math.abs(still.w - rest.w)).toBeLessThan(2);
+  // scroll grows that same element to the full bleed
   await heroAt(page, 0.1);
-  const mid = await stageClip(page);
-  expect(mid).not.toBe(restClip);
-  expect(mid).not.toMatch(/^inset\(0(px)?\)$/); // still opening, not yet full-bleed
+  const mid = await artBox(page);
+  expect(mid.w).toBeGreaterThan(rest.w + 50);
+  expect(mid.w).toBeLessThan(1440);
   await heroAt(page, 0.22);
-  expect(await page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath)).toMatch(/^inset\(0(px)?( 0(px)?){0,3}\)$/);
+  const open = await artBox(page);
+  expect(open.w).toBeGreaterThanOrEqual(1438);
+  expect(open.h).toBeGreaterThanOrEqual(898);
   expect(await activeAlt(page)).toBe(firstAlt);
   const seen = new Set<string | null>([firstAlt]);
   for (const f of [0.4, 0.6, 0.8, 0.99]) {
     await heroAt(page, f);
     seen.add(await activeAlt(page));
   }
-  expect(seen.size).toBe(await page.locator(".hero-slide").count()); // every hero artwork is reached by scrolling
+  expect(seen.size).toBe(1 + (await page.locator(".hero-slide").count())); // every hero artwork is reached by scrolling
   await heroAt(page, 0.1); // reversible
   expect(await activeAlt(page)).toBe(firstAlt);
   // buttons (keyboard path) move the scroll to the next artwork
@@ -145,10 +144,10 @@ test("hero: reduced motion shows the heading, the window and every artwork stati
   await page.goto("/");
   expect(await page.locator(".hero").evaluate((e) => e.getBoundingClientRect().height)).toBeLessThan(3600); // a plain page-height hero, not a pinned multi-screen runway (> 4.3 viewports)
   expect(await page.locator(".hero__pin").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
-  await expect(page.locator(".hero__window")).toBeVisible(); // an ink block between the words; the artwork itself is shown once, in the stage below
-  await expect(page.locator(".hero__window img")).toHaveCount(0);
+  await expect(page.locator(".hero__window img")).toBeVisible(); // the window holds the first artwork
+  expect(await page.locator(".hero__window img").evaluate((i) => (i as HTMLImageElement).naturalWidth > 0)).toBe(true);
   const n = await page.locator(".hero-slide").count();
-  expect(n).toBeGreaterThanOrEqual(3);
+  expect(n).toBeGreaterThanOrEqual(2); // the stage band; the first artwork is the window's own image
   for (let i = 0; i < n; i++) await expect(page.locator(".hero-slide").nth(i)).toBeVisible();
   await expect(page.getByRole("button", { name: "Next image" })).toHaveCount(0);
   await ctx.close();
@@ -160,6 +159,7 @@ test("hero: no JS shows the heading, call link and every artwork in order", asyn
   await page.goto("/", { waitUntil: "domcontentloaded" });
   expect(await page.locator(".hero__pin").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
   expect(await page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath)).toBe("none");
+  await expect(page.locator(".hero__window img")).toBeVisible();
   const n = await page.locator(".hero-slide").count();
   for (let i = 0; i < n; i++) await expect(page.locator(".hero-slide").nth(i)).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();

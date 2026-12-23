@@ -57,7 +57,8 @@
   .svc-panel__body { align-self: end; }
 }
 @media (max-width: 899px) {
-  .svc-panel { grid-template-rows: 30svh 1fr; }
+  .svc-panel { grid-template-rows: calc(26svh + var(--header-h)) 1fr; }
+  .svc-panel__art { margin-top: var(--header-h); }
   .svc-panel__art { grid-area: 1 / 1; }
   .svc-panel .svc__in { grid-area: 2 / 1; padding-top: 1rem; row-gap: 0.75rem; }
   .svc-panel .svc__in { padding-block-start: 1rem; }

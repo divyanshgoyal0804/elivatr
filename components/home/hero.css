@@ -38,8 +38,9 @@
   @keyframes hero-rise { from { transform: translateY(105%); } to { transform: none; } }
 }
 
-/* The window: a block between the words, one cap-height tall. It is the stage's resting shape. */
+/* The window: a block between the words, one cap-height tall, holding the first artwork. That one <img> is what scroll grows into the stage. */
 .hero__window {
+  position: relative;
   display: inline-block;
   width: 1.4em;
   height: 0.7em;
@@ -48,8 +49,8 @@
   overflow: hidden;
   background: var(--ink-deep);
 }
-.hero__window { position: relative; color: var(--lime); }
-.hero__window svg { position: absolute; inset: 0; margin: auto; width: 34%; height: auto; }
+.hero__art { position: absolute; inset: 0; display: block; transform-origin: 50% 50%; }
+.hero__art img { object-fit: cover; }
 
 .hero__foot { display: flex; flex-wrap: wrap; align-items: end; justify-content: flex-start; gap: 1.5rem clamp(2rem, 5vw, 5rem); }
 .hero__sub { margin: 0; max-width: 30ch; font-size: clamp(1.125rem, 0.9rem + 0.8vw, 1.625rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; }
@@ -61,7 +62,7 @@
 .hero__stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); }
 .hero__stage .hero__list { display: contents; }
 .hero-slide { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
-.hero-slide:first-child, .hero-slide:last-child:nth-child(even) { grid-column: 1 / -1; }
+.hero-slide:first-child:not(:last-child), .hero-slide:last-child:nth-child(even) { grid-column: 1 / -1; }
 .hero-slide a, .hero-slide__img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .hero-slide__img { object-fit: cover; }
 @media (max-width: 599px) { .hero__stage { grid-template-columns: 1fr; } }
@@ -72,15 +73,13 @@
   html.js .hero { height: calc(100svh * var(--hero-screens, 5)); }
   html.js .hero__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; }
   html.js .hero__field { height: 100%; min-height: 0; }
-  html.js .hero__stage {
-    position: absolute; inset: 0; z-index: 2; display: block; padding: 0;
-    clip-path: inset(50%); opacity: 0;
-  }
-  html.js .hero__stage[data-ready="true"] { opacity: 1; transition: opacity 0.5s var(--ease-out); }
-  html.js .hero__slides { position: absolute; inset: 0; display: block; transform-origin: 50% 50%; will-change: transform; }
+  html.js .hero__window { overflow: visible; z-index: 3; }
+  html.js .hero__stage { position: absolute; inset: 0; z-index: 2; display: block; padding: 0; background: transparent; pointer-events: none; }
+  html.js .hero__slides { position: absolute; inset: 0; display: block; }
   html.js .hero__list, html.js .hero__stage .hero__list { position: absolute; inset: 0; display: block; }
   html.js .hero-slide { position: absolute; inset: 0; aspect-ratio: auto; }
-  html.js .hero-slide:not(:first-child) { clip-path: inset(100% 0 0 0); }
+  html.js .hero-slide { clip-path: inset(100% 0 0 0); }
+  html.js .hero-slide a { pointer-events: auto; }
   html.js .hero__ctrl {
     position: absolute; right: var(--gutter); bottom: var(--gutter); z-index: 3; display: flex; align-items: center; gap: 0.5rem;
     opacity: 0; pointer-events: none; transition: opacity 0.4s var(--ease-out);
