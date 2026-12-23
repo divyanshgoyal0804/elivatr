@@ -18,3 +18,17 @@ test("typing straight after Enter in the title lands, in order, in the body", as
   await expect(title).toHaveValue("Keystroke race");
   await expect(page.locator(".doc-editor")).toHaveText("Zebra first letter");
 });
+
+test("Enter in the title moves DOM focus into the body synchronously (no frame in which keys still hit the title)", async ({ page }) => {
+  await login(page);
+  await page.goto("/admin/posts/new/");
+  await page.waitForURL(/\/admin\/posts\/[0-9a-f-]{36}\/edit\/$/);
+  await page.locator(".doc-editor").waitFor();
+  const inBody = await page.evaluate(() => {
+    const t = document.getElementById("post-title")!;
+    t.focus();
+    t.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
+    return document.activeElement?.classList.contains("doc-editor") ?? false; // read in the same task: no rAF has run
+  });
+  expect(inBody).toBe(true);
+});

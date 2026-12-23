@@ -84,13 +84,19 @@ export function EditorShell({ post }: { post: EditorPost }) {
   // Enter / ArrowDown in the title moves to the body. If the Tiptap view is not mounted yet the move is queued and any printable keys
   // typed meanwhile are buffered, then replayed into the body once it mounts (nothing lands in the title, nothing is lost).
   const bodyFocus = useRef<{ buffer: string } | null>(null);
+  // Tiptap's own focus() hands the DOM focus to a requestAnimationFrame, so keys typed in that gap still hit the title and are lost
+  // from the body. Set the selection through it, then move DOM focus synchronously.
+  const focusBodyStart = useCallback((ed: Editor) => {
+    ed.chain().focus("start", { scrollIntoView: false }).run();
+    ed.view.focus();
+  }, []);
   const flushBodyFocus = useCallback((ed: Editor) => {
     const q = bodyFocus.current;
     if (!q || ed.isDestroyed || !ed.isInitialized) return;
     bodyFocus.current = null;
-    ed.chain().focus("start").run();
+    focusBodyStart(ed);
     if (q.buffer) ed.commands.insertContent(q.buffer);
-  }, []);
+  }, [focusBodyStart]);
   const editor = useEditor({
     extensions: createExtensions({ placeholder: "Start writing…", mediaNodes: [...clientMediaNodes(), MediaClient] }),
     content: post.doc,
@@ -359,7 +365,7 @@ export function EditorShell({ post }: { post: EditorPost }) {
             onKeyDown={(e) => {
               if (e.key === "Enter" || (e.key === "ArrowDown" && e.currentTarget.selectionStart === e.currentTarget.value.length)) {
                 e.preventDefault();
-                if (editor.isInitialized && editor.view?.dom?.isConnected) editor.chain().focus("start").run();
+                if (editor.isInitialized && editor.view?.dom?.isConnected) focusBodyStart(editor);
                 else {
                   bodyFocus.current = { buffer: "" };
                   requestAnimationFrame(() => flushBodyFocus(editor)); // fallback if onCreate already fired
