@@ -59,7 +59,7 @@ Empty values are treated as unset.
 
   AWS S3: Permissions → CORS. Cloudflare R2: bucket Settings → CORS policy. MinIO: set `MINIO_API_CORS_ALLOW_ORIGIN=https://elivatr.com`.
 - The IAM user needs `s3:GetObject`, `PutObject`, `DeleteObject`, `ListBucket`, `AbortMultipartUpload`, `ListMultipartUploadParts` on the bucket. The app creates no lifecycle rules; consider a rule aborting incomplete multipart uploads after 7 days.
-- **Variants and Range:** on upload the server creates WebP variants (480/960/1600/2400 px wide, only when narrower than the original; GIFs get none). `/media/:id/w960/` etc. serve a variant; an unknown width falls back to the original. Video playback relies on HTTP `Range`: `/media/:id/` answers 206/416 and `Accept-Ranges: bytes`; if you put a CDN or proxy in front, let `Range` and `If-None-Match` through and do not buffer large video responses. Public media are cached `public, max-age=60, stale-while-revalidate=300`; admin-only media `private, no-store`. Next.js omits `Content-Length` on these streamed responses (chunked); a proxy may add it.
+- **Variants and Range:** on upload the server creates WebP variants (480/960/1600/2400 px wide, only when narrower than the original; GIFs get none). `/media/:id/w960/` etc. serve a variant; an unknown width falls back to the original. Video playback relies on HTTP `Range`: `/media/:id/` answers 206/416 and `Accept-Ranges: bytes`; if you put a CDN or proxy in front, let `Range` and `If-None-Match` through and do not buffer large video responses. Public media are cached `public, max-age=60, stale-while-revalidate=300`; admin-only media `private, no-store`. Public non-video media also carry `CDN-Cache-Control` / `Vercel-CDN-Cache-Control` (see "Deploying on Vercel"). Next.js omits `Content-Length` on these streamed responses (chunked); a proxy may add it.
 - Uploads are verified server-side (magic bytes, size, ffprobe for video). Allowed: JPEG, PNG, WebP, AVIF, GIF, MP4, WebM, WebVTT captions; SVG is refused.
 - `ffprobe` comes from the `@ffprobe-installer/ffprobe` optional dependency (installed for the host platform at `npm ci`). If you install on one OS and run on another, set `FFPROBE_PATH` or have `ffprobe` on `PATH`.
 - Run `npm run media:cleanup` (dry run) periodically, `-- --apply` to delete failed/pending/unreferenced uploads. Permanently deleting a post does not delete its files; this does.
@@ -69,7 +69,7 @@ Empty values are treated as unset.
 
 - Two forms: `/contact/` and `/career/` (Server Actions, validated with zod). Mail is sent with nodemailer using `SMTP_*`; From = `CONTACT_FROM`.
 - **The owner must set `CONTACT_TO`, `CAREER_TO` and `CONTACT_FROM`.** The live site shows four different emails (`hello@elivatr.com`, `work@elivatr.com`, `hr@elivatr.com` and the typo `hello@livatr.com`); none was guessed. Until set, the forms show an honest failure message and send nothing.
-- Spam controls: hidden honeypot field, signed minimum-fill-time token (3 s – 2 h, single use, bound to the form), per-form rate limit (5 per 10 min per client), resume restricted to PDF/DOC/DOCX ≤ 5 MB with magic-byte check.
+- Spam controls: hidden honeypot field, signed minimum-fill-time token (3 s – 2 h, single use, bound to the form), per-form rate limit (5 per 10 min per client), resume restricted to PDF/DOC/DOCX ≤ 5 MB with magic-byte check. The CV is **not** posted through the form: the browser asks `/api/career/resume/` for a presigned PUT to a private `career/<token nonce>/<uuid>.<ext>` key in the S3 bucket (type, size and token checked; content-type and length are part of the signature), uploads it directly, and the form action receives only the key. The action re-checks size and magic bytes on the stored object, attaches it to the mail, then deletes it. Add a bucket lifecycle rule expiring `career/` after 1–7 days for abandoned uploads.
 - Use a provider on port 587/465 with credentials; make sure SPF/DKIM exist for the sending domain so enquiries do not land in spam.
 
 ## TRUST_PROXY
@@ -101,7 +101,7 @@ The homepage `/` is rendered at request time (`force-dynamic`), so its "latest p
 
 **Unpublish timing:** public media responses are cacheable for 60 s plus 300 s stale-while-revalidate (`Cache-Control: public, max-age=60, stale-while-revalidate=300`), so a file or image of an unpublished article can still be served by a CDN or browser for up to about 6 minutes. Revalidation after publish/unpublish clears the cache of the instance that handled the request only; with several Node instances the others catch up within the 60 s fallback.
 
-The form rate limiter, the single-use form-token (nonce) store and the in-memory caches live in each Node process. With more than one instance (or a restart) limits and replay protection are not shared. For a single small VM this is fine; for several replicas put rate limiting at the proxy/CDN, or move these stores to Redis (not implemented). Better Auth's sign-in limiter uses its own storage.
+The form rate limiter, the single-use form-token (nonce) store and the in-memory caches live in each Node process. With more than one instance (or a restart) limits and replay protection are not shared. For a single small VM this is fine; for several replicas put rate limiting at the proxy/CDN, or switch them to the shared stores: `RATE_LIMIT_STORE=postgres` (table `form_rate_limits` / `form_nonces`, no new service) or Upstash Redis (`UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`). Better Auth's sign-in limiter then uses its `rate_limit` table in the same database. The default stays in-memory (local dev, tests); on Vercel it defaults to Postgres.
 
 ## Deployment checklist
 
@@ -116,3 +116,62 @@ The form rate limiter, the single-use form-token (nonce) store and the in-memory
 9. Proxy security headers added; Range and `If-None-Match` pass through for `/media/`.
 10. Owner decisions in [handover.md](handover.md) reviewed (contact email typo, Google Maps consent, privacy policy text, orphan pages).
 11. 301/308 redirects from the old WordPress URLs checked (`/2026/12/…` → `/blog/`, `/portfolio-item/project1/`).
+
+
+## Deploying on Vercel
+
+Nothing here has been deployed or exercised on Vercel: the code changes are covered by unit and e2e tests on `next start`, and "What is not verified" lists the rest. Do these in order.
+
+### 1. Plan
+Use **Pro** (or above). Hobby is for non-commercial use only, and its function limits (60 s) are below what the upload-verification route needs (`maxDuration = 120` in `app/api/admin/media/[id]/complete/route.ts`; Pro allows up to 300 s).
+
+### 2. Services (all external, none provided by Vercel)
+- **Postgres**: Neon or Supabase. Use the *pooled* connection string as `DATABASE_URL` at runtime and the *direct* one for migrations if you can (set `DATABASE_URL` to the direct URL only in the Build environment, see step 4). Each warm function instance holds its own pool: it defaults to 3 connections on Vercel (`DB_POOL_MAX` overrides). Behind a pooler without prepared-statement support (Supabase transaction pooler, port 6543) set `DB_PREPARE=false`. Add `?sslmode=require`.
+- **Object storage**: S3 or Cloudflare R2 (private bucket). Set the five `S3_*` variables (R2: `S3_ENDPOINT=https://<acct>.r2.cloudflarestorage.com`, `S3_REGION=auto`; AWS: `S3_FORCE_PATH_STYLE=false`). **CORS must allow `PUT` (and `GET`/`HEAD`) from the production origin, with `ETag` exposed and `Content-Type` allowed**: both the admin media uploads and the career CV upload are presigned browser PUTs. Add a lifecycle rule that aborts incomplete multipart uploads after 7 days and one that expires the `career/` prefix after 1–7 days.
+- **SMTP**: any provider on port 587/465 with credentials (outbound SMTP is allowed from Vercel functions). SPF/DKIM on the sending domain.
+- Optional **Upstash Redis** for the form limiters; not needed, Postgres is the default on Vercel.
+
+### 3. Environment variables (Project → Settings → Environment Variables)
+Set every variable in the table at the top of this guide for **Production**. In addition on Vercel:
+
+| Variable | Value |
+| --- | --- |
+| `BETTER_AUTH_URL`, `SITE_URL` | the final `https://` origin (must be present at **build** time too: `SITE_URL` feeds `metadataBase`) |
+| `TRUST_PROXY` | `1`. Vercel overwrites `X-Forwarded-For` with the real client address, so one hop is the client. Without it every visitor shares one rate-limit bucket |
+| `RATE_LIMIT_STORE` | leave unset (defaults to `postgres` when `VERCEL=1`); `memory` would be per cold instance and effectively no limit |
+| `DB_POOL_MAX`, `DB_PREPARE` | only if your pooler needs them (above) |
+| `UPSTASH_REDIS_REST_URL` / `_TOKEN` | optional, switch the form limits to Redis |
+| `FFPROBE_PATH` | not needed: the linux-x64 binary is bundled (see 5) |
+| `CONTACT_TO`, `CAREER_TO`, `CONTACT_FROM` | owner decisions, as above |
+
+Preview deployments must **not** point at production data: give the *Preview* environment its own database (a Neon branch) and bucket/prefix, or leave the secrets unset there so the app fails closed.
+
+### 4. Migrations as a deploy step
+`package.json` has a `vercel-build` script, which Vercel runs instead of `npm run build`: it runs `npm run db:migrate` **only when `VERCEL_ENV=production`**, then `next build`. A failed migration fails the build and nothing is promoted. Preview builds never touch a database. Notes:
+- Migrations in this repo are additive; keep them so, because the previous deployment keeps serving while the new one builds and the migration runs ahead of it.
+- `drizzle-kit` reads `DATABASE_URL` from the Build environment; use the direct (non-pooled) URL there if your provider's pooler blocks DDL.
+- `db:seed:content` (import of the existing posts) is a one-time manual step: `DATABASE_URL=<prod direct URL> npm run db:seed:content` from a trusted machine.
+
+### 5. Functions: size, memory, duration
+- `next.config.ts` sets `outputFileTracingIncludes` for `/api/admin/media/[id]/complete` only: `@ffprobe-installer/*` (the binary is found with a computed `require.resolve`, which the tracer cannot follow), `@img/*` and `sharp`. `serverExternalPackages` already keeps both out of the bundle.
+- Expected added size for that one function: ffprobe linux-x64 roughly 20–30 MB (the darwin-arm64 binary here is 17 MB) plus sharp/libvips linux-x64 roughly 20 MB, on top of the Next server bundle; well under Vercel's 250 MB unzipped limit. Other routes do not carry them.
+- Set Function Memory to at least **2 GB** (Project → Settings → Functions): sharp decodes up to 100 megapixels (a `MAX_INPUT_PIXELS` guard) which needs several hundred MB, and ffprobe runs alongside. `maxDuration` is 120 s on the upload-complete route; the default for other routes is fine.
+- Request bodies are capped at **4.5 MB** on Vercel. Draft saves, form actions and presign calls are tiny; media and CVs go directly to the bucket (that is why the career CV no longer goes through a server action, and why `serverActions.bodySizeLimit` was removed).
+
+### 6. First admin
+`admin:create` is not run by the build. Once, from your machine: `DATABASE_URL=<prod direct URL> BETTER_AUTH_SECRET=… BETTER_AUTH_URL=https://… S3_*… SMTP_HOST=… SITE_URL=… npm run admin:create` (interactive prompt for the password, or `ADMIN_EMAIL`/`ADMIN_NAME`/`ADMIN_PASSWORD`). It only needs the database, but the shared env validation wants the other variables to be present.
+
+### 7. Media delivery and the unpublish window
+`/media/:id/…` still streams from the bucket through a function (access is checked against the database on every uncached request). To avoid paying for that on every view:
+- **Public non-video media** get `CDN-Cache-Control` and `Vercel-CDN-Cache-Control`, so Vercel's edge stores the bytes and the function runs only on a miss:
+  - site assets (the imported marketing images, `source_ref` `site:…`, which are never unpublished): `s-maxage=31536000, stale-while-revalidate=86400`;
+  - media of blog posts (public only while a published revision references it): `s-maxage=240, stale-while-revalidate=60`.
+- **Unpublish trade-off.** The app has no purge call for the edge cache, so an image of an article you just unpublished can still be served from Vercel's edge for at most **5 minutes** (240 s + 60 s). That is why post media is not given a long window; the bytes were public until that moment, the id is an unguessable UUID, and nothing private is ever stored at the edge. Drafts, unpublished media, trashed posts and admin previews are **never** edge-cached: those responses carry `private, no-store` and `CDN-Cache-Control: no-store`, and 404s are `no-store`. (If you need an instant takedown, delete the media row or change the file: a new id is a new cache key.) Page HTML is unaffected: publish/unpublish call `revalidateTag`/`revalidatePath`, and on Vercel the Next data cache is shared across instances, so that propagates (the single-instance limitation noted above does not apply).
+- **Video** (and anything requested with a `Range` header) is *not* edge-cached: partial-content responses must not be stored under a URL-only key. Video keeps streaming through the function, so long videos cost function time and bandwidth. If video volume grows, serve the bucket through a public CDN domain for site videos (R2 custom domain) instead.
+- Why not a redirect to a signed S3 URL: each view would produce a unique URL (uncacheable at the edge and in browsers), the redirect still runs a function, and the access check would stay per request; the CDN header approach is simpler and keeps the bucket private.
+
+### 8. After the first deploy
+Checklist items 6–11 above still apply. In addition: upload an image and a video in the editor (CORS + ffprobe on Vercel), submit a test application with a CV (CORS + `career/` prefix), hit the contact form six times (shared limiter), and look at the `Vercel-Cache` response header on a public `/media/…/` image (`MISS` then `HIT`).
+
+### What is not verified
+Not deployed and no Vercel account touched. Unverified: that ffprobe's executable bit and sharp's native addon survive the Vercel bundle and run (the include globs follow Vercel's documented pattern for such binaries); the real function size; that Vercel's CDN honours `Vercel-CDN-Cache-Control` for these responses and `Vary: Range` as intended; function memory/duration under a 100 MP image or a 500 MB video probe; behaviour behind Neon/Supabase poolers (`DB_PREPARE`); that the Postgres limiter's latency per form submission (one upsert) is acceptable; and that `vercel-build` migrations work with your provider's direct connection URL.

@@ -6,6 +6,8 @@ Rebuild of the Elivatr agency website (elivatr.com) plus a private blog editor.
 - **Blog CMS** at `/admin`: Tiptap rich-text editor, autosave, revisions, image/video uploads, preview, publish/unpublish. Single-admin, sign-in only (no public sign-up).
 - **Stack**: PostgreSQL + Drizzle migrations, Better Auth, S3-compatible storage (MinIO locally), SMTP for the contact/career forms (Mailpit locally).
 
+Hosting on Vercel: see [Deploying on Vercel](docs/production.md#deploying-on-vercel).
+
 Other docs: [production guide](docs/production.md) · [writing guide for the author](docs/writing-guide.md) · [handover: routes, coverage, open decisions, tests](docs/handover.md) · [build plan](docs/plan.md).
 
 ## Prerequisites
