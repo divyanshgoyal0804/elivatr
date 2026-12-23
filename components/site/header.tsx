@@ -3,9 +3,11 @@ import Link from "next/link";
 import { getNavigation, getOffcanvasContact, getOffcanvasTagline, mailHref, telHref, t } from "@/lib/content";
 import { tabKeyForHref } from "@/lib/routes";
 import { HeaderNav } from "./header-nav";
+import { HeaderState } from "./header-state";
 import { MobileMenu } from "./mobile-menu";
+import "./shell.css";
 
-/** Sticky white header (server wrapper; interactive parts are small client components). */
+/** Sticky header: transparent over the lime hero, solid once scrolled (server wrapper; interactive parts are small client components). */
 export function SiteHeader() {
   const nav = getNavigation();
   const contact = getOffcanvasContact(nav);
@@ -23,7 +25,8 @@ export function SiteHeader() {
   const services = nav.services.map((s) => ({ label: t(s.label), href: s.href }));
 
   return (
-    <header className="site-header">
+    <header className="site-header" data-top="true">
+      <HeaderState />
       <div className="site-header__bar">
         <Link href={nav.logo.href} className="site-header__logo">
           {/* Original wordmark; alt is the brand name (logo is an image with no live alt text) */}
@@ -33,7 +36,7 @@ export function SiteHeader() {
         <HeaderNav items={items} services={services} />
 
         <div className="hidden lg:block">
-          <a className="cta-button" href={nav.cta.href} target="_blank" rel="noopener noreferrer">
+          <a className="cta-button header-pill" href={nav.cta.href} target="_blank" rel="noopener noreferrer">
             {t(nav.cta.label)}
           </a>
         </div>

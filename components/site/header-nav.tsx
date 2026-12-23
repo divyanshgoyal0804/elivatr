@@ -35,8 +35,7 @@ export function HeaderNav({ items, services }: { items: Item[]; services: Servic
     }
     const lr = list.getBoundingClientRect();
     const r = link.getBoundingClientRect();
-    ind.style.setProperty("--ind-x", `${r.left - lr.left}px`);
-    ind.style.setProperty("--ind-w", `${r.width / 100}`);
+    ind.style.setProperty("--ind-x", `${r.left - lr.left + r.width / 2}px`);
     ind.dataset.ready = "true";
   }, [active]);
 
