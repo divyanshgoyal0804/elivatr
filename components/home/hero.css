@@ -49,9 +49,13 @@
   background: var(--ink-deep);
 }
 @media (max-width: 767px) {
+  /* phones: every stage artwork is shown whole (contained) on the ink stage, so a whole product reads */
+  .hero-slide { background: var(--ink-deep); }
+  .hero-slide .hero-slide__img { object-fit: contain; }
   /* the window takes its own line at about half the width (16:9), so the artwork reads at rest */
   .hero__window { display: block; width: 52%; height: auto; aspect-ratio: 16 / 9; margin: 0.12em 0 0.1em; }
 }
+.hero__ink { position: absolute; inset: 0; background: var(--ink-deep); transform-origin: 50% 50%; }
 .hero__art { position: absolute; inset: 0; display: block; transform-origin: 50% 50%; }
 .hero__art img { object-fit: cover; }
 

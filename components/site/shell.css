@@ -153,7 +153,8 @@ html.js .site-header[data-top="true"] .header-pill:hover { background: var(--bon
   visibility: visible;
   transition: clip-path 0.6s var(--ease-in-out), visibility 0s;
 }
-.mobile-menu .menu-button { background: var(--ink-deep); color: var(--lime); }
+.mobile-menu .menu-button { width: 4rem; height: 4rem; background: var(--ink-deep); color: var(--lime); }
+.mobile-menu .menu-button svg { width: 1.6rem; height: 1.6rem; }
 .mobile-menu .menu-button:hover { background: var(--bone); color: var(--ink-deep); }
 .mobile-menu :focus-visible { box-shadow: 0 0 0 6px var(--ink-deep); outline-offset: 0; }
 
@@ -238,3 +239,7 @@ html.js .site-header[data-top="true"] .header-pill:hover { background: var(--bon
 .site-footer__lead { display: grid; gap: 1rem; margin-top: clamp(2rem, 4vw, 4rem); max-width: 52rem; }
 .site-footer__lead-sub { margin: 0; max-width: none; font-family: var(--font-display); font-weight: 800; font-stretch: 112%; font-size: clamp(1.5rem, 1rem + 2vw, 3rem); letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
 .site-footer__lead-text { margin: 0; font-size: var(--text-lead); font-weight: 500; line-height: 1.5; max-width: 40ch; }
+
+.site-footer__top { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--ink-deep); color: var(--lime); transition: translate 0.4s var(--ease-out), background-color 0.2s, color 0.2s; }
+.site-footer__top:hover { translate: 0 -4px; background: var(--bone); color: var(--ink-deep); }
+@media (prefers-reduced-motion: reduce) { .site-footer__top { transition: none; } }

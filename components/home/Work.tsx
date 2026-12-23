@@ -42,22 +42,32 @@ export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] })
           if (!fig) return;
           const x = gsap.quickTo(fig, "x", { duration: 0.6, ease: "power3" });
           const y = gsap.quickTo(fig, "y", { duration: 0.6, ease: "power3" });
-          const place = (cx: number, cy: number) => {
+          const title = row.querySelector<HTMLElement>(".work-row__title")!;
+          // The artwork lives in the row's free right field: it never goes left of the title's right edge, so it can never cover the title.
+          const bounds = () => {
             const r = row.getBoundingClientRect();
-            x(cx - r.left - fig.offsetWidth / 2);
-            y(cy - r.top - fig.offsetHeight / 2);
+            const t = title.getBoundingClientRect();
+            const arrow = 7 * 16 + 24; // the arrow button and its gap
+            const min = t.right - r.left + 32;
+            const max = r.width - fig.offsetWidth - arrow;
+            return { r, min: Math.min(min, max), max };
+          };
+          const place = (cx: number, cy: number) => {
+            const { r, min, max } = bounds();
+            x(Math.min(max, Math.max(min, cx - r.left - fig.offsetWidth / 2)));
+            y(Math.min(r.height - fig.offsetHeight * 0.55, Math.max(-fig.offsetHeight * 0.45, cy - r.top - fig.offsetHeight / 2)));
           };
           const enter = (e: PointerEvent) => {
-            const r = row.getBoundingClientRect();
-            gsap.set(fig, { x: e.clientX - r.left - fig.offsetWidth / 2, y: e.clientY - r.top - fig.offsetHeight / 2 });
+            const { r, min, max } = bounds();
+            gsap.set(fig, { x: Math.min(max, Math.max(min, e.clientX - r.left - fig.offsetWidth / 2)), y: e.clientY - r.top - fig.offsetHeight / 2 });
             row.dataset.hover = "true";
           };
           const move = (e: PointerEvent) => place(e.clientX, e.clientY);
           const leave = () => { delete row.dataset.hover; };
           // keyboard: park the artwork at the right end of the row while its link has focus
           const focus = () => {
-            const r = row.getBoundingClientRect();
-            gsap.set(fig, { x: r.width - fig.offsetWidth - 24, y: (r.height - fig.offsetHeight) / 2 });
+            const { r, max } = bounds();
+            gsap.set(fig, { x: max, y: (r.height - fig.offsetHeight) / 2 });
             row.dataset.hover = "true";
           };
           const link = row.querySelector("a")!;
@@ -89,7 +99,7 @@ export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] })
   return (
     <section ref={root} className="work on-black" aria-labelledby="work-h">
       <div className="container-site">
-        <h2 id="work-h" className="display work__h fit-h">{heading}</h2>
+        <h2 id="work-h" className="display work__h fit-h" data-reveal="wipe">{heading}</h2>
         <ul className="work__rows">
           {tiles.map((t, i) => (
             <li key={t.path + i} className="work-row">

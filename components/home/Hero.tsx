@@ -66,24 +66,29 @@ export function Hero({
         const pin = $(".hero__pin");
         const field = $(".hero__field");
         const art = $(".hero__art");
+        const ink = $(".hero__ink");
         const win = $(".hero__window");
         const slideEls = Array.from(rootEl.querySelectorAll<HTMLElement>(".hero-slide"));
         setEnhanced(true);
 
         // The first artwork's one <img> lives in the window. Scrolling scales that same element up (transform only, so no layout shift)
         // until it covers the pin; the pin clips the overflow.
-        const m = { dx: 0, dy: 0, s: 1 };
+        const m = { dx: 0, dy: 0, cover: 1, art: 1 };
         const measure = () => {
           const pr = pin.getBoundingClientRect();
           const wr = win.getBoundingClientRect();
           m.dx = pr.left + pr.width / 2 - (wr.left + wr.width / 2);
           m.dy = pr.top + pr.height / 2 - (wr.top + wr.height / 2);
-          m.s = Math.max(pr.width / wr.width, pr.height / wr.height) * 1.01; // 1% over, so no hairline of lime shows at the edge
+          m.cover = Math.max(pr.width / wr.width, pr.height / wr.height) * 1.01; // 1% over, so no hairline of lime shows at the edge
+          // phones: the whole artwork is shown (fitted to the width) on an ink stage, so a whole product reads; wider screens fill the stage
+          m.art = window.matchMedia("(max-width: 767px)").matches ? pr.width / wr.width : m.cover;
         };
         const open = { p: 0 };
         const apply = () => {
           const p = open.p;
-          art.style.transform = p === 0 ? "" : `translate3d(${m.dx * p}px, ${m.dy * p}px, 0) scale(${1 + (m.s - 1) * p})`;
+          const t = (s: number) => (p === 0 ? "" : `translate3d(${m.dx * p}px, ${m.dy * p}px, 0) scale(${1 + (s - 1) * p})`);
+          art.style.transform = t(m.art);
+          ink.style.transform = t(m.cover);
         };
         measure();
         apply();
@@ -132,6 +137,7 @@ export function Hero({
           stRef.current = null;
           field.inert = false;
           art.removeAttribute("style");
+          ink.removeAttribute("style");
           slideEls.forEach((el) => (el.style.clipPath = ""));
           setEnhanced(false);
           setExpanded(false);
@@ -170,8 +176,9 @@ export function Hero({
                       <>
                         {" "}
                         <span className="hero__window" aria-hidden="true">
+                          <span className="hero__ink" />
                           <span className="hero__art">
-                            <Image src={first.path} alt={first.alt} fill sizes="(max-width: 767px) 400vw, 100vw" quality={90} priority className="hero-slide__img" />
+                            <Image src={first.path} alt={first.alt} fill sizes="100vw" quality={90} priority className="hero-slide__img" />
                           </span>
                         </span>
                       </>
@@ -198,7 +205,7 @@ export function Hero({
                 return (
                   <li key={s.path} className="hero-slide" aria-hidden={on ? undefined : true}>
                     <Link href={s.href ?? "/work/"} tabIndex={enhanced && !(expanded && i === active) ? -1 : undefined}>
-                      <Image src={s.path} alt={s.alt} fill sizes="(max-width: 767px) 400vw, 100vw" quality={90} className="hero-slide__img" />
+                      <Image src={s.path} alt={s.alt} fill sizes="100vw" quality={90} className="hero-slide__img" />
                     </Link>
                   </li>
                 );

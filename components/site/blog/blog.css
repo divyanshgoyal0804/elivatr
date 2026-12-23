@@ -5,7 +5,15 @@
 .bl__cards { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem) var(--gutter); }
 @media (min-width: 640px) { .bl__cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .bl__main, .bl__cards > *, .bs { min-width: 0; }
-@media (min-width: 640px) { .bl__cards .pc:first-child { grid-column: 1 / -1; } .bl__cards .pc:first-child .pc__img { aspect-ratio: 16 / 8; } .bl__cards .pc:first-child .pc__title { font-size: clamp(1.75rem, 1rem + 2.4vw, 3.5rem); } }
+/* Cards fill the grid for any post count: pairs side by side; an odd last card spans the row as a wide card (image left, text right), so no half-empty row ever appears */
+@media (min-width: 640px) {
+  .bl__cards .pc:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--gutter); align-items: end; }
+  .bl__cards .pc:last-child:nth-child(odd) > * { grid-column: 2; }
+  .bl__cards .pc:last-child:nth-child(odd) .pc__img { grid-column: 1; grid-row: 1 / span 5; aspect-ratio: 16 / 10; }
+  .bl__cards .pc:last-child:nth-child(odd):not(:has(.pc__img)) { grid-template-columns: 1fr; }
+  .bl__cards .pc:last-child:nth-child(odd):not(:has(.pc__img)) > * { grid-column: 1; }
+  .bl__cards .pc:last-child:nth-child(odd) .pc__title { font-size: clamp(1.75rem, 1rem + 2.4vw, 3.5rem); }
+}
 .bl__pager { display: flex; gap: 0.75rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
 .bl__pager .cta-button { min-width: 4rem; }
 .bl p[role="status"] { display: flex; align-items: center; gap: 0.75rem; padding-block: 2rem; }

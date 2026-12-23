@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { altOf, loadPageByPath, type PageItem } from "@/lib/content/pages";
 import Image from "next/image";
-import { SERVICE_ART } from "@/lib/content/service-art";
+import { SERVICE_ART, SERVICE_LEAD } from "@/lib/content/service-art";
 import "./service-page.css";
 
 const txt = (i?: PageItem) => i?.text ?? "";
@@ -49,6 +49,7 @@ export function ServicePage({ path }: { path: string }) {
     }
   }
   const art = SERVICE_ART[path] ?? [];
+  const lead = SERVICE_LEAD[path];
   const altByPath = new Map(images.filter((m) => m.path && m.text).map((m) => [m.path!, altOf(m)]));
   const ids = topics.map((t, n) => (toc[n]?.href ?? `#${n}`).slice(1));
   const faqPairs: { q: PageItem; a?: PageItem }[] = [];
@@ -61,7 +62,12 @@ export function ServicePage({ path }: { path: string }) {
     <main id="main" tabIndex={-1} className="sp">
       <header className="sp-hero on-lime">
         <div className="container-site sp-hero__in">
-          <h1 className="display sp-hero__h">{txt(h1)}</h1>
+          <h1 className="display sp-hero__h" data-reveal="lines">{txt(h1)}</h1>
+          {lead ? (
+            <figure className="sp-hero__art" data-plate>
+              <Image src={lead.path} alt="" width={lead.width} height={lead.height} priority sizes="(min-width: 900px) 46vw, 100vw" />
+            </figure>
+          ) : null}
           <nav className="sp-toc" aria-label="On this page">
             <ul>
               {toc.map((t, n) => (
@@ -82,7 +88,7 @@ export function ServicePage({ path }: { path: string }) {
         return (
           <section key={t.h.src} id={ids[n]} className={`sp-topic ${n % 2 === 0 ? "on-bone" : "on-ink"}`} aria-labelledby={`${ids[n]}-h`}>
             <div className="container-site sp-topic__grid">
-              <h2 id={`${ids[n]}-h`} className="display sp-topic__h">{txt(t.h)}</h2>
+              <h2 id={`${ids[n]}-h`} className="display sp-topic__h" data-reveal="lines">{txt(t.h)}</h2>
               <div className="sp-topic__body">
                 {t.intro ? <p className="sp-topic__lead">{txt(t.intro)}</p> : null}
                 {t.links.length ? (
@@ -100,7 +106,7 @@ export function ServicePage({ path }: { path: string }) {
             {pics.length ? (
               <div className="sp-art" data-count={pics.length}>
                 {pics.map((m) => (
-                  <figure key={m.path} className="sp-art__fig">
+                  <figure key={m.path} className="sp-art__fig" data-plate>
                     <Image src={m.path} alt={altByPath.get(m.path) ?? ""} width={m.width} height={m.height} sizes={pics.length > 1 ? "(min-width: 768px) 60vw, 100vw" : "100vw"} />
                   </figure>
                 ))}
@@ -113,7 +119,7 @@ export function ServicePage({ path }: { path: string }) {
       {faqHead ? (
         <section className="sp-faq on-black" aria-labelledby="faq-h">
           <div className="container-site">
-            <h2 id="faq-h" className="display sp-faq__h">{txt(faqHead)}</h2>
+            <h2 id="faq-h" className="display sp-faq__h" data-reveal="chars">{txt(faqHead)}</h2>
             <div className="sp-faq__list">
               {faqPairs.map((f, n) => (
                 <details key={f.q.src} name="faq" open={n === 0}>

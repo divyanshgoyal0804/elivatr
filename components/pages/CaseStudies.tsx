@@ -16,11 +16,11 @@ export function CaseStudiesIndex() {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h po__h--xl">{h1.text}</h1>
+          <h1 className="display po__h po__h--xl" data-reveal="lines">{h1.text}</h1>
         </div>
       </header>
       <article className="pg-case">
-        <Link href={ROUTES.caseStudyIntraglobe} className="pg-case__cover" aria-labelledby="cs-title">
+        <Link href={ROUTES.caseStudyIntraglobe} className="pg-case__cover" aria-labelledby="cs-title" data-plate>
           <Image src={cover.path!} alt="" width={cover.width!} height={cover.height!} sizes="100vw" priority />
         </Link>
         <div className="on-ink pg-case__text">
@@ -47,7 +47,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
   const Fig = ({ id, first }: { id: string; first?: boolean }) => {
     const m = media(id);
     return (
-      <figure className="pj-fig">
+      <figure className="pj-fig" data-plate>
         <Image src={m.path!} alt={m.text ?? ""} width={m.width!} height={m.height!} sizes="(min-width:1920px) 1840px, 100vw" priority={first} />
       </figure>
     );
@@ -70,7 +70,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h po__h--xl">{intro[0]!.text}</h1>
+          <h1 className="display po__h po__h--xl" data-reveal="lines">{intro[0]!.text}</h1>
           <p className="po__lead">{intro[1]!.text}</p>
         </div>
       </header>

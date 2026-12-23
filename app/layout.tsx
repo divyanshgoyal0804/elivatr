@@ -36,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning className={`${bricolage.variable} ${archivo.variable} ${hanken.variable}`}>
       <head>
         {/* Sets the "js" class before first paint so pinned / scroll-driven layouts (hero, services) never shift after hydration. No JS: plain stacked layout. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');setTimeout(function(){if(!window.__rv)document.documentElement.classList.add('reveal-failsafe')},6000)" }} />
       </head>
       <body>{children}</body>
     </html>

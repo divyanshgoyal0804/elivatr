@@ -1,6 +1,7 @@
 import { SiteFooter } from "@/components/site/footer";
 import { FooterSwitch } from "@/components/site/footer-switch";
 import { SiteHeader } from "@/components/site/header";
+import { Reveals } from "@/components/site/motion/reveals";
 import { SmoothScroll } from "@/components/site/motion/smooth-scroll";
 import { getHome } from "@/lib/content";
 
@@ -16,6 +17,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         home={<SiteFooter home={{ heading: c.heading.text, subheading: c.subheading.text, text: c.text.text }} />}
       />
       <SmoothScroll />
+      <Reveals />
     </div>
   );
 }

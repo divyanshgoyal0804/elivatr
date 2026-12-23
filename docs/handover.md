@@ -100,7 +100,7 @@ Titles, order and count differ; the SEO page has no panel. Source: `content/sour
 
 Nothing below was invented or guessed; each needs the owner.
 
-1. **Typo `hello@livatr.com` on `/contact/`** (missing "e"; footer says `hello@elivatr.com`). Rendered verbatim to keep fidelity; **release blocker** until the owner confirms the correct address.
+1. **Typo `hello@livatr.com` on `/contact/`** (missing "e"; footer says `hello@elivatr.com`). **Resolved by the owner, 2026-12-23: corrected to `hello@elivatr.com`**, in both the visible text and the `mailto:`. Implemented as a documented owner correction (`lib/content/owner-corrections.ts`); `verify:content` applies the same map to the source text and lists it under "Owner corrections" (reason: "owner decision 2026-12-23: corrected typo hello@livatr.com → hello@elivatr.com"). No longer a release blocker.
 2. **Placeholder footer `tel:` / `mailto:` hrefs on the live site** (`tel:+18884567890`, `mailto:info@loremips.com`, theme placeholder data that does not match the visible text). **Not used.** Links here derive from the visible text (`+919310766684`, `hello@elivatr.com`); owner to confirm.
 3. **Four different visible emails and four phone formats**: `hello@elivatr.com`, `work@elivatr.com`, `hr@elivatr.com`, `hello@livatr.com`; `+919310766684`, `+91 9310766684`, `+91 9310 766 684`, `+91 93107 66684`. All kept as shown on their original surfaces; owner to choose the canonical display.
 4. **`CONTACT_TO`, `CAREER_TO` (and `CONTACT_FROM`) are not set.** Until the owner sets them the forms show an honest failure state and send nothing. The live career page names `hr@elivatr.com` visibly, but it is not used as recipient.

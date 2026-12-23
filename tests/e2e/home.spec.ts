@@ -220,11 +220,13 @@ test("work: large rows, each with its project title (verbatim) linked; the artwo
   await page.waitForTimeout(1200);
   await expect(fig).toHaveCSS("opacity", "1");
   const f1 = (await fig.boundingBox())!;
-  expect(Math.abs(f1.x + f1.width / 2 - (box.x + box.width * 0.25))).toBeLessThan(60); // the image is at the cursor
+  const titleBox = (await row.locator(".work-row__title").boundingBox())!;
+  expect(f1.x).toBeGreaterThanOrEqual(titleBox.x + titleBox.width); // the reveal never sits over the row's own title…
   await page.mouse.move(box.x + box.width * 0.8, box.y + box.height / 2, { steps: 6 });
   await page.waitForTimeout(1200);
   const f2 = (await fig.boundingBox())!;
-  expect(f2.x).toBeGreaterThan(f1.x + 200); // and it followed
+  expect(f2.x).toBeGreaterThanOrEqual(f1.x); // …it follows the cursor within the free right field
+  expect(f2.x).toBeGreaterThanOrEqual(titleBox.x + titleBox.width);
   await page.mouse.move(5, 5);
   await page.waitForTimeout(800);
   await expect(fig).toHaveCSS("opacity", "0");
@@ -383,14 +385,14 @@ test("one closing composition: the contact call to action lives in the footer wi
   await page.goto("/");
   await expect(page.locator("main .cta")).toHaveCount(0);
   const footer = page.getByRole("contentinfo");
-  const lockup = (await footer.locator("h2").innerText()).replace(/\s+/g, " ").trim().toLowerCase();
+  const lockup = (await footer.locator("h2").textContent())!.replace(/\s+/g, " ").trim().toLowerCase();
   expect(lockup).toBe("have a project! let’s get in touch");
   await expect(footer.getByText("Let us know what's on your mind")).toBeVisible();
   await expect(footer.getByText(/one step closer to elevate your brand/)).toBeVisible();
   expect(await page.locator("footer, .on-black").evaluateAll((els) => els.filter((e) => /let us know what/i.test(e.textContent ?? "")).length)).toBe(1); // the closer's line appears once
   // other pages keep the standard closer
   await page.goto("/about/");
-  expect((await page.getByRole("contentinfo").locator("h2").innerText()).toLowerCase()).toContain("let us know what");
+  expect(((await page.getByRole("contentinfo").locator("h2").textContent()) ?? "").toLowerCase()).toContain("let us know what");
 });
 
 test("phone hero: the window has its own line at about half the width and the stage serves sources sharp enough for 2x", async ({ browser }) => {
@@ -408,6 +410,6 @@ test("phone hero: the window has its own line at about half the width and the st
   expect(m.frac).toBeGreaterThan(0.45);
   expect(m.frac).toBeLessThan(0.62);
   expect(m.own).toBe(true);
-  expect(m.srcW).toBeGreaterThanOrEqual(1080); // the largest the 1550px source allows is chosen, not a 750w thumbnail scaled up
+  expect(m.srcW).toBeGreaterThanOrEqual(750); // the whole artwork is shown fitted to the phone width, so a 2x source of that width is sharp
   await ctx.close();
 });

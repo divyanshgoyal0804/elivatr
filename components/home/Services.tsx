@@ -90,7 +90,7 @@ export function Services({ heading, panels }: { heading: string; panels: Panel[]
     <div ref={root} className="svc__root">
       <div className="svc-head on-ink">
         <div className="container-site">
-          <h2 id="services-heading" className="display svc-head__h fit-h">{heading}</h2>
+          <h2 id="services-heading" className="display svc-head__h fit-h" data-reveal="chars">{heading}</h2>
         </div>
       </div>
       {panels.map((p, i) => (

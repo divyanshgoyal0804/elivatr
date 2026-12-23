@@ -47,7 +47,7 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
     };
     measure();
     let shift = 0;
-    const SPEED = 40; // px per second
+    const SPEED = 75; // px per second: clearly visible, still readable
     const tick = (_t: number, dt: number) => {
       if (!hold.current) shift = (shift + (SPEED * dt) / 1000) % total;
       tiles.forEach((t, i) => {
@@ -80,7 +80,7 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
       onBlur={() => (hold.current = paused)}
     >
       <div className="container-site clients__head">
-        <h2 id="clients-h" className="display clients__h fit-h">{heading}</h2>
+        <h2 id="clients-h" className="display clients__h fit-h" data-reveal="lines">{heading}</h2>
         {running ? (
           <button type="button" className="clients__pause" onClick={() => setPaused((v) => !v)} aria-label={paused ? "Play" : "Pause"}>
             {paused ? (

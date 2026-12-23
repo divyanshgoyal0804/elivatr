@@ -63,14 +63,14 @@ export function AboutPage() {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h po__h--xl">{txt(hero)}</h1>
+          <h1 className="display po__h po__h--xl" data-reveal="lines">{txt(hero)}</h1>
           <p className="po__lead">{txt(intro)}</p>
         </div>
       </header>
 
       <section className="ps on-ink" aria-labelledby="beliefs-h">
         <div className="container-site">
-          <h2 id="beliefs-h" className="display ps__h">{txt(beliefsH)}</h2>
+          <h2 id="beliefs-h" className="display ps__h" data-reveal="wipe">{txt(beliefsH)}</h2>
           <ul className="pg-beliefs">
             {beliefs.map((b) => (
               <li key={b[0]!.src}>
@@ -84,7 +84,7 @@ export function AboutPage() {
 
       <section className="ps on-bone" aria-labelledby="why-h">
         <div className="container-site">
-        <h2 id="why-h" className="display ps__h">{txt(whyH)}</h2>
+        <h2 id="why-h" className="display ps__h" data-reveal="wipe">{txt(whyH)}</h2>
         <div className="grid-site pg-why">
           <figure id="image" className="col-span-4 md:col-span-5 pg-why__fig">
             {whyImgs.map((m) => {
@@ -109,7 +109,7 @@ export function AboutPage() {
 
       <section className="ps on-lime" aria-labelledby="stats-h">
         <div className="container-site">
-          <h2 id="stats-h" className="display ps__h">{txt(statsH)}</h2>
+          <h2 id="stats-h" className="display ps__h" data-reveal="wipe">{txt(statsH)}</h2>
           <Stats items={stats} />
         </div>
       </section>

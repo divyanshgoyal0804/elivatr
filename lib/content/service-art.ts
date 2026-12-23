@@ -63,3 +63,13 @@ export const SERVICE_ART: Record<string, Art[][]> = {
     [a("2026-12-WhatsApp-Image-2026-12-12-at-1.15.40-PM.webp", 1600, 975)],
   ],
 };
+
+/** Lead artwork paired with each service page's giant heading. Never an image already used in that page's topics (no repeated images). */
+export const SERVICE_LEAD: Record<string, Art> = {
+  "/packaging-design/": a("2025-08-Saldah-AD-1.webp", 1550, 850),
+  "/brand-identity/": a("2024-03-Slide-6.webp", 1600, 900),
+  "/website-development/": a("2024-03-Slide-3.webp", 1600, 900),
+  "/social-media-marketing/": wb("57-2", 1536, 1024),
+  "/seo/": wb("55", 1600, 1066),
+  "/google-meta-ads/": wb("57-2", 1536, 1024),
+};

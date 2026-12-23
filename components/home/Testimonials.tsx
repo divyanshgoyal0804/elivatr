@@ -38,7 +38,7 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
   return (
     <section className="tm on-ink" aria-labelledby="tm-h">
       <div className="container-site">
-        <h2 id="tm-h" className="display tm__h fit-h">{heading}</h2>
+        <h2 id="tm-h" className="display tm__h fit-h" data-reveal="wipe">{heading}</h2>
         <div
           id={regionId}
           className="tm__region"

@@ -112,7 +112,7 @@ export function MobileMenu({ items, services, cta, tagline, phone, email }: Prop
           <div className="mx-auto flex h-[var(--header-h)] max-w-[120rem] items-center justify-between">
             <span aria-hidden="true" />
             <button ref={closeRef} type="button" className="menu-button" aria-label="Close menu" onClick={() => close()}>
-              <svg width="18" height="18" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 22 22" fill="none" aria-hidden="true">
                 <path d="m2 2 18 18M20 2 2 20" stroke="currentColor" strokeWidth="2.75" />
               </svg>
             </button>

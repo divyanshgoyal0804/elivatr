@@ -6,7 +6,8 @@ import { VtReady } from "./vt";
 import "./work-pages.css";
 
 /**
- * Work detail: a lime opener with the title at poster scale and the brief, then every original image full-bleed in
+ * Work detail: on desktop a sticky lime column carries the title and the brief while the artwork scrolls past it; on phones the
+ * same lime block opens the page. Every original image in
  * sequence (each used once), then an icon-only arrow to the next project (the source has no next-project copy).
  */
 export function ProjectDetail({ path }: { path: string }) {
@@ -27,26 +28,28 @@ export function ProjectDetail({ path }: { path: string }) {
   return (
     <main id="main" tabIndex={-1} className="pj">
       <VtReady />
-      <header className="pj-head on-lime">
-        <div className="container-site pj-head__in">
-          <h1 className="display pj-head__h">{h1.text}</h1>
-          {brief ? <p className="pj-head__brief">{brief.text}</p> : null}
+      <div className="pj-split">
+        <aside className="pj-info on-lime">
+          <div className="pj-info__in">
+            <h1 className="display pj-info__h" data-reveal="lines">{h1.text}</h1>
+            {brief ? <p className="pj-info__brief">{brief.text}</p> : null}
+          </div>
+        </aside>
+        <div className="pj-media">
+          {uniq.map((m, i) => (
+            <figure key={m.src} className="pj-fig" data-first={i === 0} data-plate>
+              <Image
+                src={m.path!}
+                alt={m.text ?? ""}
+                width={m.width!}
+                height={m.height!}
+                sizes="(min-width: 1024px) 58vw, 100vw"
+                priority={i === 0}
+                style={i === 0 ? { viewTransitionName: "work-hero" } : undefined}
+              />
+            </figure>
+          ))}
         </div>
-      </header>
-      <div className="pj-media">
-        {uniq.map((m, i) => (
-          <figure key={m.src} className="pj-fig" data-first={i === 0}>
-            <Image
-              src={m.path!}
-              alt={m.text ?? ""}
-              width={m.width!}
-              height={m.height!}
-              sizes="100vw"
-              priority={i === 0}
-              style={i === 0 ? { viewTransitionName: "work-hero" } : undefined}
-            />
-          </figure>
-        ))}
       </div>
       <nav aria-label="Next project">
         <Link href={nextPath} className="pj-next" data-art={nextArt ? "true" : "false"}>

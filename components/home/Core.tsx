@@ -56,7 +56,7 @@ export function Core({ label, text, linkLabel, linkHref }: { label: string; text
   return (
     <section ref={root} className="core on-bone" aria-labelledby="core-h">
       <div className="container-site core__in">
-        <h2 id="core-h" className="display core__h">{label}</h2>
+        <h2 id="core-h" className="display core__h" data-reveal="lines">{label}</h2>
         <p className="core__text">
           {parts.map((t, i) => (
             <span key={i}>

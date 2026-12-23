@@ -8,7 +8,7 @@ export function PostCardView({ post, readMore, archive }: { post: PostCard; read
   return (
     <article className="pc">
       {post.coverMediaId ? (
-        <div className="pc__img">
+        <div className="pc__img" data-plate>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/media/${post.coverMediaId}/`} alt="" loading="lazy" decoding="async" />
         </div>

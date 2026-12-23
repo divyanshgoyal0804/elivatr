@@ -34,7 +34,10 @@ interface MBlock {
   attr?: string; ariaLabel?: string; media?: { src: string; alt: string | null; localPath?: string; kind: string; assetId?: string };
 }
 interface Clone { id: string; canonicalId: string; sourceUrl: string; text: string; reason: string }
+import { OWNER_CORRECTIONS } from "../lib/content/owner-corrections";
 const manifest = rj<MBlock[]>("content/source/manifest.json");
+/** owner decision 2026-12-23: corrected typo hello@livatr.com → hello@elivatr.com. The same map is applied to the source text before comparing. */
+for (const b of manifest) { const c = OWNER_CORRECTIONS[(b.text ?? "").trim()]; if (c) b.text = c; if (b.href && /^mailto:/.test(b.href)) { const m = OWNER_CORRECTIONS[b.href.slice(7)]; if (m) b.href = "mailto:" + m; } }
 const clones = rj<Clone[]>("content/source/clones.json");
 const orphans = rj<unknown>("content/source/orphans.json");
 const redirectsSrc = rj<{ redirects: Array<{ from: string; to: string; status: number }> }>("content/source/redirects.json");
@@ -59,7 +62,7 @@ const SYSTEM_TEXT = [
   "This field is required", "Too long", "Enter a valid phone number", "Enter a valid email address", "The file is larger than 5 MB",
   "Upload a PDF, DOC or DOCX file", "The file content does not match its type",
   "On this page", "Previous image", "Next image", "Back to the homepage", "Work", "Privacy Policy", "Skip to content", "Skip to main content",
-  "Close", "Close menu", "Menu", "Open menu", "Open in maps", "Pause", "Play", "Previous", "Next", "Read more",
+  "Close", "Close menu", "Menu", "Open menu", "Open in maps", "Back to top", "Pause", "Play", "Previous", "Next", "Read more",
 ];
 const systemSet = new Set(SYSTEM_TEXT.map((s) => s.toLowerCase()));
 
@@ -478,6 +481,7 @@ function md(results: PageResult[], rr: RedirResult[], anon: Array<{ what: string
   section("(c) Link target differences", () => results.flatMap((r) => r.linkDiffs.map((l) => `- **${r.slug}** "${l.text.slice(0, 60)}": old \`${l.old}\` → expected \`${l.expected}\`; new site has \`${l.actual}\` — ${l.documented}`)));
   section("(d) Media", () => results.flatMap((r) => [...r.mediaMissing.map((m) => `- **${r.slug}** missing: ${m}`), ...r.mediaExtra.map((m) => `- **${r.slug}** extra (not in source): ${m}`)]));
   section("(a3) CSS-hidden source blocks not present on the new site (excluded: hidden in the source too – responsive/animation duplicates, closed menus, tab/hover states)", () => results.flatMap((r) => (r.excluded[EXCL.hidden] ?? []).map((b) => `- **${r.slug}** [${b.role}/${b.context || "-"}] "${norm(b.text).slice(0, 90)}"`)));
+  section("(d2) Owner corrections (verbatim copy changed by the owner)", () => Object.entries(OWNER_CORRECTIONS).map(([a, b]) => `- "${a}" → "${b}" (owner decision 2026-12-23: corrected typo hello@livatr.com → hello@elivatr.com)`));
   section("(d1) Media exceptions (documented decisions)", () => results.flatMap((r) => r.mediaDocumented.map((m) => `- **${r.slug}** ${m}`)));
   section("(a2) Matched inside a differently-structured block (text present, block boundaries differ)", () => results.flatMap((r) => r.withinBlock.map((t) => `- **${r.slug}** "${t}"`)));
   section("(d2) Head metadata differences (title / description)", () => results.flatMap((r) => r.headDiffs.map((h) => `- **${r.slug}** ${h}`)));

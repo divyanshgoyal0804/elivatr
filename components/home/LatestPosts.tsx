@@ -26,7 +26,7 @@ export async function LatestPosts({
   return (
     <section className="blog on-bone" aria-labelledby="blog-h">
       <div className="container-site">
-        <h2 id="blog-h" className="display blog__h fit-h">{heading}</h2>
+        <h2 id="blog-h" className="display blog__h fit-h" data-reveal="lines">{heading}</h2>
         <ul className="blog__grid">
           {posts.map((p) => (
             <li key={p.slug} className="blog-card">

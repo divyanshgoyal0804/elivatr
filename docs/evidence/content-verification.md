@@ -36,29 +36,29 @@
 | author--thegauravpy | /author/thegauravpy/ | 200 | 278 | 38 | 37 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
 | blog | /blog/ | 200 | 92 | 28 | 26 | 2 | 0 | 23/0 | 0/6 | 0 | 0/0 |
 | blum-ice-cream | /blum-ice-cream/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
-| brand-identity | /brand-identity/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/6 |
+| brand-identity | /brand-identity/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/7 |
 | career | /career/ | 200 | 99 | 38 | 38 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | case-studies | /case-studies/ | 200 | 93 | 23 | 23 | 0 | 0 | 25/2 | 0/1 | 0 | 0/0 |
 | category--social-media-marketing | /category/social-media-marketing/ | 200 | 233 | 42 | 40 | 2 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | chandigarh-sweets-packging-design | /chandigarh-sweets-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | contact | /contact/ | 200 | 105 | 43 | 43 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
 | fineart-packaging-design | /fineart-packaging-design/ | 200 | 84 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
-| google-meta-ads | /google-meta-ads/ | 200 | 157 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/4 |
+| google-meta-ads | /google-meta-ads/ | 200 | 157 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/5 |
 | home | / | 200 | 293 | 125 | 122 | 3 | 0 | 15/0 | 0/6 | 0 | 0/5 |
 | how-to-choose-the-right-social-media-marketing-agency-in-noida | /how-to-choose-the-right-social-media-marketing-agency-in-noida/ | 200 | 226 | 151 | 150 | 1 | 0 | 29/0 | 0/1 | 1 | 0/0 |
 | nasha-nawab-whisky-packging-design | /nasha-nawab-whisky-packging-design/ | 200 | 82 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
-| packaging-design | /packaging-design/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/6 |
+| packaging-design | /packaging-design/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/7 |
 | portfolio-item--about-intraglobe | /portfolio-item/about-intraglobe/ | 200 | 110 | 41 | 41 | 0 | 0 | 23/0 | 0/1 | 3 | 0/0 |
 | privacy-policy | /privacy-policy/ | 200 | 113 | 48 | 48 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
 | saldah-ad-whisky-packaging | /saldah-ad-whisky-packaging/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/0 |
 | saldah-whisky-packging-design | /saldah-whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
-| seo | /seo/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/3 |
-| social-media-marketing | /social-media-marketing/ | 200 | 197 | 80 | 80 | 0 | 0 | 30/0 | 0/1 | 0 | 0/2 |
+| seo | /seo/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/4 |
+| social-media-marketing | /social-media-marketing/ | 200 | 197 | 80 | 80 | 0 | 0 | 30/0 | 0/1 | 0 | 0/3 |
 | social-media-marketing-agency-in-noida-2 | /social-media-marketing-agency-in-noida-2/ | 200 | 294 | 171 | 170 | 1 | 0 | 36/0 | 0/1 | 7 | 0/0 |
 | tag--social-media-marketing | /tag/social-media-marketing/ | 200 | 277 | 38 | 37 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
 | tag--social-media-marketing-agency-in-noida | /tag/social-media-marketing-agency-in-noida/ | 200 | 227 | 38 | 37 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | terms-of-service | /terms-of-service/ | 200 | 132 | 67 | 67 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
-| website-development | /website-development/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/2 |
+| website-development | /website-development/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/3 |
 | whisky-packging-design | /whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | work | /work/ | 200 | 109 | 24 | 24 | 0 | 0 | 29/0 | 0/6 | 0 | 0/0 |
 
@@ -188,6 +188,7 @@ None.
 ## (d) Media
 
 - **blum-ice-cream** extra (not in source): 2025-07-chandigarh-sweets (img)
+- **brand-identity** extra (not in source): 2024-03-slide-6 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-1 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-10 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-5 (img)
@@ -197,6 +198,7 @@ None.
 - **chandigarh-sweets-packging-design** extra (not in source): 2025-07-fineart (img)
 - **contact** extra (not in source): embed (iframe)
 - **fineart-packaging-design** extra (not in source): 2025-07-nasha-nawab-2 (img)
+- **google-meta-ads** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-2 (img)
 - **google-meta-ads** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)
 - **google-meta-ads** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-03.57.34 (img)
 - **google-meta-ads** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-22.02.54 (img)
@@ -207,6 +209,7 @@ None.
 - **home** extra (not in source): 2024-03-slide-5 (img)
 - **home** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)
 - **nasha-nawab-whisky-packging-design** extra (not in source): 2025-08-saldah-ad-1 (img)
+- **packaging-design** extra (not in source): 2025-08-saldah-ad-1 (img)
 - **packaging-design** extra (not in source): 2025-08-chandigarh-sweets-2 (img)
 - **packaging-design** extra (not in source): 2025-08-nasha-nawab (img)
 - **packaging-design** extra (not in source): 2025-08-fineart-2 (img)
@@ -214,11 +217,14 @@ None.
 - **packaging-design** extra (not in source): 2026-02-blum_ice_cream_blueberry_packaging_design-branding_project_in_delhincr_india (img)
 - **packaging-design** extra (not in source): 2025-08-elivatr_creative_agency_noida_delhi_ncr (img)
 - **saldah-whisky-packging-design** extra (not in source): 2025-08-elivatr_creative_marketing_agency_delhi_ncr (img)
+- **seo** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)
 - **seo** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)
 - **seo** extra (not in source): 2026-12-whatsapp-image-2026-12-12-at-1.15.40-pm (img)
 - **seo** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57 (img)
+- **social-media-marketing** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-2 (img)
 - **social-media-marketing** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)
 - **social-media-marketing** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)
+- **website-development** extra (not in source): 2024-03-slide-3 (img)
 - **website-development** extra (not in source): 2024-03-13-100 (img)
 - **website-development** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-03.57.35-1 (img)
 - **whisky-packging-design** extra (not in source): 2026-02-blum_ice_cream_blueberry_packaging_design-branding_project_in_delhincr_india (img)
@@ -851,6 +857,10 @@ None.
 - **tag--social-media-marketing-agency-in-noida** [title/-] "Whether you want to improve brand awareness, reach the right audience or generate more bus"
 - **tag--social-media-marketing-agency-in-noida** [title/-] "Explore Elivatr’s Social Media Marketing Services or write to us at work@elivatr.com to di"
 - **tag--social-media-marketing-agency-in-noida** [title/-] "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamc"
+
+## (d2) Owner corrections (verbatim copy changed by the owner)
+
+- "hello@livatr.com" → "hello@elivatr.com" (owner decision 2026-12-23: corrected typo hello@livatr.com → hello@elivatr.com)
 
 ## (d1) Media exceptions (documented decisions)
 

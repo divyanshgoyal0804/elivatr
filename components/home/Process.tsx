@@ -11,7 +11,7 @@ export function Process({ heading, steps }: { heading: string; steps: ProcessSte
   return (
     <section className="proc on-bone" aria-labelledby="proc-h">
       <div className="container-site">
-        <h2 id="proc-h" className="display proc__h fit-h">{heading}</h2>
+        <h2 id="proc-h" className="display proc__h fit-h" data-reveal="chars">{heading}</h2>
         <ol className="proc__list">
           {steps.map((s, i) => (
             <li key={s.number} className="proc-step" data-flip={i % 2 === 1}>

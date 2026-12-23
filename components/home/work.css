@@ -7,7 +7,7 @@
   display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.25rem, 2.6vw, 2.75rem) clamp(1rem, 2.5vw, 2.5rem);
   transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
 }
-.work-row__title { font-size: clamp(1.4rem, 0.7rem + 2.8vw, 4.25rem); line-height: 0.98; font-stretch: 112%; letter-spacing: -0.03em; max-width: 26ch; text-wrap: balance; position: relative; z-index: 2; }
+.work-row__title { font-size: clamp(1.3rem, 0.6rem + 2.3vw, 3.5rem); line-height: 0.98; font-stretch: 112%; letter-spacing: -0.03em; max-width: 52%; text-wrap: balance; position: relative; z-index: 4; }
 .work-row__arrow { flex: none; display: grid; place-items: center; width: clamp(3rem, 5vw, 4.75rem); height: clamp(3rem, 5vw, 4.75rem); border-radius: 50%; background: var(--lime); color: var(--ink-deep); transition: rotate 0.4s var(--ease-out); position: relative; z-index: 2; }
 .work-row__link:hover, .work-row__link:focus-visible { background: var(--lime); color: var(--ink-deep); }
 .work-row__link:hover .work-row__arrow, .work-row__link:focus-visible .work-row__arrow { background: var(--ink-deep); color: var(--lime); rotate: 45deg; }
@@ -26,7 +26,7 @@
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   html.js .work-row { display: block; }
   html.js .work-row__img {
-    position: absolute; left: 0; top: 0; z-index: 3; width: clamp(15rem, 26vw, 28rem); aspect-ratio: 3 / 2; min-height: 0; pointer-events: none;
+    position: absolute; left: 0; top: 0; z-index: 3; width: clamp(14rem, 22vw, 24rem); aspect-ratio: 3 / 2; min-height: 0; pointer-events: none;
     opacity: 0; scale: 0.85; transition: opacity 0.3s var(--ease-out), scale 0.45s var(--ease-out);
   }
   html.js .work-row[data-hover="true"] .work-row__img { opacity: 1; scale: 1; }

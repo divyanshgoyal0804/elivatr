@@ -18,8 +18,8 @@ export function SiteFooter({ home }: { home?: HomeClosing }) {
         {home ? (
           /* Home: the contact call to action and the closer are ONE composition: the lockup, then the closer's line as its lead. */
           <>
-            <h2 className="display site-footer__h site-footer__h--home fit-h">
-              <span className="site-footer__h1">{home.subheading}</span>
+            <h2 className="display site-footer__h site-footer__h--home fit-h" data-reveal="wipe">
+              <span className="site-footer__h1">{home.subheading}</span>{" "}
               <span className="site-footer__h2">{home.heading}</span>
             </h2>
             <div className="site-footer__lead">
@@ -28,7 +28,7 @@ export function SiteFooter({ home }: { home?: HomeClosing }) {
             </div>
           </>
         ) : (
-          <h2 className="display site-footer__h fit-h">{t(f.heading)}</h2>
+          <h2 className="display site-footer__h fit-h" data-reveal="wipe">{t(f.heading)}</h2>
         )}
 
         <div className="site-footer__row">
@@ -86,6 +86,9 @@ export function SiteFooter({ home }: { home?: HomeClosing }) {
         <div className="site-footer__base">
           <Image src={f.wordmark.path} alt="Elivatr" width={f.wordmark.width} height={f.wordmark.height} />
           <p>{t(f.legal)}</p>
+          <a className="site-footer__top" href="#main" aria-label="Back to top">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" aria-hidden="true"><path d="M12 20V4m0 0-6 6m6-6 6 6" stroke="currentColor" strokeWidth="2.5" /></svg>
+          </a>
         </div>
       </div>
     </footer>

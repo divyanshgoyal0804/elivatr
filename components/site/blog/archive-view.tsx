@@ -38,7 +38,7 @@ export async function ArchiveView({ filter, page, paged = false, search }: { fil
       <header className="po on-lime">
         <div className="container-site po__in">
           {/* The blog index shows the source heading; category / tag / author archives show their own term name (database data). */}
-          <h1 className="display po__h po__h--xl">{filter.kind === "all" ? labels.heading.text : term}</h1>
+          <h1 className="display po__h po__h--xl" data-reveal="lines">{filter.kind === "all" ? labels.heading.text : term}</h1>
         </div>
       </header>
       <div className="bl on-bone">

@@ -25,7 +25,7 @@ export function CareerPage() {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h po__h--xl">{h1.text}</h1>
+          <h1 className="display po__h po__h--xl" data-reveal="lines">{h1.text}</h1>
           <div className="pg-career__intro">
             <p className="po__lead">{p1.text}</p>
             <p>
@@ -46,7 +46,7 @@ export function CareerPage() {
         <Image src={banner.path!} alt={banner.text ?? ""} width={banner.width!} height={banner.height!} sizes="100vw" />
       </div>
 
-      <section className="ps on-bone pg-career" aria-labelledby="ck-h">
+      <section className="ps on-ink pg-career" aria-labelledby="ck-h">
         <div className="container-site pg-career__grid">
           <h2 id="ck-h" className="display pg-contact__fh">{formH.text}</h2>
           <CareerForm
@@ -58,7 +58,7 @@ export function CareerPage() {
 
       <section className="ps on-ink" aria-labelledby="bel-h">
         <div className="container-site">
-          <h2 id="bel-h" className="display ps__h">{beliefH.text}</h2>
+          <h2 id="bel-h" className="display ps__h" data-reveal="wipe">{beliefH.text}</h2>
           <ul className="pg-beliefs">
             {beliefs.map((b) => (
               <li key={b[0]!.src}>

@@ -30,7 +30,7 @@ export function WorkIndex() {
           return (
             <li key={t.href} className={`wk-w ${full ? "wk-w--full" : ""}`}>
               <TransitionLink href={t.href} className="wk-w__link" aria-label={name ?? undefined} scroll>
-                <span className="wk-w__crop" data-vt-source>
+                <span className="wk-w__crop" data-vt-source data-plate>
                   <Image src={t.path} alt={t.text} width={t.width} height={t.height} sizes={full ? "100vw" : "(min-width:768px) 50vw, 100vw"} priority={i < 2} />
                 </span>
                 <span className="wk-w__cap">

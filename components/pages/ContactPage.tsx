@@ -2,6 +2,7 @@ import Image from "next/image";
 import { itemsOf, loadPageByPath, manifestMediaSrc, sectionById, type PageItem } from "@/lib/content/pages";
 import { getFooter, mailHref, telHref } from "@/lib/content";
 import { newFormToken } from "@/lib/forms/server";
+import { corrected } from "@/lib/content/owner-corrections";
 import { ContactForm } from "./forms";
 import { MapFrame } from "./MapFrame";
 import "./pages.css";
@@ -28,7 +29,7 @@ export function ContactPage() {
     <main id="main" tabIndex={-1} className="pg pg-under">
       <header className="po on-lime">
         <div className="container-site po__in">
-          <h1 className="display po__h" style={{ textTransform: "uppercase" }}>{h1.text}</h1>
+          <h1 className="display po__h" data-reveal="lines" style={{ textTransform: "uppercase" }}>{h1.text}</h1>
           <p className="po__lead">{intro.text}</p>
         </div>
       </header>
@@ -36,10 +37,10 @@ export function ContactPage() {
         <Image src={banner.path!} alt={banner.text ?? ""} width={banner.width!} height={banner.height!} sizes="100vw" priority />
       </div>
       <div className="pg-split">
-        <aside className="pg-contact__aside on-ink">
+        <aside className="pg-contact__aside on-bone">
           <h2 className="display pg-contact__ah">{enquiryH.text}</h2>
           <ul className="pg-contact__list">
-            <li><a className="footer-link" href={mailHref(email.text)}>{email.text}</a></li>
+            <li><a className="footer-link" href={mailHref(corrected(email.text))}>{corrected(email.text)}</a></li>
             <li><a className="footer-link" href={telHref(phone.text)}>{phone.text}</a></li>
           </ul>
           <a className="cta-button cta-button--lime cta-button--lg pg-contact__call" href={call.href} target="_blank" rel="noopener noreferrer" style={{ textTransform: "uppercase" }}>
@@ -47,7 +48,7 @@ export function ContactPage() {
             {call.text}
           </a>
         </aside>
-        <section className="pg-contact__form on-bone" aria-labelledby="cf-h">
+        <section className="pg-contact__form on-ink" aria-labelledby="cf-h">
           <h2 id="cf-h" className="display pg-contact__fh">{formH.text}</h2>
           <ContactForm token={newFormToken("contact")} services={options} labels={{ name, company, phone: phoneL, email: emailL, services: servicesL, budget, link, message, submit }} />
         </section>

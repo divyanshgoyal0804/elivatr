@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
+import { corrected } from "../../lib/content/owner-corrections";
 
 type Json = { path?: string; sections?: unknown[]; orphan?: boolean };
 const SITE = "content/site";
@@ -25,7 +26,7 @@ function leaves(j: Json): Leaf[] {
     if (o && typeof o === "object") {
       const r = o as Record<string, unknown>;
       if (r.hiddenState === "css-hidden") return;
-      if (typeof r.text === "string" && r.text.trim()) out.push({ text: r.text, kind: typeof r.path === "string" ? "img" : "text" });
+      if (typeof r.text === "string" && r.text.trim()) out.push({ text: corrected(r.text), kind: typeof r.path === "string" ? "img" : "text" });
       for (const v of Object.values(r)) walk(v);
     }
   };
@@ -146,7 +147,7 @@ test("project pages: lime opener, each image once, next-project band shows the n
   }
   await page.goto(order[0]!);
   for (let i = 0; i < order.length; i++) {
-    await expect(page.locator(".pj-head")).toHaveCSS("background-color", "rgb(193, 249, 21)");
+    await expect(page.locator(".pj-info")).toHaveCSS("background-color", "rgb(193, 249, 21)");
     const next = page.getByRole("navigation", { name: "Next project" }).getByRole("link");
     const nextIdx = (i + 1) % order.length;
     await expect(next).toHaveAttribute("href", order[nextIdx]!);
@@ -198,7 +199,8 @@ test("new world: no inner page keeps the hairline-list layout", async ({ page })
 test("contact page: original actions with hrefs from visible text, no placeholders", async ({ page }) => {
   await page.goto("/contact/");
   const main = page.locator("main");
-  await expect(main.getByRole("link", { name: "hello@livatr.com" })).toHaveAttribute("href", "mailto:hello@livatr.com");
+  await expect(main.getByRole("link", { name: "hello@elivatr.com" })).toHaveAttribute("href", "mailto:hello@elivatr.com"); // owner decision 2026-12-23: corrected typo hello@livatr.com → hello@elivatr.com
+  await expect(main.getByText("hello@livatr.com")).toHaveCount(0);
   await expect(main.getByRole("link", { name: "+91 9310 766 684" })).toHaveAttribute("href", "tel:+919310766684");
   await expect(main.getByRole("link", { name: /Schedule A Call/i })).toHaveAttribute("href", "https://calendly.com/thegauravpy");
   const html = await page.content();
