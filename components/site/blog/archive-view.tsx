@@ -5,6 +5,14 @@ import { getArchive, getTermName, searchPosts, type ArchiveFilter } from "@/lib/
 import { BlogSidebar } from "./sidebar";
 import { PostCardView } from "./post-card";
 
+/**
+ * The longer WordPress archive excerpt is used only while the post's published excerpt is still the imported one;
+ * once an editor publishes a changed excerpt the CMS text wins.
+ */
+export function archiveExcerpt(entry: { text: string; importedExcerpt?: string } | undefined, current: string): string | undefined {
+  return entry && entry.importedExcerpt !== undefined && entry.importedExcerpt.trim() === current.trim() ? entry.text : undefined;
+}
+
 export function archiveBase(f: ArchiveFilter): string {
   return f.kind === "all" ? "/blog/" : `/${f.kind}/${f.slug}/`;
 }
@@ -26,11 +34,7 @@ export async function ArchiveView({ filter, page, paged = false, search }: { fil
 
   return (
     <main id="main" tabIndex={-1}>
-      {searching ? (
-        <div className="container-site pt-section-sm">
-          <h1 className="visually-hidden">{labels.sidebar.search.text}: {term2}</h1>
-        </div>
-      ) : filter.kind === "all" ? (
+      {filter.kind === "all" ? (
         <div className="container-site pt-section-sm">
           <h1 className="text-display pb-4">{labels.heading.text}</h1>
           <hr className="rule-bold" />
@@ -56,7 +60,7 @@ export async function ArchiveView({ filter, page, paged = false, search }: { fil
                   key={p.slug}
                   post={p}
                   readMore={labels.readMore.text}
-                  archive={filter.kind === "all" ? undefined : { by: labels.by, excerpt: labels.archiveExcerpts[p.slug]?.text }}
+                  archive={filter.kind === "all" ? undefined : { by: labels.by, excerpt: archiveExcerpt(labels.archiveExcerpts[p.slug], p.excerpt) }}
                 />
               ))}
             </div>

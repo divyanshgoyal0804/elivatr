@@ -94,7 +94,7 @@ export async function searchPosts(rawTerm: string, page: number, pageSize = PAGE
   if (!term) return { items: [] as PostCard[], total: 0, page, pageSize, pages: 1 };
   const like = `%${escapeLike(term)}%`;
   const db = getDb();
-  const match = sql`(${postRevisions.meta}->>'title' ilike ${like} or ${postRevisions.meta}->>'excerpt' ilike ${like} or jsonb_path_query_array(${postRevisions.doc}, 'strict $.**.text')::text ilike ${like})`;
+  const match = sql`(${postRevisions.meta}->>'title' ilike ${like} or ${postRevisions.meta}->>'excerpt' ilike ${like} or (select string_agg(t #>> '{}', ' ') from jsonb_path_query(${postRevisions.doc}, 'strict $.**.text') t) ilike ${like})`;
   const where = and(published(), match);
   const from = db.select({ slug: posts.slug, publishedAt: posts.publishedAt, meta: postRevisions.meta }).from(posts).innerJoin(postRevisions, eq(postRevisions.id, posts.publishedRevisionId));
   const rows = await from.where(where).orderBy(desc(posts.publishedAt), desc(posts.id)).limit(pageSize).offset((page - 1) * pageSize);

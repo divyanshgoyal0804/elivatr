@@ -46,7 +46,7 @@ export async function recordRevisionMedia(db: Db, revisionId: string, doc: Param
 }
 
 export class PostStateError extends Error {
-  constructor(public code: "not_found" | "trashed" | "no_title" | "not_trashed" | "media_not_ready", message: string) {
+  constructor(public code: "not_found" | "trashed" | "no_title" | "not_trashed" | "media_not_ready" | "conflict", message: string) {
     super(message);
   }
 }
@@ -77,13 +77,14 @@ export interface PublishResult { revisionId: string; slug: string; previousSlug:
  * Resolves the slug (a renamed published post leaves a permanent redirect behind), the publish date
  * (explicit/imported date kept, else now) and the default excerpt.
  */
-export async function publishPostDetailed(postId: string, opts: { createdBy?: string | null; publishedAt?: Date; modifiedAt?: Date } = {}): Promise<PublishResult> {
+export async function publishPostDetailed(postId: string, opts: { baseRevision?: number; createdBy?: string | null; publishedAt?: Date; modifiedAt?: Date } = {}): Promise<PublishResult> {
   const db = getDb();
   const before = await liveScope(db, postId);
   const out = await db.transaction(async (tx) => {
     const [p] = await tx.select().from(posts).where(eq(posts.id, postId)).for("update").limit(1);
     if (!p) throw new PostStateError("not_found", `post ${postId} not found`);
     if (p.status === "trashed") throw new PostStateError("trashed", "Restore this post from the trash before publishing.");
+    if (opts.baseRevision !== undefined && opts.baseRevision !== p.draftRevision) throw new PostStateError("conflict", "The draft changed since you last saved. Save again, then publish.");
     if (!p.title.trim() && !opts.createdBy?.startsWith("import")) throw new PostStateError("no_title", "Add a title before publishing.");
     const doc = parseDoc(p.draftDoc ?? { type: "doc", content: [] });
 

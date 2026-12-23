@@ -11,9 +11,10 @@ const sourceSerif = localFont({
   ],
   variable: "--font-source-serif",
   display: "swap",
+  preload: false,
 });
-const inter = localFont({ src: "../../app/fonts/inter-latin-wght-normal.woff2", variable: "--font-inter", weight: "100 900", display: "swap" });
-const jetbrains = localFont({ src: "../../app/fonts/jetbrains-mono-latin-wght-normal.woff2", variable: "--font-jetbrains-mono", weight: "100 800", display: "swap" });
-const bitter = localFont({ src: "../../app/fonts/bitter-latin-wght-normal.woff2", variable: "--font-bitter", weight: "100 900", display: "swap" });
+const inter = localFont({ src: "../../app/fonts/inter-latin-wght-normal.woff2", variable: "--font-inter", weight: "100 900", display: "swap", preload: false });
+const jetbrains = localFont({ src: "../../app/fonts/jetbrains-mono-latin-wght-normal.woff2", variable: "--font-jetbrains-mono", weight: "100 800", display: "swap", preload: false });
+const bitter = localFont({ src: "../../app/fonts/bitter-latin-wght-normal.woff2", variable: "--font-bitter", weight: "100 900", display: "swap", preload: false });
 
 export const editorFontVars = [sourceSerif, inter, jetbrains, bitter].map((f) => f.variable).join(" ");

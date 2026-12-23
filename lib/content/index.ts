@@ -47,7 +47,7 @@ export type Navigation = z.infer<typeof NavigationSchema>;
 export type Footer = z.infer<typeof FooterSchema>;
 export type TextNode = z.infer<typeof Text>;
 
-const BlogLabelsSchema = z.object({ readMore: Text, heading: Text, archiveMeta: Text, archiveExcerpts: z.record(z.string(), Text),
+const BlogLabelsSchema = z.object({ readMore: Text, heading: Text, archiveMeta: Text, archiveExcerpts: z.record(z.string(), Text.extend({ importedExcerpt: z.string().optional() })),
   sidebar: z.object({ categories: Text, recentPosts: Text, search: Text, tags: Text, searchPlaceholder: Text }),
 });
 export type BlogLabels = z.infer<typeof BlogLabelsSchema> & { by: string };

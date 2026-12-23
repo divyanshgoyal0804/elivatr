@@ -4,8 +4,9 @@ import { getPageSeo } from "@/lib/content";
 
 export const dynamic = "force-dynamic"; // DB-backed; data is cached via tagged unstable_cache
 
-export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: { params: Promise<{ page: string }>; searchParams: Promise<{ s?: string | string[] }> }): Promise<Metadata> {
   const { page } = await params;
+  if ((await searchParams).s !== undefined) return { title: getPageSeo("/blog/")?.title, robots: { index: false, follow: true }, alternates: { canonical: "/blog/" } };
   const seo = getPageSeo("/blog/");
   return { title: seo?.title, description: seo?.description ?? undefined, alternates: { canonical: `/blog/page/${page}/` } };
 }

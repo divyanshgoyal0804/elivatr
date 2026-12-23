@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { connection } from "next/server";
+import { formatPostDate } from "@/lib/format";
 import { getLatestPosts } from "@/lib/posts/public";
 
-const fmt = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 function truncateWords(text: string, n: number) {
   const w = text.trim().split(/\s+/);
@@ -40,7 +40,7 @@ export async function LatestPosts({
                 </span>
               ) : null}
               <span className="blog-card__meta">
-                <time dateTime={p.publishedAt}>{fmt.format(new Date(p.publishedAt))}</time>
+                <time dateTime={p.publishedAt}>{formatPostDate(p.publishedAt)}</time>
                 {p.category ? <span>{p.category.name}</span> : null}
               </span>
               <h3 className="text-heading">{p.title}</h3>

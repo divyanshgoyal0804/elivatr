@@ -39,6 +39,11 @@ export function parseEnv(source: Record<string, string | undefined>): Env {
   return envSchema.parse(cleaned);
 }
 
+/** Public origin for absolute metadata URLs (canonicals, og:image). Validated on its own so it does not need every runtime secret. */
+export function getSiteUrl(): URL {
+  return new URL(z.string().url().parse(process.env.SITE_URL));
+}
+
 let cached: Env | undefined;
 /** Lazily validated so `next build` does not need runtime secrets. */
 export function getEnv(): Env {

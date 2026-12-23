@@ -15,7 +15,9 @@ const PUBLIC_ROUTES = ["/", "/work/", "/about/", "/case-studies/", "/portfolio-i
 
 /** /work/ is a wall of project tiles: the live page has no visible copy (only a visually hidden heading), so text is not the readability measure there. */
 const IMAGE_ONLY = ["/work/"];
-const BENIGN = [/CSS preloaded but not used/i, /Failed to load resource.*(google|gstatic)/i, /google\.com\/maps/i];
+const BENIGN = [/CSS preloaded but not used/i, /Failed to load resource.*(google|gstatic)/i, /google\.com\/maps/i,
+  // A prefetch (?_rsc=) of a link to a post another parallel spec has just unpublished/deleted: a transient race on the shared DB, not a page defect.
+  /[?&]_rsc=/];
 
 async function go(page: Page, path: string) {
   await page.goto(path, { waitUntil: "domcontentloaded", timeout: 60_000 });
@@ -271,6 +273,7 @@ test.describe("console, images, layout shift", () => {
       bad.push(`${current}: console.${m.type()}: ${t.slice(0, 200)}`);
     });
     page.on("pageerror", (e) => bad.push(`${current}: pageerror: ${String(e).slice(0, 200)}`));
+    page.on("response", (r) => { if (r.status() >= 400 && !BENIGN.some((x) => x.test(r.url()))) bad.push(`${current}: HTTP ${r.status()} ${r.url()}`); });
     for (const width of [1366, 390]) {
       await page.setViewportSize({ width, height: 850 });
       for (const route of PUBLIC_ROUTES) {
@@ -279,6 +282,8 @@ test.describe("console, images, layout shift", () => {
         // Let hydration finish first: flipping `loading` on SSR'd <img>s while React is still hydrating is itself a hydration
         // mismatch (#418) on slower/loaded runs, which is a test artefact rather than a page defect.
         await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
+        // networkidle is not reached on archive pages under load (link prefetches), so also wait for React to have attached.
+        await page.waitForFunction(() => Object.keys(document).some((k) => k.startsWith("__reactContainer")) || Object.keys(document.body.firstElementChild ?? {}).some((k) => k.startsWith("__react")), undefined, { timeout: 20_000 }).catch(() => undefined);
         await page.waitForTimeout(400);
         // force lazy images, scroll through, then require every <img> decoded
         await page.evaluate(async () => {

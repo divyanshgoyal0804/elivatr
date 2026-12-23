@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { getSiteUrl } from "@/lib/env";
 import "./globals.css";
 
 // Self-hosted, SIL OFL 1.1 variable fonts (copied from @fontsource-variable packages; no CDN).
@@ -16,7 +17,10 @@ const hanken = localFont({
   display: "swap",
 });
 
-export const metadata: Metadata = { title: "Elivatr" };
+// metadataBase makes every relative canonical / og:image absolute against SITE_URL (otherwise Next falls back to localhost).
+export function generateMetadata(): Metadata {
+  return { title: "Elivatr", metadataBase: getSiteUrl() };
+}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

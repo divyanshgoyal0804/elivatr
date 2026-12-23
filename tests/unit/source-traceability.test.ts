@@ -26,7 +26,7 @@ function walkFiles(dir: string): string[] {
 const STRUCTURAL_KEYS = new Set([
   "src", "href", "hrefSrc", "path", "slug", "id", "kind", "route", "target", "platform", "type", "role",
   "surface", "textTransform", "localPath", "assetId", "sourceUrl", "tel", "mailto", "action", "method", "key",
-  "width", "height", "hiddenState", "rel", "group", "variant", "note", "origin", "dateISO", "source", "srcset", "canonical", "robots", "ogImage", "homeHref", "legacyPath", "file", "classification", "container",
+  "width", "height", "hiddenState", "rel", "group", "variant", "note", "origin", "dateISO", "source", "srcset", "canonical", "robots", "ogImage", "homeHref", "legacyPath", "file", "classification", "container", "importedExcerpt" /* comparison key only, never rendered */,
 ]);
 
 type Hit = { file: string; ptr: string; text: string; src: string };

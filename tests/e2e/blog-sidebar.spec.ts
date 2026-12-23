@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { connect, docOf, insertPost } from "./helpers";
 
 const ARTICLE = "/how-to-choose-the-right-social-media-marketing-agency-in-noida/";
 
@@ -56,4 +57,48 @@ test("phone: sidebar sits below the content", async ({ page }) => {
 test("article reading stays free of scroll effects", async ({ page }) => {
   await page.goto(ARTICLE);
   expect(await page.evaluate(() => document.querySelectorAll(".pin-spacer").length)).toBe(0);
+});
+
+test("search never matches unpublished text (draft-only post, unpublished edit of a published post)", async ({ request }) => {
+  const sql = connect();
+  const draftOnly = "zqxdraftonlyword";
+  const edited = "zqxunpublishededitword";
+  let original: unknown;
+  try {
+    await insertPost(sql, { slug: "e2e-search-draft", title: "E2E Search Draft", texts: [`Body with ${draftOnly}`], status: "draft" });
+    const [row] = await sql`select draft_doc from posts where slug = ${ARTICLE.replaceAll("/", "")}`;
+    original = row!.draft_doc;
+    await sql`update posts set draft_doc = ${JSON.stringify(docOf(`Unpublished edit ${edited}`))}::jsonb where slug = ${ARTICLE.replaceAll("/", "")}`;
+    for (const w of [draftOnly, edited]) {
+      const html = await (await request.get(`/blog/?s=${w}`)).text();
+      expect(html, w).not.toContain("<article");
+      expect(html, w).toContain("No results");
+    }
+  } finally {
+    if (original) await sql`update posts set draft_doc = ${JSON.stringify(original)}::jsonb where slug = ${ARTICLE.replaceAll("/", "")}`;
+    await sql`delete from posts where slug = 'e2e-search-draft'`;
+    await sql.end();
+  }
+});
+
+test("search results page keeps the source /blog/ heading", async ({ page }) => {
+  await page.goto("/blog/?s=zzqxjjvw-nothing-like-this");
+  await expect(page.getByRole("heading", { level: 1, name: "Discover The Industry Insights" })).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("No results");
+  await expect(page.getByRole("status").locator("svg")).toBeVisible();
+});
+
+test("canonicals and og:image are absolute against SITE_URL (never localhost:3000)", async ({ page, baseURL }) => {
+  await page.goto(ARTICLE);
+  await expect(page.locator('meta[property="og:image"]').first()).toHaveAttribute("content", new RegExp(`^${baseURL}/media/`));
+  await expect(page.locator("link[rel=canonical]")).toHaveAttribute("href", /^http/);
+  for (const url of ["/blog/", "/category/social-media-marketing/"]) {
+    await page.goto(url);
+    await expect(page.locator("link[rel=canonical]")).toHaveAttribute("href", `${baseURL}${url}`);
+  }
+});
+
+test("archives show the source excerpt only while the CMS excerpt is the imported one", async ({ request }) => {
+  const html = await (await request.get("/author/elivatr/")).text();
+  expect(html).toContain("platforms like Instagram, Facebook and LinkedIn");
 });
