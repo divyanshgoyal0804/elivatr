@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
@@ -14,12 +13,11 @@ interface Props {
   tagline: string | null;
   phone: { text: string; href: string } | null;
   email: { text: string; href: string } | null;
-  logo: { src: string; width: number; height: number };
 }
 
 const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export function MobileMenu({ items, services, cta, tagline, phone, email, logo }: Props) {
+export function MobileMenu({ items, services, cta, tagline, phone, email }: Props) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
@@ -112,9 +110,7 @@ export function MobileMenu({ items, services, cta, tagline, phone, email, logo }
       >
         <div className="px-gutter">
           <div className="mx-auto flex h-[var(--header-h)] max-w-[120rem] items-center justify-between">
-            <Link href="/" aria-label="Elivatr" className="inline-flex min-h-11 items-center">
-              <Image src={logo.src} alt="Elivatr" width={logo.width} height={logo.height} className="h-auto w-[7.5rem]" />
-            </Link>
+            <span aria-hidden="true" />
             <button ref={closeRef} type="button" className="menu-button" aria-label="Close menu" onClick={() => close()}>
               <svg width="18" height="18" viewBox="0 0 22 22" fill="none" aria-hidden="true">
                 <path d="m2 2 18 18M20 2 2 20" stroke="currentColor" strokeWidth="2.75" />

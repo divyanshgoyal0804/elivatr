@@ -53,7 +53,6 @@ export function SiteHeader() {
           tagline={tagline}
           phone={contact ? { text: contact.phone, href: telHref(contact.phone) } : null}
           email={contact ? { text: contact.email, href: mailHref(contact.email) } : null}
-          logo={{ src: nav.logo.path, width: nav.logo.width, height: nav.logo.height }}
         />
       </div>
     </header>

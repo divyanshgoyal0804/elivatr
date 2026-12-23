@@ -17,6 +17,12 @@ export interface TestimonialItem {
  * tall as the longest quote and nothing moves when they change. Buttons, arrow keys and the position marks all work from
  * the keyboard. Without JS every quote is listed in reading order.
  */
+/** Letters of the name (first + last word), for people without a photo. Never an image: no photo may repeat on a page. */
+const monogram = (name: string) => {
+  const w = name.replace(/[^\p{L}\s.]/gu, "").split(/[\s.]+/).filter(Boolean);
+  return ((w[0]?.[0] ?? "") + (w.length > 1 ? (w[w.length - 1]?.[0] ?? "") : "")).toUpperCase();
+};
+
 export function Testimonials({ heading, items }: { heading: string; items: TestimonialItem[] }) {
   const [active, setActive] = useState(0);
   const [announce, setAnnounce] = useState("");
@@ -45,9 +51,16 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
           }}
         >
           <div className="tm__stage">
-            {items.map((it, i) => (
+            {items.map((it, i) => {
+              // a generic placeholder avatar (or any photo already shown) becomes a monogram
+              const photo = !/Default-profile/.test(it.image.path) && items.findIndex((x) => x.image.path === it.image.path) === i;
+              return (
               <figure key={it.name + i} className="tm-slide" data-active={i === active} aria-hidden={i === active ? undefined : true}>
-                <Image className="tm-slide__photo" src={it.image.path} alt="" width={it.image.width} height={it.image.height} sizes="10rem" />
+                {photo ? (
+                  <Image className="tm-slide__photo" src={it.image.path} alt="" width={it.image.width} height={it.image.height} sizes="10rem" />
+                ) : (
+                  <span className="tm-slide__photo tm-slide__mono" aria-hidden="true">{monogram(it.name)}</span>
+                )}
                 <blockquote className="tm-slide__q">
                   <p>{it.quote}</p>
                 </blockquote>
@@ -58,7 +71,8 @@ export function Testimonials({ heading, items }: { heading: string; items: Testi
                   <span className="tm-slide__title">{it.title}</span>
                 </figcaption>
               </figure>
-            ))}
+              );
+            })}
           </div>
           <div className="visually-hidden" role="status" aria-live="polite" aria-atomic="true">{announce}</div>
           <div className="tm__ctrl">

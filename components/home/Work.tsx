@@ -17,6 +17,7 @@ export interface WorkTile {
   alt: string;
   href: string;
   title: string | null;
+  keepAlt?: boolean;
 }
 
 /** Asymmetric placement on the 12-col grid (md+): column, frame shape, vertical offset. */
@@ -118,7 +119,7 @@ export function Work({ heading, tiles }: { heading: string; tiles: WorkTile[] })
                     <span className="work-t__zoom">
                       <Image
                         src={t.path}
-                        alt={t.title ? "" : t.alt}
+                        alt={t.title && !t.keepAlt ? "" : t.alt}
                         width={t.width}
                         height={t.height}
                         sizes="(min-width: 768px) 75vw, 100vw"

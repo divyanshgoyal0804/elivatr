@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { altOf, loadPageByPath, manifestSelector, type PageItem } from "@/lib/content/pages";
-import { Slider } from "./Slider";
+import Image from "next/image";
+import { SERVICE_ART } from "@/lib/content/service-art";
 import "./pages.css";
 
 const txt = (i?: PageItem) => i?.text ?? "";
@@ -58,6 +59,8 @@ export function ServicePage({ path }: { path: string }) {
     groups.set(key, g);
   }
   const sliders = [...groups.values()].filter((g) => g[0]!.surface !== "mobile");
+  const art = SERVICE_ART[path] ?? [];
+  const altByPath = new Map(images.filter((m) => m.path && m.text).map((m) => [m.path!, altOf(m)]));
   const ids = topics.map((t, n) => (toc[n]?.href ?? `#${n}`).slice(1));
   const faqPairs: { q: PageItem; a?: PageItem }[] = [];
   for (const it of faq) {
@@ -85,7 +88,6 @@ export function ServicePage({ path }: { path: string }) {
       </nav>
 
       {topics.map((t, n) => {
-        const set = sliders[n] ?? null;
         return (
           <section key={t.h.src} id={ids[n]} className="pg-topic container-site" aria-labelledby={`${ids[n]}-h`}>
             <hr className="rule-bold" />
@@ -105,7 +107,15 @@ export function ServicePage({ path }: { path: string }) {
                 {t.outro ? <p>{txt(t.outro)}</p> : null}
               </div>
             </div>
-            {set ? <Slider images={set.map((m) => ({ src: m.path!, alt: altOf(m), width: m.width!, height: m.height! }))} /> : null}
+            {art[n]?.length ? (
+              <div className="pg-art" data-count={art[n]!.length}>
+                {art[n]!.map((m) => (
+                  <figure key={m.path} className="pg-art__fig">
+                    <Image src={m.path} alt={altByPath.get(m.path) ?? ""} width={m.width} height={m.height} sizes="(min-width:1920px) 1840px, 100vw" />
+                  </figure>
+                ))}
+              </div>
+            ) : null}
           </section>
         );
       })}

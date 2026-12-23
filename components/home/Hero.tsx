@@ -179,7 +179,7 @@ export function Hero({
                       <>
                         {" "}
                         <span className="hero__window" aria-hidden="true">
-                          <Image src={first.path} alt="" width={first.width} height={first.height} sizes="(min-width: 768px) 30vw, 60vw" loading="lazy" />
+                          <svg viewBox="0 0 24 24" fill="none"><path d="M12 4v16m0 0-6-6m6 6 6-6" stroke="currentColor" strokeWidth="2.5" /></svg>
                         </span>
                       </>
                     ) : null}

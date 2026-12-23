@@ -37,6 +37,11 @@ export default function Home() {
       return true;
     })
     .map((s) => ({ path: s.path, width: s.width, height: s.height, alt: s.text, href: s.href }));
+  // Owner rule: no image renders twice on a page. An artwork shown in Work is not repeated in the hero stage;
+  // its (identical) source alt text moves to the Work tile so no source text is lost.
+  const tilePaths = new Set(home.work.tiles.map((t) => t.path));
+  const heroSlides = slides.filter((s) => !tilePaths.has(s.path));
+  const absorbed = new Map(slides.filter((s) => tilePaths.has(s.path)).map((s) => [s.path, s.alt]));
 
   return (
     <main id="main" tabIndex={-1} className="home-main">
@@ -45,7 +50,7 @@ export default function Home() {
         subheading={home.hero.subheading.text}
         ctaLabel={home.contactCta.button.label.text}
         ctaHref={home.contactCta.button.href}
-        slides={slides}
+        slides={heroSlides}
       />
       <Core
         label={home.core.label.text}
@@ -62,7 +67,8 @@ export default function Home() {
           path: t.path,
           width: t.width,
           height: t.height,
-          alt: t.text,
+          alt: absorbed.get(t.path) ?? t.text,
+          keepAlt: absorbed.has(t.path),
           href: t.href,
           title: getProjectTitleByPath(t.href),
         }))}

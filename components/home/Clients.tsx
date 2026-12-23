@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import gsap from "gsap";
 import "./clients.css";
 
 export interface ClientLogo {
@@ -12,12 +13,15 @@ export interface ClientLogo {
 }
 
 /**
- * Clients: a lime band with the 19 logos on white tiles. With JS and motion allowed it runs as a marquee (second copy
- * is aria-hidden), pausable by button, hover or focus. Otherwise it is a static wrapped wall: nothing moves, nothing is hidden.
+ * Clients: a lime band with the 19 logos on white tiles. With JS and motion allowed the tiles drift left and wrap
+ * around (each tile is repositioned as it leaves, so every logo exists exactly once: no cloned track), pausable by
+ * button, hover or focus. Otherwise it is a static wrapped wall: nothing moves, nothing is hidden.
  */
 export function Clients({ heading, logos }: { heading: string; logos: ClientLogo[] }) {
-  const [running, setRunning] = useState(false); // marquee armed (JS + motion allowed)
+  const [running, setRunning] = useState(false);
   const [paused, setPaused] = useState(false);
+  const rail = useRef<HTMLUListElement>(null);
+  const hold = useRef(false);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: no-preference)");
@@ -27,14 +31,54 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
     return () => mq.removeEventListener("change", sync);
   }, []);
 
-  const tile = (l: ClientLogo, i: number, hidden = false) => (
-    <li key={(hidden ? "c" : "") + l.path + i} className="clients__tile">
-      <Image src={l.path} alt={hidden ? "" : l.alt} width={l.width} height={l.height} sizes="14rem" />
-    </li>
-  );
+  useEffect(() => {
+    const el = rail.current;
+    if (!running || !el) return;
+    const tiles = Array.from(el.children) as HTMLElement[];
+    let lefts: number[] = [];
+    let total = 1;
+    let tileW = 1;
+    const measure = () => {
+      gsap.set(tiles, { x: 0 });
+      lefts = tiles.map((t) => t.offsetLeft);
+      tileW = tiles[0]?.offsetWidth ?? 1;
+      const last = tiles[tiles.length - 1]!;
+      total = last.offsetLeft + last.offsetWidth + 12 - (tiles[0]?.offsetLeft ?? 0);
+    };
+    measure();
+    let shift = 0;
+    const SPEED = 40; // px per second
+    const tick = (_t: number, dt: number) => {
+      if (!hold.current) shift = (shift + (SPEED * dt) / 1000) % total;
+      tiles.forEach((t, i) => {
+        // visible position = original left - shift, wrapped into [-tileW, total - tileW)
+        const pos = gsap.utils.wrap(-tileW, total - tileW, lefts[i]! - shift);
+        t.style.transform = `translate3d(${pos - lefts[i]!}px,0,0)`;
+      });
+    };
+    gsap.ticker.add(tick);
+    const onResize = () => { measure(); };
+    window.addEventListener("resize", onResize);
+    el.dataset.run = "on";
+    return () => {
+      gsap.ticker.remove(tick);
+      window.removeEventListener("resize", onResize);
+      tiles.forEach((t) => (t.style.transform = ""));
+      delete el.dataset.run;
+    };
+  }, [running]);
+
+  useEffect(() => { hold.current = paused; }, [paused]);
 
   return (
-    <section className="clients on-lime" aria-labelledby="clients-h">
+    <section
+      className="clients on-lime"
+      aria-labelledby="clients-h"
+      onMouseEnter={() => (hold.current = true)}
+      onMouseLeave={() => (hold.current = paused)}
+      onFocus={() => (hold.current = true)}
+      onBlur={() => (hold.current = paused)}
+    >
       <div className="container-site clients__head">
         <h2 id="clients-h" className="display clients__h fit-h">{heading}</h2>
         {running ? (
@@ -48,8 +92,13 @@ export function Clients({ heading, logos }: { heading: string; logos: ClientLogo
         ) : null}
       </div>
       <div className="clients__rail" data-run={running ? (paused ? "paused" : "on") : "off"}>
-        <ul className="clients__list">{logos.map((l, i) => tile(l, i))}</ul>
-        {running ? <ul className="clients__list" aria-hidden="true">{logos.map((l, i) => tile(l, i, true))}</ul> : null}
+        <ul ref={rail} className="clients__list">
+          {logos.map((l, i) => (
+            <li key={l.path + i} className="clients__tile">
+              <Image src={l.path} alt={l.alt} width={l.width} height={l.height} sizes="14rem" />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

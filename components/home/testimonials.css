@@ -34,3 +34,6 @@ html.js .tm__ctrl { display: flex; }
 @media (prefers-reduced-motion: reduce) {
   html.js .tm__stage .tm-slide, html.js .tm__stage .tm-slide[data-active="true"], .tm__marks span { transition: none; }
 }
+
+/* Monogram stand-in for a missing photo: the person's letters in the display face, lime block */
+.tm-slide__mono { display: grid; place-items: center; background: var(--lime); color: var(--ink-deep); font-family: var(--font-display); font-weight: 900; font-stretch: 118%; font-size: clamp(2rem, 1.2rem + 3vw, 4rem); letter-spacing: -0.04em; }

@@ -217,6 +217,7 @@ const EXCL = {
 };
 /** Source images deliberately not reproduced (each is a design/owner decision recorded in REPORT / task reports). */
 const MEDIA_DOCUMENTED: Record<string, string> = {
+  "2025-08-default-profile": "owner rule 2026-12-23: no repeated images. The generic placeholder avatar (used 4x on one page) is replaced by an aria-hidden monogram of the person's name",
   "2025-06-robin-spielmann-591331-unsplash": "decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")",
   "2025-07-edgar-chaparro-1056818-unsplash": "decorative stock Unsplash section background on /case-studies/ (same ruling; no copy depends on it)",
 };

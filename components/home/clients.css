@@ -15,13 +15,9 @@
 .clients__tile { display: grid; place-items: center; flex: 1 1 11rem; max-width: 16rem; height: 7rem; padding: 1.25rem 1.5rem; background: #fff; }
 .clients__tile img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 
-/* running: one rail, two copies, translate by half. Layout is set from first paint under html.js so arming it never shifts the page. */
+/* running: one row of tiles, wrapped by script. The layout is set from first paint under html.js so arming it never shifts the page. */
 @media (prefers-reduced-motion: no-preference) {
-  html.js .clients__rail { padding-inline: 0; display: flex; width: max-content; animation: clients-run 70s linear infinite; }
-  html.js .clients__rail[data-run="paused"] { animation-play-state: paused; }
-  html.js .clients:hover .clients__rail, html.js .clients:focus-within .clients__rail { animation-play-state: paused; }
-  html.js .clients__list { flex-wrap: nowrap; flex: none; padding-right: 0.75rem; }
-  html.js .clients__tile { flex: none; width: 15rem; max-width: none; }
-  @keyframes clients-run { to { transform: translateX(-50%); } }
+  html.js .clients__rail { padding-inline: 0; overflow: hidden; }
+  html.js .clients__list { flex-wrap: nowrap; width: max-content; gap: 0.75rem; }
+  html.js .clients__tile { flex: none; width: 15rem; max-width: none; will-change: transform; }
 }
-@media (prefers-reduced-motion: reduce) { .clients__rail { animation: none !important; transform: none !important; } }
