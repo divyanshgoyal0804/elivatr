@@ -6,6 +6,12 @@ const home = JSON.parse(readFileSync("content/site/home.json", "utf8")) as {
 };
 const PANELS = home.servicesSequence;
 
+/**
+ * Services is a scroll stack: a heading panel plus one full-viewport panel per service (lime and ink), each sliding
+ * over the previous one with CSS `position: sticky`. GSAP adds depth (the covered panel recedes) and sets
+ * `data-enhanced="stack"` while the stack is live. Reduced motion, short windows and no JS fall back to a plain
+ * vertical list of the same panels, in reading order.
+ */
 async function ready(page: Page) {
   await page.goto("/");
   await page.evaluate(() => document.fonts.ready);
@@ -15,13 +21,13 @@ const scrollTo = async (page: Page, y: number) => {
   await page.evaluate((v) => window.scrollTo(0, v), y);
   await page.waitForTimeout(250);
 };
-const pinRange = (page: Page) =>
+/** Page-absolute top of the stack and the height of one panel. */
+const stackBox = (page: Page) =>
   page.evaluate(() => {
-    const sp = document.querySelector(".pin-spacer") as HTMLElement;
-    const top = sp.getBoundingClientRect().top + window.scrollY;
-    const hh = (document.querySelector(".site-header") as HTMLElement).offsetHeight;
-    return { start: top - hh, len: sp.offsetHeight - (document.querySelector(".svc__stage") as HTMLElement).offsetHeight };
+    const root = document.querySelector(".svc__root") as HTMLElement;
+    return { top: root.getBoundingClientRect().top + window.scrollY, panel: (document.querySelector(".svc-head") as HTMLElement).offsetHeight, vh: window.innerHeight };
   });
+const position = (page: Page, sel: string) => page.locator(sel).first().evaluate((e) => getComputedStyle(e).position);
 
 async function expectContentMatchesData(page: Page) {
   const cards = page.locator(".svc-panel");
@@ -37,161 +43,135 @@ async function expectContentMatchesData(page: Page) {
 
 test.describe("reduced motion", () => {
   test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
-  test("all panels visible in order, no pin", async ({ page }) => {
+  test("all panels visible in reading order, nothing sticks or overlaps", async ({ page }) => {
     await ready(page);
     await expectContentMatchesData(page);
-    await expect(page.locator(".pin-spacer")).toHaveCount(0);
-    for (let i = 0; i < PANELS.length; i++) await expect(page.locator(".svc-panel").nth(i)).toBeVisible();
+    await expect(page.locator(".svc__root")).not.toHaveAttribute("data-enhanced", /.*/);
+    expect(await position(page, ".svc-panel")).not.toBe("sticky");
+    expect(await position(page, ".svc-head")).not.toBe("sticky");
     await expect(page.getByRole("heading", { level: 2, name: "Services" })).toBeVisible();
-    const h = await page.evaluate(() => document.querySelector("#services")!.getBoundingClientRect().height);
-    expect(h).toBeLessThan(3500); // no long blank scroll
+    const tops = await page.locator(".svc-head, .svc-panel").evaluateAll((els) => els.map((e) => ({ t: e.getBoundingClientRect().top, b: e.getBoundingClientRect().bottom })));
+    for (let i = 1; i < tops.length; i++) expect(tops[i]!.t).toBeGreaterThanOrEqual(tops[i - 1]!.b - 1); // stacked, none over another
+    for (let i = 0; i < PANELS.length; i++) await expect(page.locator(".svc-panel").nth(i)).toBeVisible();
   });
 });
 
 test.describe("desktop 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } });
 
-  test("pinned sequence, reversible, content matches data", async ({ page }) => {
+  test("pinned stack: each panel takes the viewport in turn and covers the one before, reversible", async ({ page }) => {
     await ready(page);
     await expectContentMatchesData(page);
-    await expect(page.locator("#services")).toHaveAttribute("data-enhanced", "desktop").catch(async () => {
-      await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "desktop");
+    await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "stack");
+    expect(await position(page, ".svc-panel")).toBe("sticky");
+    const { top, panel, vh } = await stackBox(page);
+    expect(panel).toBe(vh); // each panel is exactly one viewport tall
+    const covering = () => page.evaluate(() => {
+      // which panel is on top at the centre of the viewport
+      const el = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2);
+      const p = el?.closest(".svc-head, .svc-panel");
+      return p ? [...document.querySelectorAll(".svc-head, .svc-panel")].indexOf(p) : -1;
     });
-    await expect(page.locator(".pin-spacer")).toHaveCount(1);
-    const { start, len } = await pinRange(page);
-    expect(len).toBeGreaterThan(2500);
-    const tr = () => page.locator(".svc__track").evaluate((e) => getComputedStyle(e).transform);
-    await scrollTo(page, start);
-    const initial = await tr();
-    await scrollTo(page, start + len * 0.5);
-    const visible = await page.locator(".svc-panel").evaluateAll((els) =>
-      els.filter((e) => {
-        const r = e.getBoundingClientRect();
-        return r.right > 40 && r.left < window.innerWidth - 40;
-      }).length,
-    );
-    expect(visible).toBeGreaterThanOrEqual(2);
-    expect(await tr()).not.toBe(initial);
-    await scrollTo(page, start + len);
-    await scrollTo(page, start + len + 600);
-    await scrollTo(page, 0);
-    await page.waitForTimeout(600);
-    expect(await tr()).toBe(initial);
-    const cardScales = await page.locator(".svc-panel__card").evaluateAll((els) => els.map((e) => getComputedStyle(e).transform));
-    expect(cardScales.every((s) => s === "none" || s === "matrix(1, 0, 0, 1, 0, 0)")).toBe(true);
-    // the pin releases as the last panel clears: only its trailing edge (≤ 20% of the viewport) is still on screen…
-    await scrollTo(page, start + len);
-    const last = await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().right);
-    expect(last).toBeGreaterThan(40);
-    expect(last).toBeLessThanOrEqual(1440 * 0.2 + 2);
-    // …and it is gone once the stage has scrolled a further viewport
-    await scrollTo(page, start + len + 900);
-    expect(await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().bottom)).toBeLessThan(0);
-  });
-
-  test("no pinned frame is ever empty: letters or a panel are on stage at every progress, forwards and in reverse", async ({ page }) => {
-    await ready(page);
-    const { start, len } = await pinRange(page);
-    const probe = () =>
-      page.evaluate(() => {
-        const stage = document.querySelector(".svc__stage")!.getBoundingClientRect();
-        const vw = window.innerWidth;
-        const panel = [...document.querySelectorAll(".svc-panel__card")].some((e) => {
-          const r = e.getBoundingClientRect();
-          return r.right > 24 && r.left < vw - 24 && r.bottom > stage.top && r.top < stage.bottom;
-        });
-        const letters = [...document.querySelectorAll(".svc__layer--outline .svc__char")].some((e) => {
-          const r = e.getBoundingClientRect();
-          return r.bottom > stage.top + 8 && r.top < stage.bottom && r.right > 0 && r.left < vw;
-        });
-        return { panel, letters };
-      });
-    const ps = Array.from({ length: 41 }, (_, i) => i / 40);
-    for (const p of [...ps, ...[...ps].reverse()]) {
-      await scrollTo(page, start + p * len);
-      await page.waitForTimeout(60);
-      const v = await probe();
-      expect(v.panel || v.letters, `progress ${p}`).toBe(true);
+    const forward: number[] = [];
+    for (let i = 0; i <= PANELS.length; i++) {
+      await scrollTo(page, top + i * panel);
+      forward.push(await covering());
     }
-  });
-
-  test("apparent size follows scroll velocity and settles to 1 at rest", async ({ page }) => {
-    await ready(page);
-    const sc = () => page.locator(".svc-panel__card").first().evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
-    let min = 1;
-    for (let i = 0; i < 40; i++) {
-      // 120 px per step: even at a loaded machine's ~100 ms/step the velocity (>1000 px/s) stays well past the 0.97 threshold
-      await page.evaluate((y) => window.scrollTo(0, y), i * 120);
-      await page.waitForTimeout(16);
-      min = Math.min(min, await sc());
+    expect(forward).toEqual([0, 1, 2, 3, 4, 5]); // every panel becomes the visible one, in order
+    // mid-slide: the next panel is partly over the current one
+    await scrollTo(page, top + 1.5 * panel);
+    const rects = await page.locator(".svc-panel").nth(0).evaluate((e) => e.getBoundingClientRect().top);
+    expect(rects).toBeLessThanOrEqual(1); // panel 01 has stuck at the top…
+    const next = await page.locator(".svc-panel").nth(1).evaluate((e) => e.getBoundingClientRect().top);
+    expect(next).toBeGreaterThan(100); // …while 02 is still sliding up over it
+    expect(next).toBeLessThan(vh - 100);
+    // reverse
+    const back: number[] = [];
+    for (let i = PANELS.length; i >= 0; i--) {
+      await scrollTo(page, top + i * panel);
+      back.push(await covering());
     }
-    expect(min).toBeLessThan(0.97);
-    expect(min).toBeGreaterThanOrEqual(0.9);
-    await page.waitForTimeout(1000);
-    expect(await sc()).toBeCloseTo(1, 2);
+    expect(back).toEqual([5, 4, 3, 2, 1, 0]);
+    // after the last panel the stack scrolls away normally
+    await scrollTo(page, top + (PANELS.length + 1) * panel + 400);
+    expect(await page.locator(".svc-panel").last().evaluate((e) => e.getBoundingClientRect().bottom)).toBeLessThan(vh);
   });
 
-  test("route away and back keeps exactly one pin spacer", async ({ page }) => {
+  test("the covered panel recedes while the next one rises (depth is scroll-driven, not timed)", async ({ page }) => {
     await ready(page);
-    await expect(page.locator(".pin-spacer")).toHaveCount(1);
+    const { top, panel } = await stackBox(page);
+    const scale = () => page.locator(".svc-panel").first().locator(".svc__in").evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
+    await scrollTo(page, top + 1.0 * panel);
+    const rest = await scale();
+    await scrollTo(page, top + 1.9 * panel);
+    expect(await scale()).toBeLessThan(rest - 0.03);
+    await scrollTo(page, top + 1.0 * panel);
+    await page.waitForTimeout(300);
+    expect(await scale()).toBeCloseTo(rest, 2);
+  });
+
+  test("route away and back leaves the stack working", async ({ page }) => {
+    await ready(page);
+    await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "stack");
     await page.getByRole("link", { name: "About", exact: true }).first().click();
     await page.waitForURL("**/about/");
-    await expect(page.locator(".pin-spacer")).toHaveCount(0);
     await page.goBack();
     await page.waitForURL(/\/$/);
-    await page.waitForTimeout(600);
-    await expect(page.locator(".pin-spacer")).toHaveCount(1);
-    await page.getByRole("link", { name: "About", exact: true }).first().click();
-    await page.waitForURL("**/about/");
-    await page.getByRole("link", { name: "Elivatr" }).first().click();
-    await page.waitForTimeout(600);
-    await expect(page.locator(".pin-spacer")).toHaveCount(1);
+    await page.waitForTimeout(700);
+    await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "stack");
+    expect(await position(page, ".svc-panel")).toBe("sticky");
   });
 
-  test("tabbing through panel links never lands offscreen", async ({ page }) => {
+  test("keyboard: tabbing forwards and Shift+Tab backwards through the panel links keeps focus visible, never under a later panel", async ({ page }) => {
     await ready(page);
     const links = page.locator(".svc-panel__link");
-    await links.first().focus();
-    for (let i = 0; i < PANELS.length; i++) {
-      await page.waitForTimeout(350);
-      const box = await page.evaluate(() => {
+    const visibleFocus = async (label: string) => {
+      await page.waitForTimeout(250);
+      const ok = await page.evaluate(() => {
         const a = document.activeElement as HTMLElement;
-        const li = a.closest(".svc-panel")!.getBoundingClientRect();
-        return { cls: a.className, l: li.left, r: li.right, t: li.top, b: li.bottom, w: innerWidth, h: innerHeight };
+        const r = a.getBoundingClientRect();
+        const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+        return { cls: a.className, on: !!hit && a.contains(hit), inside: r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth };
       });
-      expect(box.cls).toContain("svc-panel__link");
-      expect(box.l).toBeGreaterThanOrEqual(-1);
-      expect(box.r).toBeLessThanOrEqual(box.w + 1);
-      expect(box.t).toBeGreaterThanOrEqual(0);
-      expect(box.b).toBeLessThanOrEqual(box.h + 1);
-      if (i < PANELS.length - 1) await page.keyboard.press("Tab");
+      expect(ok.cls, label).toContain("svc-panel__link");
+      expect(ok.on, `${label}: not covered`).toBe(true);
+      expect(ok.inside, `${label}: inside the viewport`).toBe(true);
+    };
+    await links.first().focus();
+    await visibleFocus("link 1");
+    for (let i = 1; i < PANELS.length; i++) {
+      await page.keyboard.press("Tab");
+      await visibleFocus(`forward ${i + 1}`);
+    }
+    for (let i = PANELS.length - 2; i >= 0; i--) {
+      await page.keyboard.press("Shift+Tab");
+      await visibleFocus(`back ${i + 1}`);
     }
   });
 });
 
 test.describe("short viewport", () => {
   test.use({ viewport: { width: 1366, height: 600 } });
-  test("falls back to the plain list", async ({ page }) => {
+  test("falls back to the plain list: nothing sticks, no stack", async ({ page }) => {
     await ready(page);
     await expectContentMatchesData(page);
-    await expect(page.locator(".pin-spacer")).toHaveCount(0);
-    await expect(page.locator(".svc__track")).toHaveCSS("position", "static");
+    await expect(page.locator(".svc__root")).not.toHaveAttribute("data-enhanced", /.*/);
+    expect(await position(page, ".svc-panel")).not.toBe("sticky");
   });
 });
 
 test.describe("phone 390x844", () => {
   test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
-  test("phone variant without horizontal overflow", async ({ page }) => {
+  test("the stack works on a phone without horizontal overflow or cropped copy", async ({ page }) => {
     await ready(page);
     await expectContentMatchesData(page);
-    await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "phone");
-    await expect(page.locator(".pin-spacer")).toHaveCount(0);
-    for (const y of [0, 600, 1500, 2600]) {
+    await expect(page.locator(".svc__root")).toHaveAttribute("data-enhanced", "stack");
+    const { top, panel } = await stackBox(page);
+    for (const y of [0, 1.5, 3, 4.5, 6].map((k) => top + k * panel)) {
       await scrollTo(page, y);
       const o = await page.evaluate(() => ({ s: document.documentElement.scrollWidth, c: document.documentElement.clientWidth }));
       expect(o.s).toBe(o.c);
     }
-    // copy never cropped: every panel sits inside the viewport width
     const bad = await page.locator(".svc-panel").evaluateAll((els) =>
       els.filter((e) => {
         const r = e.getBoundingClientRect();
@@ -199,12 +179,23 @@ test.describe("phone 390x844", () => {
       }).length,
     );
     expect(bad).toBe(0);
+    // every title and text sits inside its own panel (copy is never cropped by the stack)
+    const cropped = await page.locator(".svc-panel").evaluateAll((els) =>
+      els.filter((p) => {
+        const pr = p.getBoundingClientRect();
+        return [...p.querySelectorAll(".svc-panel__title, .svc-panel__text, .svc-panel__num")].some((c) => {
+          const r = c.getBoundingClientRect();
+          return r.bottom > pr.bottom + 1 || r.top < pr.top - 1 || r.right > innerWidth + 1;
+        });
+      }).length,
+    );
+    expect(cropped).toBe(0);
   });
 });
 
 test.describe("no javascript", () => {
   test.use({ viewport: { width: 1440, height: 900 }, javaScriptEnabled: false });
-  test("all content readable", async ({ page }) => {
+  test("all content readable in reading order", async ({ page }) => {
     await page.goto("/", { waitUntil: "domcontentloaded" }); // no-JS eagerly loads every image; don't gate on the load event
     await expectContentMatchesData(page);
     for (let i = 0; i < PANELS.length; i++) {
@@ -214,5 +205,7 @@ test.describe("no javascript", () => {
       expect(r!.x + r!.width).toBeLessThanOrEqual(1440);
     }
     await expect(page.getByRole("heading", { level: 2, name: "Services" })).toBeVisible();
+    // the stack itself is CSS: even here each panel scrolls to the top and covers the previous one
+    expect(await position(page, ".svc-panel")).toBe("sticky");
   });
 });

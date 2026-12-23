@@ -103,7 +103,7 @@ test.describe("responsive widths", () => {
     }
     await go(page, "/");
     expect(await page.locator(".svc__root[data-enhanced]").count()).toBe(0);
-    expect(await page.locator(".pin-spacer").count()).toBe(0);
+    expect(await page.locator(".svc-panel").first().evaluate((e) => getComputedStyle(e).position)).not.toBe("sticky"); // no sticky stack on a short window
     expect(bad).toEqual([]);
   });
 });
@@ -116,7 +116,8 @@ test.describe("reduced motion", () => {
     for (const route of PUBLIC_ROUTES) {
       await go(page, route);
       if ((await overflowPx(page)) > 1) bad.push(`${route}: overflow`);
-      if ((await page.locator(".pin-spacer").count()) > 0) bad.push(`${route}: pin spacer present under reduced motion`);
+      if (route === "/" && (await page.locator(".svc-panel").first().evaluate((e) => getComputedStyle(e).position)) === "sticky") bad.push(`${route}: services stack is sticky under reduced motion`);
+      if ((await page.locator("html.lenis").count()) > 0) bad.push(`${route}: smooth scroll running under reduced motion`);
       const hidden = await page.evaluate(() =>
         [...document.querySelectorAll<HTMLElement>("main h1, main h2, main p")].filter((e) => {
           const r = e.getBoundingClientRect();

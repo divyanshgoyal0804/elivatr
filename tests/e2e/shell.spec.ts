@@ -1,10 +1,12 @@
 import { expect, test, type Page } from "@playwright/test";
 
+/** The indicator is a small red dot: its centre sits under the centre of the active link. */
 const indicatorBox = async (page: Page) => {
   const el = page.locator(".nav-indicator");
   await expect(el).toHaveAttribute("data-ready", "true");
   return el.boundingBox();
 };
+const centre = (b: { x: number; width: number } | null) => b!.x + b!.width / 2;
 const linkBox = (page: Page, name: string) =>
   page.getByRole("navigation", { name: "Main" }).getByRole("link", { name, exact: true }).boundingBox();
 
@@ -19,8 +21,31 @@ test.describe("desktop header", () => {
     // while first placement happens no transition is enabled
     const b = await indicatorBox(page);
     const l = await linkBox(page, "About");
-    expect(Math.abs(b!.x - l!.x)).toBeLessThan(2);
-    expect(Math.abs(b!.width - l!.width)).toBeLessThan(2);
+    expect(Math.abs(centre(b) - centre(l))).toBeLessThan(2);
+    expect(b!.width).toBeLessThanOrEqual(10); // a dot, not a bar
+    expect(b!.y).toBeGreaterThan(l!.y + l!.height / 2 + 8); // in the lower half of the nav link, under the label text
+    expect(b!.y + b!.height).toBeLessThanOrEqual(l!.y + l!.height);
+  });
+
+  test("header is transparent over the lime hero and turns solid on scroll", async ({ page }) => {
+    await page.goto("/");
+    const header = page.locator(".site-header");
+    const bg = () => header.evaluate((e) => getComputedStyle(e).backgroundColor);
+    await expect(header).toHaveAttribute("data-top", "true");
+    await expect.poll(bg).toBe("rgba(0, 0, 0, 0)");
+    await page.evaluate(() => window.scrollTo(0, 400));
+    await expect(header).toHaveAttribute("data-top", "false");
+    await expect.poll(bg).toBe("rgb(244, 244, 239)"); // warm white, opaque
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await expect(header).toHaveAttribute("data-top", "true");
+  });
+
+  test("no JS: the header is solid from the start", async ({ browser }) => {
+    const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1366, height: 800 } });
+    const page = await ctx.newPage();
+    await page.goto("/about/", { waitUntil: "domcontentloaded" });
+    expect(await page.locator(".site-header").evaluate((e) => getComputedStyle(e).backgroundColor)).toBe("rgb(244, 244, 239)");
+    await ctx.close();
   });
 
   test("home has no active tab", async ({ page }) => {
@@ -34,20 +59,20 @@ test.describe("desktop header", () => {
     const main = page.getByRole("navigation", { name: "Main" });
     await main.getByRole("link", { name: "Contact", exact: true }).click();
     await expect(page).toHaveURL(/\/contact\/$/);
-    await expect.poll(async () => Math.abs((await indicatorBox(page))!.x - (await linkBox(page, "Contact"))!.x)).toBeLessThan(2);
+    await expect.poll(async () => Math.abs(centre(await indicatorBox(page)) - centre(await linkBox(page, "Contact")))).toBeLessThan(2);
     await page.goBack();
     await expect(page).toHaveURL(/\/work\/$/);
-    await expect.poll(async () => Math.abs((await indicatorBox(page))!.x - (await linkBox(page, "Work"))!.x)).toBeLessThan(2);
+    await expect.poll(async () => Math.abs(centre(await indicatorBox(page)) - centre(await linkBox(page, "Work")))).toBeLessThan(2);
     await page.goForward();
     await expect(page).toHaveURL(/\/contact\/$/);
-    await expect.poll(async () => Math.abs((await indicatorBox(page))!.x - (await linkBox(page, "Contact"))!.x)).toBeLessThan(2);
+    await expect.poll(async () => Math.abs(centre(await indicatorBox(page)) - centre(await linkBox(page, "Contact")))).toBeLessThan(2);
   });
 
   test("service route and work detail map to their tabs", async ({ page }) => {
     await page.goto("/seo/");
-    await expect.poll(async () => Math.abs((await indicatorBox(page))!.x - (await linkBox(page, "Services"))!.x)).toBeLessThan(2);
+    await expect.poll(async () => Math.abs(centre(await indicatorBox(page)) - centre(await linkBox(page, "Services")))).toBeLessThan(2);
     await page.goto("/blum-ice-cream/");
-    await expect.poll(async () => Math.abs((await indicatorBox(page))!.x - (await linkBox(page, "Work"))!.x)).toBeLessThan(2);
+    await expect.poll(async () => Math.abs(centre(await indicatorBox(page)) - centre(await linkBox(page, "Work")))).toBeLessThan(2);
   });
 
   test("keyboard: skip link, tab order through header", async ({ page }) => {
@@ -166,6 +191,22 @@ test.describe("phone menu", () => {
   test("no horizontal overflow", async ({ page }) => {
     await page.goto("/");
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  });
+
+  test("the menu is a full-screen lime sheet with the nav in giant caps", async ({ page }) => {
+    await page.goto("/about/");
+    await page.getByRole("button", { name: "Open menu" }).click();
+    const dialog = page.getByRole("dialog", { name: "Menu" });
+    await expect(dialog).toBeVisible();
+    await page.waitForTimeout(900);
+    const box = (await dialog.boundingBox())!;
+    expect(box.width).toBe(390);
+    expect(box.height).toBeGreaterThanOrEqual(844);
+    expect(await dialog.evaluate((e) => getComputedStyle(e).backgroundColor)).toBe("rgb(193, 249, 21)");
+    const labels = await dialog.locator(".mobile-menu__row").allInnerTexts();
+    expect(labels.map((l) => l.trim().toLowerCase())).toEqual(["work", "services", "about", "case studies", "contact"]); // source wording (CSS uppercases it)
+    expect(await dialog.locator(".mobile-menu__row").first().evaluate((e) => parseFloat(getComputedStyle(e).fontSize))).toBeGreaterThan(38);
+    expect(await dialog.locator(".mobile-menu__row").first().evaluate((e) => getComputedStyle(e).textTransform)).toBe("uppercase");
   });
 });
 

@@ -79,10 +79,90 @@ test("motion mode: no console errors, testimonials advance, hero slides reachabl
   await page.getByRole("button", { name: "Previous testimonial" }).click();
   await page.waitForTimeout(900);
   expect(await page.locator(".tm-slide[data-active=true] .tm-slide__name").textContent()).toBe(first);
-  await page.getByRole("button", { name: "Next image" }).click();
-  await page.waitForTimeout(1000);
-  expect(await page.locator(".hero-slide[data-active=true]").count()).toBe(1);
   expect(errs).toEqual([]);
+});
+
+/** Scroll position (page y) at a fraction of the hero's pinned scroll length. */
+const heroAt = async (page: import("@playwright/test").Page, f: number) => {
+  const len = await page.evaluate(() => (document.querySelector(".hero") as HTMLElement).offsetHeight - innerHeight);
+  await page.evaluate((y) => window.scrollTo(0, y), len * f);
+  await page.waitForTimeout(900);
+  return len;
+};
+/** inset(a [b [c [d]]]) → [top,right,bottom,left] in px (CSS shorthand expanded). */
+const parseInset = (v: string) => {
+  const m = /inset\(([^)]*)\)/.exec(v);
+  if (!m) return null;
+  const n = m[1]!.trim().split(/\s+/).map(parseFloat);
+  return [n[0]!, n[1] ?? n[0]!, n[2] ?? n[0]!, n[3] ?? n[1] ?? n[0]!];
+};
+const stageClip = (page: import("@playwright/test").Page) => page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath);
+const activeAlt = (page: import("@playwright/test").Page) => page.locator(".hero-slide:not([aria-hidden]) img").getAttribute("alt");
+
+test("hero: the window opens into a full-bleed stage by scroll progress and the artworks change with scroll, never on a timer", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/");
+  await expect(page.locator(".hero__stage")).toHaveAttribute("data-ready", "true");
+  // at rest the stage is exactly the window between the heading's words
+  const box = await page.locator(".hero__window").boundingBox();
+  const restClip = await stageClip(page);
+  const rest = parseInset(restClip);
+  expect(rest).not.toBeNull();
+  expect(Math.abs(rest![3]! - box!.x)).toBeLessThan(3); // left inset = window x
+  expect(Math.abs(rest![0]! - box!.y)).toBeLessThan(3); // top inset = window y
+  const firstAlt = await activeAlt(page);
+  // no autoplay: waiting changes nothing
+  await page.waitForTimeout(3500);
+  expect(await activeAlt(page)).toBe(firstAlt);
+  expect(await stageClip(page)).toContain("px");
+  // scroll opens the stage to the full bleed, then the artworks follow progress
+  await heroAt(page, 0.1);
+  const mid = await stageClip(page);
+  expect(mid).not.toBe(restClip);
+  expect(mid).not.toMatch(/^inset\(0(px)?\)$/); // still opening, not yet full-bleed
+  await heroAt(page, 0.22);
+  expect(await page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath)).toMatch(/^inset\(0(px)?( 0(px)?){0,3}\)$/);
+  expect(await activeAlt(page)).toBe(firstAlt);
+  const seen = new Set<string | null>([firstAlt]);
+  for (const f of [0.4, 0.6, 0.8, 0.99]) {
+    await heroAt(page, f);
+    seen.add(await activeAlt(page));
+  }
+  expect(seen.size).toBeGreaterThanOrEqual(4); // every distinct hero artwork is reached by scrolling
+  await heroAt(page, 0.1); // reversible
+  expect(await activeAlt(page)).toBe(firstAlt);
+  // buttons (keyboard path) move the scroll to the next artwork
+  await heroAt(page, 0.3);
+  const before = await activeAlt(page);
+  await page.getByRole("button", { name: "Next image" }).click();
+  await page.waitForTimeout(900);
+  expect(await activeAlt(page)).not.toBe(before);
+});
+
+test("hero: reduced motion shows the heading, the window and every artwork statically", async ({ browser }) => {
+  const ctx = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  expect(await page.locator(".hero").evaluate((e) => e.getBoundingClientRect().height)).toBeLessThan(3600); // a plain page-height hero, not a pinned multi-screen runway (> 4.3 viewports)
+  expect(await page.locator(".hero__pin").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
+  await expect(page.locator(".hero__window img")).toBeVisible();
+  const n = await page.locator(".hero-slide").count();
+  expect(n).toBeGreaterThanOrEqual(4);
+  for (let i = 0; i < n; i++) await expect(page.locator(".hero-slide").nth(i)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Next image" })).toHaveCount(0);
+  await ctx.close();
+});
+
+test("hero: no JS shows the heading, call link and every artwork in order", async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  await page.goto("/", { waitUntil: "domcontentloaded" });
+  expect(await page.locator(".hero__pin").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
+  expect(await page.locator(".hero__stage").evaluate((e) => getComputedStyle(e).clipPath)).toBe("none");
+  const n = await page.locator(".hero-slide").count();
+  for (let i = 0; i < n; i++) await expect(page.locator(".hero-slide").nth(i)).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await ctx.close();
 });
 
 test("hero headline is visible within 1s of load", async ({ page }) => {
@@ -114,31 +194,101 @@ test("blog: one card, live excerpt rule, Read More from data", async ({ page }) 
   expect(words).toBeLessThanOrEqual(19);
 });
 
-test("work tiles: hover and focus change the computed crop after reveal", async ({ page }) => {
+test("work: artwork follows the cursor on hover (puck + pan) and leans on keyboard focus", async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 900 });
   await page.goto("/");
   const tile = page.locator(".work-t").nth(1);
   await tile.scrollIntoViewIfNeeded();
-  await page.waitForTimeout(1800);
-  const crop = tile.locator(".work-t__crop");
+  await page.waitForTimeout(1600); // frames wipe open once
+  const puck = page.locator(".work__puck");
   const img = tile.locator(".work-t__img");
-  const clip = () => crop.evaluate((e) => getComputedStyle(e).clipPath);
-  const tf = () => img.evaluate((e) => getComputedStyle(e).transform);
-  const restClip = await clip();
-  const restTf = await tf();
-  await tile.locator("a").hover();
-  await page.waitForTimeout(1200);
-  expect(await clip()).not.toBe(restClip);
-  expect(await tf()).not.toBe(restTf);
+  const zoom = tile.locator(".work-t__zoom");
+  const scale = () => zoom.evaluate((e) => parseFloat(getComputedStyle(e).scale));
+  const xp = () => img.evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).e);
+  await expect(puck).toHaveAttribute("data-on", "false");
+  const rest = await scale();
+  const box = (await tile.locator("a").boundingBox())!;
+  await page.mouse.move(box.x + box.width * 0.2, box.y + box.height * 0.5);
+  await page.mouse.move(box.x + box.width * 0.25, box.y + box.height * 0.5, { steps: 4 });
+  await page.waitForTimeout(1300);
+  await expect(puck).toHaveAttribute("data-on", "true");
+  expect(await scale()).toBeGreaterThan(rest);
+  const p1 = (await puck.boundingBox())!;
+  expect(Math.abs(p1.x + p1.width / 2 - (box.x + box.width * 0.25))).toBeLessThan(40); // the puck is at the cursor
+  const left = await xp();
+  await page.mouse.move(box.x + box.width * 0.8, box.y + box.height * 0.5, { steps: 6 });
+  await page.waitForTimeout(1300);
+  expect(await xp()).toBeLessThan(left); // the artwork leans toward the cursor as it moves right
+  const p2 = (await puck.boundingBox())!;
+  expect(p2.x).toBeGreaterThan(p1.x + 100);
   await page.mouse.move(5, 5);
-  await page.waitForTimeout(1200);
-  expect(await clip()).toBe(restClip);
-  await page.keyboard.press("Tab"); // ensure keyboard modality
+  await page.waitForTimeout(1300);
+  await expect(puck).toHaveAttribute("data-on", "false");
+  expect(await scale()).toBeCloseTo(rest, 1);
+  // keyboard focus gets the same zoom (no pointer needed)
+  await page.keyboard.press("Tab");
   await tile.locator("a").focus();
   await page.keyboard.press("Shift+Tab");
   await page.keyboard.press("Tab");
-  await page.waitForTimeout(1200);
-  expect(await clip()).not.toBe(restClip);
+  await page.waitForTimeout(1300);
+  expect(await scale()).toBeGreaterThan(rest);
+});
+
+test("work: with reduced motion the artwork rests and no puck is shown", async ({ browser }) => {
+  const ctx = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1366, height: 900 } });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  const tile = page.locator(".work-t").nth(1);
+  await tile.scrollIntoViewIfNeeded();
+  expect(await page.locator(".work__puck").evaluate((e) => getComputedStyle(e).display)).toBe("none");
+  const zoom = tile.locator(".work-t__zoom");
+  expect(await zoom.evaluate((e) => getComputedStyle(e).transitionDuration)).toBe("0s"); // nothing animates
+  expect(await page.locator(".work-t__frame").first().evaluate((e) => getComputedStyle(e).clipPath)).toBe("inset(0px)"); // no wipe-in either
+  for (let i = 0; i < 6; i++) await expect(page.locator(".work-t__frame").nth(i)).toBeVisible();
+  await ctx.close();
+});
+
+test("clients: marquee can be paused, is aria-hidden in its copy, and is a static wall under reduced motion", async ({ browser }) => {
+  const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+  const page = await ctx.newPage();
+  await page.goto("/");
+  const rail = page.locator(".clients__rail");
+  await expect(rail).toHaveAttribute("data-run", "on");
+  expect(await rail.evaluate((e) => getComputedStyle(e).animationName)).toBe("clients-run");
+  await expect(page.locator(".clients__list[aria-hidden=true] img")).toHaveCount(19);
+  await expect(page.locator(".clients__list:not([aria-hidden]) img")).toHaveCount(19);
+  await page.locator(".clients").scrollIntoViewIfNeeded();
+  await page.getByRole("button", { name: "Pause" }).click();
+  await expect(rail).toHaveAttribute("data-run", "paused");
+  expect(await rail.evaluate((e) => getComputedStyle(e).animationPlayState)).toBe("paused");
+  const x1 = await rail.evaluate((e) => e.getBoundingClientRect().x);
+  await page.waitForTimeout(700);
+  expect(await rail.evaluate((e) => e.getBoundingClientRect().x)).toBe(x1);
+  await page.getByRole("button", { name: "Play" }).click();
+  await ctx.close();
+  const rm = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1366, height: 900 } });
+  const p2 = await rm.newPage();
+  await p2.goto("/");
+  expect(await p2.locator(".clients__rail").evaluate((e) => getComputedStyle(e).animationName)).toBe("none");
+  await expect(p2.locator(".clients__list img")).toHaveCount(19);
+  await expect(p2.getByRole("button", { name: "Pause" })).toHaveCount(0);
+  await rm.close();
+});
+
+test("testimonials: keyboard operable (arrow keys on the group), one quote shown at a time", async ({ page }) => {
+  await page.goto("/");
+  const region = page.getByRole("group", { name: "Testimonials" });
+  await region.scrollIntoViewIfNeeded();
+  const name = () => page.locator(".tm-slide[data-active=true] .tm-slide__name").textContent();
+  const first = await name();
+  await page.getByRole("button", { name: "Next testimonial" }).focus();
+  await page.keyboard.press("ArrowRight");
+  expect(await name()).not.toBe(first);
+  await page.keyboard.press("ArrowLeft");
+  expect(await name()).toBe(first);
+  await expect(page.locator(".tm-slide[data-active=true]")).toHaveCount(1);
+  await page.waitForTimeout(700);
+  expect(await page.locator(".tm-slide:not([data-active=true])").first().evaluate((e) => getComputedStyle(e).visibility)).toBe("hidden");
 });
 
 test("CTA reached by Tab is visible, not hidden behind the cover", async ({ page }) => {
@@ -178,11 +328,3 @@ for (const [w, h] of [[1366, 768], [390, 844]] as const) {
     }
   });
 }
-
-test("no JS: hero frame is not clipped", async ({ browser }) => {
-  const ctx = await browser.newContext({ javaScriptEnabled: false });
-  const page = await ctx.newPage();
-  await page.goto("/", { waitUntil: "domcontentloaded" }); // no-JS eagerly loads every image; don't gate on the load event
-  expect(await page.locator(".hero__frame").evaluate((e) => getComputedStyle(e).clipPath)).toBe("none");
-  await ctx.close();
-});
