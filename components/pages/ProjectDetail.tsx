@@ -19,7 +19,11 @@ export function ProjectDetail({ path }: { path: string }) {
   const uniq = media.filter((m) => (seen.has(m.path!) ? false : (seen.add(m.path!), true)));
   const at = (WORK_DETAIL_PATHS as readonly string[]).indexOf(path);
   const nextPath = WORK_DETAIL_PATHS[(at + 1) % WORK_DETAIL_PATHS.length]!;
-  const nextTitle = itemsOf(loadPageByPath(nextPath)).find((i) => i.role === "heading")?.text ?? "";
+  const nextItems = itemsOf(loadPageByPath(nextPath));
+  const nextTitle = nextItems.find((i) => i.role === "heading")?.text ?? "";
+  // the band shows the next project's artwork: the first image that is not already on this page (none for the two Saldah pages, which share theirs)
+  const here = new Set(media.map((m) => m.path));
+  const nextArt = nextItems.find((i) => i.role === "image" && i.path && !here.has(i.path));
   return (
     <main id="main" tabIndex={-1} className="pj">
       <VtReady />
@@ -44,9 +48,19 @@ export function ProjectDetail({ path }: { path: string }) {
           </figure>
         ))}
       </div>
-      <nav className="pj-next on-ink" aria-label="Next project">
-        <Link href={nextPath} className="pj-next__link" aria-label={nextTitle}>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7" stroke="currentColor" strokeWidth="2.25" /></svg>
+      <nav aria-label="Next project">
+        <Link href={nextPath} className="pj-next" data-art={nextArt ? "true" : "false"}>
+          {nextArt ? (
+            <span className="pj-next__art">
+              <Image src={nextArt.path!} alt="" fill sizes="(min-width: 900px) 50vw, 100vw" />
+            </span>
+          ) : null}
+          <span className="pj-next__text on-ink">
+            <span className="pj-next__title display">{nextTitle}</span>
+            <span className="pj-next__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M13 5l7 7-7 7" stroke="currentColor" strokeWidth="2.25" /></svg>
+            </span>
+          </span>
         </Link>
       </nav>
     </main>

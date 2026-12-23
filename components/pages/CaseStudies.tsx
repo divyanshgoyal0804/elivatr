@@ -13,23 +13,26 @@ export function CaseStudiesIndex() {
   const more = sectionById(page, "da05bc2")!.items[0]!;
   const cover = itemsOf(page).find((i) => i.role === "background-image" && (i.width ?? 0) >= 1600)!;
   return (
-    <main id="main" tabIndex={-1} className="pg">
-      <header className="container-site pg-head">
-        <h1 className="text-display-lg">{h1.text}</h1>
+    <main id="main" tabIndex={-1} className="pg pg-under">
+      <header className="po on-lime">
+        <div className="container-site po__in">
+          <h1 className="display po__h po__h--xl">{h1.text}</h1>
+        </div>
       </header>
-      <article className="container-site pg-case">
+      <article className="pg-case">
         <Link href={ROUTES.caseStudyIntraglobe} className="pg-case__cover" aria-labelledby="cs-title">
-          <Image src={cover.path!} alt="" width={cover.width!} height={cover.height!} sizes="(min-width:1920px) 1840px, 100vw" priority />
+          <Image src={cover.path!} alt="" width={cover.width!} height={cover.height!} sizes="100vw" priority />
         </Link>
-        <div className="grid-site pg-case__text">
-          <h2 id="cs-title" className="text-heading col-span-4 md:col-span-7" style={{ textTransform: "uppercase" }}>
-            {title.text}
-          </h2>
-          <div className="col-span-4 md:col-span-4 md:col-start-9">
-            <p className="text-lead">{summary.text}</p>
-            <Link href={ROUTES.caseStudyIntraglobe} className="cta-button pg-case__more">
-              {more.text}
-            </Link>
+        <div className="on-ink pg-case__text">
+          <div className="container-site pg-case__in">
+            <h2 id="cs-title" className="display pg-case__h" style={{ textTransform: "uppercase" }}>{title.text}</h2>
+            <div className="pg-case__side">
+              <p className="po__lead">{summary.text}</p>
+              <Link href={ROUTES.caseStudyIntraglobe} className="cta-button cta-button--lime cta-button--lg">
+                {more.text}
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2.5" /></svg>
+              </Link>
+            </div>
           </div>
         </div>
       </article>
@@ -44,7 +47,7 @@ export function CaseStudyDetail({ path }: { path: string }) {
   const Fig = ({ id, first }: { id: string; first?: boolean }) => {
     const m = media(id);
     return (
-      <figure className="pg-project__fig">
+      <figure className="pj-fig">
         <Image src={m.path!} alt={m.text ?? ""} width={m.width!} height={m.height!} sizes="(min-width:1920px) 1840px, 100vw" priority={first} />
       </figure>
     );
@@ -55,69 +58,55 @@ export function CaseStudyDetail({ path }: { path: string }) {
   const impact = sec("d08a500");
   const intro = sec("ff32b2b");
   const nav = sec("6e09cdd0");
-  return (
-    <main id="main" tabIndex={-1} className="pg pg-project">
-      <header className="container-site grid-site pg-project__head">
-        <h1 className="text-display col-span-4 md:col-span-9">{intro[0]!.text}</h1>
-        <p className="text-lead col-span-4 md:col-span-6 md:col-start-7 pg-project__brief">{intro[1]!.text}</p>
-      </header>
-      <div className="container-site pg-project__media">
-        <Fig id="7fcc65d" first />
+  const Story = ({ h, children, tone }: { h: string; children: React.ReactNode; tone: "bone" | "ink" }) => (
+    <section className={`ps on-${tone}`}>
+      <div className="container-site pg-story">
+        <h2 className="display pg-story__h">{h}</h2>
+        <div className="pg-story__body">{children}</div>
       </div>
-
-      <section className="container-site grid-site pg-story">
-        <h2 className="text-heading col-span-4 md:col-span-4">{challengeH.text}</h2>
-        <p className="col-span-4 md:col-span-6 md:col-start-6">{sec("d14f9e8")[0]!.text}</p>
-      </section>
-
-      <section className="container-site grid-site pg-story">
-        <h2 className="text-heading col-span-4 md:col-span-4">{sec("02451e9")[0]!.text}</h2>
-        <div className="col-span-4 md:col-span-6 md:col-start-6 pg-story__body">
-          <p>{approach[0]!.text}</p>
-          <ul>
-            {list(approach).map((p) => (
-              <li key={p.src}>{p.text}</li>
-            ))}
-          </ul>
+    </section>
+  );
+  return (
+    <main id="main" tabIndex={-1} className="pg pg-under">
+      <header className="po on-lime">
+        <div className="container-site po__in">
+          <h1 className="display po__h">{intro[0]!.text}</h1>
+          <p className="po__lead">{intro[1]!.text}</p>
         </div>
-      </section>
+      </header>
+      <div className="pj-media"><Fig id="7fcc65d" first /></div>
 
-      <div className="container-site pg-project__media">
+      <Story h={challengeH.text!} tone="bone"><p>{sec("d14f9e8")[0]!.text}</p></Story>
+
+      <Story h={sec("02451e9")[0]!.text!} tone="ink">
+        <p>{approach[0]!.text}</p>
+        <ul>{list(approach).map((p) => (<li key={p.src}>{p.text}</li>))}</ul>
+      </Story>
+
+      <div className="pj-media">
         {["73b39b2", "4c45b38", "b1f4ef5", "423c8ed", "6a65080", "ac31c8f", "470ce70"].map((id) => (
           <Fig key={id} id={id} />
         ))}
       </div>
 
-      <section className="container-site grid-site pg-story">
-        <h2 className="text-heading col-span-4 md:col-span-4">{sec("540e1c6")[0]!.text}</h2>
-        <p className="col-span-4 md:col-span-6 md:col-start-6">{sec("ee5e24e")[0]!.text}</p>
-      </section>
+      <Story h={sec("540e1c6")[0]!.text!} tone="bone"><p>{sec("ee5e24e")[0]!.text}</p></Story>
 
-      <section className="container-site grid-site pg-story">
-        <h2 className="text-heading col-span-4 md:col-span-4">{impact[0]!.text}</h2>
-        <div className="col-span-4 md:col-span-6 md:col-start-6 pg-story__body">
-          <p>{impact[1]!.text}</p>
-          <ul>
-            {impact.slice(2).map((p) => (
-              <li key={p.src}>{p.text}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <Story h={impact[0]!.text!} tone="ink">
+        <p>{impact[1]!.text}</p>
+        <ul>{impact.slice(2).map((p) => (<li key={p.src}>{p.text}</li>))}</ul>
+      </Story>
 
-      <div className="container-site pg-project__media">
-        <Fig id="8b7641a" />
-      </div>
+      <div className="pj-media"><Fig id="8b7641a" /></div>
 
       {/* "prev project" / "next project": the live theme linked to demo portfolio items that do not exist; shown as inert labels. */}
-      <div className="container-site pg-casenav" aria-hidden="false">
-        {nav
-          .filter((n) => n.role === "link" && n.text)
-          .map((n) => (
-            <span key={n.src} className="pg-casenav__item">
-              {n.text}
-            </span>
-          ))}
+      <div className="pg-casenav on-lime" aria-hidden="false">
+        <div className="container-site pg-casenav__in">
+          {nav
+            .filter((n) => n.role === "link" && n.text)
+            .map((n) => (
+              <span key={n.src} className="pg-casenav__item display">{n.text}</span>
+            ))}
+        </div>
       </div>
     </main>
   );

@@ -150,6 +150,28 @@ test.describe("desktop 1440x900", () => {
   });
 });
 
+test.describe("panel content clears the sticky header and stays inside its panel at every size", () => {
+  for (const [w, h] of [[1440, 900], [1280, 720], [1024, 768], [390, 844], [1366, 640]] as const) {
+    test(`${w}x${h}`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await ready(page);
+      const { top, panel } = await stackBox(page);
+      const hh = await page.locator(".site-header").evaluate((e) => e.getBoundingClientRect().bottom);
+      for (let i = 0; i <= PANELS.length; i++) {
+        await scrollTo(page, top + i * panel);
+        const r = await page.evaluate((k) => {
+          const el = document.querySelectorAll(".svc-head, .svc-panel")[k] as HTMLElement;
+          const pr = el.getBoundingClientRect();
+          const parts = [...el.querySelectorAll(".svc-head__h, .svc-panel__num, .svc-panel__title, .svc-panel__text")].map((c) => c.getBoundingClientRect());
+          return { pt: pr.top, pb: pr.bottom, minTop: Math.min(...parts.map((c) => c.top)), maxBottom: Math.max(...parts.map((c) => c.bottom)), vh: innerHeight };
+        }, i);
+        if (await page.locator(".svc__root[data-enhanced]").count()) expect(r.minTop, `panel ${i} content top vs header`).toBeGreaterThanOrEqual(hh - 1);
+        expect(r.maxBottom, `panel ${i} content bottom`).toBeLessThanOrEqual(r.pb + 1);
+      }
+    });
+  }
+});
+
 test.describe("short viewport", () => {
   test.use({ viewport: { width: 1366, height: 600 } });
   test("falls back to the plain list: nothing sticks, no stack", async ({ page }) => {

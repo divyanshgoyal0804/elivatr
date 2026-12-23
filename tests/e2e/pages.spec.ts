@@ -90,6 +90,8 @@ test("work tile → detail carries the shared hero name; back restores scroll", 
   await page.goto("/work/");
   await page.evaluate(() => window.scrollTo(0, 900));
   await page.waitForTimeout(300);
+  await page.locator("main ul a").nth(2).scrollIntoViewIfNeeded(); // the click would scroll it into view anyway; measure from where we really leave
+  await page.waitForTimeout(300);
   const y0 = await page.evaluate(() => window.scrollY);
   await page.locator("main ul a").nth(2).click();
   await expect(page).toHaveURL(/nasha-nawab-whisky-packging-design\/$/);
@@ -135,17 +137,61 @@ test("service pages: services1 / services2 at most once each, every other image 
   }
 });
 
-test("project pages: lime opener, each image once, icon-only next-project arrow loops through all seven", async ({ page }) => {
+test("project pages: lime opener, each image once, next-project band shows the next title and artwork, loops through all seven", async ({ page }) => {
   const order = ["/blum-ice-cream/", "/chandigarh-sweets-packging-design/", "/fineart-packaging-design/", "/nasha-nawab-whisky-packging-design/", "/saldah-ad-whisky-packaging/", "/saldah-whisky-packging-design/", "/whisky-packging-design/"];
+  const titles: string[] = [];
+  for (const o of order) {
+    await page.goto(o);
+    titles.push(((await page.locator("main h1").first().innerText()) ?? "").replace(/\s+/g, " ").trim().toLowerCase());
+  }
   await page.goto(order[0]!);
   for (let i = 0; i < order.length; i++) {
     await expect(page.locator(".pj-head")).toHaveCSS("background-color", "rgb(193, 249, 21)");
     const next = page.getByRole("navigation", { name: "Next project" }).getByRole("link");
-    expect((await next.innerText()).trim()).toBe(""); // icon only: no new copy
-    expect(await next.getAttribute("aria-label")).toBeTruthy();
-    await expect(next).toHaveAttribute("href", order[(i + 1) % order.length]!);
+    const nextIdx = (i + 1) % order.length;
+    await expect(next).toHaveAttribute("href", order[nextIdx]!);
+    // the band names the next project verbatim (its own source heading) and carries the arrow icon
+    expect((await next.innerText()).replace(/\s+/g, " ").trim().toLowerCase()).toBe(titles[nextIdx]);
+    expect(await next.locator("svg").count()).toBe(1);
+    // artwork: an image that is not already on this page (the two Saldah pages share theirs, so they get a lime title band)
+    const art = next.locator("img");
+    if (await art.count()) {
+      const src = decodeURIComponent(new URL((await art.getAttribute("src"))!, "http://x").searchParams.get("url") ?? "");
+      const here = await page.locator("main img").evaluateAll((els) => els.map((e) => decodeURIComponent(new URL((e as HTMLImageElement).src).searchParams.get("url") ?? "")));
+      expect(here.filter((h) => h === src).length).toBe(1); // only the band itself
+    }
     await next.click();
-    await expect(page).toHaveURL(new RegExp(order[(i + 1) % order.length]!.replaceAll("/", "\\/") + "$"));
+    await expect(page).toHaveURL(new RegExp(order[nextIdx]!.replaceAll("/", "\\/") + "$"));
+  }
+});
+
+test("work: every tile shows its project's own title, verbatim", async ({ page }) => {
+  await page.goto("/work/");
+  const tiles = page.locator(".wk-w");
+  const n = await tiles.count();
+  expect(n).toBe(6);
+  for (let i = 0; i < n; i++) {
+    const href = (await tiles.nth(i).locator("a").getAttribute("href"))!;
+    const shown = ((await tiles.nth(i).locator(".wk-w__title").innerText()) ?? "").replace(/\s+/g, " ").trim().toLowerCase();
+    const r = await page.request.get(href);
+    const html = await r.text();
+    const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(html)![1]!.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+    expect(shown).toBe(h1);
+  }
+  // dense grid: no tile row leaves a dead half (every 2-up row has two tiles)
+  const rows = await tiles.evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top)));
+  const counts = new Map<number, number>();
+  rows.forEach((r) => counts.set(r, (counts.get(r) ?? 0) + 1));
+  expect([...counts.values()].every((c) => c === 1 || c === 2)).toBe(true);
+});
+
+test("new world: no inner page keeps the hairline-list layout", async ({ page }) => {
+  for (const path of ["/about/", "/case-studies/", "/portfolio-item/about-intraglobe/", "/contact/", "/career/", "/blog/", "/privacy-policy/", "/terms-of-service/"]) {
+    await page.goto(path);
+    const rules = await page.locator("main hr, main [class*=rule]").count();
+    expect(rules, path).toBe(0);
+    const borders = await page.locator("main *").evaluateAll((els) => els.filter((e) => { const cs = getComputedStyle(e); return (cs.borderTopWidth !== "0px" && cs.borderTopStyle === "solid" && e.getBoundingClientRect().height < 4) || (cs.borderBottomStyle === "solid" && cs.borderBottomWidth === "1px" && e.tagName !== "INPUT" && e.tagName !== "TEXTAREA" && !e.matches("a,span,label,button")); }).length);
+    expect(borders, `${path}: hairline borders`).toBe(0);
   }
 });
 
@@ -164,7 +210,7 @@ test("contact map: framed area, accessible name = source address, lazy + no-refe
   await page.goto("/contact/");
   const frame = page.locator(".pg-map__frame");
   await expect(frame).toBeVisible();
-  expect(await frame.evaluate((e) => getComputedStyle(e).borderTopWidth)).toBe("1px");
+  expect(await frame.evaluate((e) => getComputedStyle(e).borderTopWidth)).toBe("0px"); // full-bleed, no hairline frame in the new world
   const iframe = frame.locator("iframe");
   await expect(iframe).toHaveAttribute("title", "A83, First Floor, Sector 63, Noida 201301");
   await expect(iframe).toHaveAttribute("loading", "lazy");

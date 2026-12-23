@@ -284,6 +284,9 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
 
     // ----- added wording (visible blocks only; hidden ones listed only if not explained too)
     const seenAdded = new Set<string>();
+    // lead ruling 2026-12-23: project titles on /work/ tiles and on the next-project band of a project page, verbatim from the project page's own source text
+    const projectTitles = new Set(manifest.filter((m) => m.text && WORK_DETAIL_PATHS.some((w) => pathOf(m.sourceUrl) === w)).map((m) => lower(norm(m.text))));
+    const showsProjectTitles = p === "/work/" || (WORK_DETAIL_PATHS as readonly string[]).includes(p);
     const sidebarTexts = new Set(manifest.filter((m) => SIDEBAR_LIVE.test(m.selector) && m.text).map((m) => lower(norm(m.text))));
     for (const [vp, pg] of [["desktop", d], ["phone", ph]] as const) {
       for (const b of pg.blocks) {
@@ -297,6 +300,7 @@ function run(desktop: Map<string, NPage>, phone: Map<string, NPage>): PageResult
         const parts = lt.length >= 2 && mAll.length < 4000 && composedOf(lt, manifestTexts);
         if (parts) continue;
         seenAdded.add(lt);
+        if (showsProjectTitles && projectTitles.has(lt)) { (r.addedExplained["lead ruling 2026-12-23: project titles on /work/ tiles and next-project bands, verbatim from the project page"] ??= []).push(b.text); continue; }
         if (sidebarTexts.has(lt)) { (r.addedExplained["blog sidebar wording (source label from the live sidebar; the lead ruling renders it on /blog/ too)"] ??= []).push(b.text); continue; }
         if (systemSet.has(lt) || SYSTEM_TEXT.some((s) => lower(s) === lt)) { (r.addedExplained["documented new system text"] ??= []).push(b.text); continue; }
         if ([...d.hiddenText, ...ph.hiddenText].some((h) => lower(h) === lt)) {

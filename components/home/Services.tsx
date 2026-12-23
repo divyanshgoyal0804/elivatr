@@ -12,7 +12,7 @@ import "./services.css";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 /** Same query as the CSS: full-viewport sticky panels only with room to show them and motion allowed. */
-const STACK_Q = "(min-height: 620px) and (prefers-reduced-motion: no-preference)";
+const STACK_Q = "(min-height: 700px) and (prefers-reduced-motion: no-preference)";
 
 /**
  * Services: a scroll stack. Each panel is a full viewport (lime, ink alternating) with a giant numeral, and slides

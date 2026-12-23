@@ -1,13 +1,13 @@
 /* ================= SERVICES: pinned scroll stack ================= */
 .svc { background: var(--ink-deep); }
 .svc-head, .svc-panel { position: relative; display: flex; align-items: stretch; min-height: min(100svh, 52rem); overflow: clip; }
-.svc__in { display: grid; width: 100%; padding-block: calc(var(--header-h) + 1rem) clamp(1.5rem, 3vw, 3rem); transform-origin: 50% 100%; }
+.svc__in { display: grid; width: 100%; padding-block: calc(var(--header-h) + 1.25rem) clamp(1.25rem, 2.5vw, 2.5rem); transform-origin: 50% 100%; }
 
 .svc-head .svc__in { align-content: end; }
 .svc-head__h { --fit-d: 6.4; --fit-m: 6.4; margin: 0; line-height: 0.82; font-stretch: 122%; color: var(--lime); }
 
 .svc-panel .svc__in { grid-template-rows: 1fr auto; row-gap: 2rem; align-content: stretch; }
-.svc-panel__num { margin: 0; align-self: start; font-size: clamp(7.5rem, 1rem + 30vw, 34rem); line-height: 0.74; letter-spacing: -0.06em; font-stretch: 118%; max-width: none; will-change: transform; }
+.svc-panel__num { margin: 0; align-self: start; font-size: clamp(6rem, 1rem + 28vw, 30rem); line-height: 1; letter-spacing: -0.06em; font-stretch: 118%; max-width: none; will-change: transform; }
 .svc-panel__body { display: grid; gap: 1.25rem; max-width: 46rem; align-self: end; container-type: inline-size; }
 .svc-panel__title { margin: 0; font-size: clamp(1.75rem, 9.4cqi, 6rem); line-height: 0.92; }
 .svc-panel__link { display: inline; }
@@ -21,7 +21,7 @@
 .svc-panel.on-ink .svc-panel__arrow svg { color: var(--ink-deep); }
 .svc-panel.on-ink .svc-panel__arrow { color: var(--lime); }
 .svc-panel__link:hover .svc-panel__arrow, .svc-panel__link:focus-visible .svc-panel__arrow { transform: translateX(0.18em) rotate(-45deg); }
-.svc-panel__text { margin: 0; font-size: clamp(1.125rem, 1rem + 0.5vw, 1.5rem); line-height: 1.45; font-weight: 500; max-width: 38ch; }
+.svc-panel__text { margin: 0; font-size: clamp(1rem, 0.9rem + 0.4vw, 1.375rem); line-height: 1.4; font-weight: 500; max-width: 38ch; }
 .svc-panel.on-ink .svc-panel__num { color: var(--lime); }
 .svc-panel.on-ink .svc-panel__title { color: var(--bone); }
 
@@ -32,7 +32,7 @@
 }
 
 /* Stack: sticky full-viewport panels, each sliding over the last. CSS only, so it works without JS. */
-@media (prefers-reduced-motion: no-preference) and (min-height: 620px) {
+@media (prefers-reduced-motion: no-preference) and (min-height: 700px) {
   .svc-head, .svc-panel { position: sticky; top: 0; height: 100svh; min-height: 0; }
 }
 
@@ -53,7 +53,7 @@
   .svc-panel.on-ink .svc-panel__art { grid-column: 1; }
   .svc-panel.on-ink .svc__in { grid-column: 2; }
   .svc-panel .svc__in { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; row-gap: 1.5rem; align-items: start; }
-  .svc-panel__num { font-size: clamp(7rem, 1rem + 20vw, 24rem); align-self: start; }
+  .svc-panel__num { font-size: min(clamp(6rem, 1rem + 17vw, 20rem), 26svh); align-self: start; }
   .svc-panel__body { align-self: end; }
 }
 @media (max-width: 899px) {

@@ -22,50 +22,52 @@ export function CareerPage() {
   // "You can email your resume at hr@elivatr.com": the visible address is linked as written.
   const m = /([\w.+-]+@[\w-]+\.[\w.-]+)/.exec(p2Text);
   return (
-    <main id="main" tabIndex={-1} className="pg">
-      <div className="pg-banner container-site">
-        <Image src={banner.path!} alt={banner.text ?? ""} width={banner.width!} height={banner.height!} sizes="(min-width:1920px) 1840px, 100vw" />
-      </div>
-
-      <header className="container-site grid-site pg-head">
-        <h1 className="text-display-lg col-span-4 md:col-span-9">{h1.text}</h1>
-        <div className="col-span-4 md:col-span-5 md:col-start-8 pg-career__intro">
-          <p className="text-lead">{p1.text}</p>
-          <p>
-            {m ? (
-              <>
-                {p2Text.slice(0, m.index)}
-                <a className="pg-link" href={mailHref(m[1]!)}>{m[1]}</a>
-                {p2Text.slice(m.index + m[1]!.length)}
-              </>
-            ) : (
-              p2Text
-            )}
-          </p>
+    <main id="main" tabIndex={-1} className="pg pg-under">
+      <header className="po on-lime">
+        <div className="container-site po__in">
+          <h1 className="display po__h po__h--xl">{h1.text}</h1>
+          <div className="pg-career__intro">
+            <p className="po__lead">{p1.text}</p>
+            <p>
+              {m ? (
+                <>
+                  {p2Text.slice(0, m.index)}
+                  <a className="pg-link" href={mailHref(m[1]!)}>{m[1]}</a>
+                  {p2Text.slice(m.index + m[1]!.length)}
+                </>
+              ) : (
+                p2Text
+              )}
+            </p>
+          </div>
         </div>
       </header>
+      <div className="pg-banner">
+        <Image src={banner.path!} alt={banner.text ?? ""} width={banner.width!} height={banner.height!} sizes="100vw" />
+      </div>
 
-      <div className="container-site grid-site pg-career">
-        <section className="col-span-4 md:col-span-7 md:col-start-6" aria-labelledby="ck-h">
-          <h2 id="ck-h" className="text-heading pg-contact__fh">{formH.text}</h2>
+      <section className="ps on-bone pg-career" aria-labelledby="ck-h">
+        <div className="container-site pg-career__grid">
+          <h2 id="ck-h" className="display pg-contact__fh">{formH.text}</h2>
           <CareerForm
             token={newFormToken("career")}
             labels={{ name: fields[0], email: fields[1], phone: fields[2], jobProfile: fields[3], resume, submit }}
           />
-        </section>
-      </div>
+        </div>
+      </section>
 
-      <section className="container-site pg-sec" aria-labelledby="bel-h">
-        <hr className="rule-bold" />
-        <h2 id="bel-h" className="text-display pg-sec__h">{beliefH.text}</h2>
-        <ul className="pg-beliefs">
-          {beliefs.map((b) => (
-            <li key={b[0]!.src}>
-              <h3 className="text-subheading">{b[0]!.text}</h3>
-              <p>{b[1]!.text}</p>
-            </li>
-          ))}
-        </ul>
+      <section className="ps on-ink" aria-labelledby="bel-h">
+        <div className="container-site">
+          <h2 id="bel-h" className="display ps__h">{beliefH.text}</h2>
+          <ul className="pg-beliefs">
+            {beliefs.map((b) => (
+              <li key={b[0]!.src}>
+                <h3 className="display pg-beliefs__h">{b[0]!.text}</h3>
+                <p>{b[1]!.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
     </main>
   );

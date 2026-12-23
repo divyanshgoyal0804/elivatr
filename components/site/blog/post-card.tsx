@@ -6,24 +6,23 @@ import type { PostCard } from "@/lib/posts/public";
 export function PostCardView({ post, readMore, archive }: { post: PostCard; readMore: string; archive?: { by: string; excerpt?: string } }) {
   const href = `/${post.slug}/`;
   return (
-    <article className="group relative flex flex-col gap-3">
-      <div className="flex items-center gap-3 text-small lowercase">
-        <span aria-hidden className="h-px w-8 bg-ink" />
-        <time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
-      </div>
-      {post.category ? <p className="text-small lowercase">{post.category.name}</p> : null}
-      {archive && post.author ? <p className="text-small lowercase">{archive.by} {post.author.name}</p> : null}
-      <h2 className="text-subheading capitalize">
-        <Link href={href} className="after:absolute after:inset-0">{post.title}</Link>
-      </h2>
+    <article className="pc">
       {post.coverMediaId ? (
-        <div className="aspect-[1.64] w-full overflow-hidden bg-ink/5">
+        <div className="pc__img">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/media/${post.coverMediaId}/`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+          <img src={`/media/${post.coverMediaId}/`} alt="" loading="lazy" decoding="async" />
         </div>
       ) : null}
-      <p className="text-body">{archive?.excerpt ?? post.excerpt}</p>
-      <span aria-hidden className="cta-button cta-button--outline mt-2 w-fit self-start group-hover:bg-ink group-hover:text-paper">{readMore}</span>
+      <div className="pc__meta lowercase">
+        <time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
+        {post.category ? <span>{post.category.name}</span> : null}
+        {archive && post.author ? <span>{archive.by} {post.author.name}</span> : null}
+      </div>
+      <h2 className="pc__title capitalize">
+        <Link href={href} className="pc__link">{post.title}</Link>
+      </h2>
+      <p className="pc__text">{archive?.excerpt ?? post.excerpt}</p>
+      <span aria-hidden className="cta-button pc__more">{readMore}</span>
     </article>
   );
 }

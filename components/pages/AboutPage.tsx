@@ -60,28 +60,31 @@ export function AboutPage() {
   const talkHref = sec("33d918b")[0]!.href!;
 
   return (
-    <main id="main" tabIndex={-1} className="pg">
-      <header className="pg-head container-site grid-site">
-        <h1 className="text-display-lg col-span-4 md:col-span-10">{txt(hero)}</h1>
-        <p className="text-lead pg-head__lead col-span-4 md:col-span-6 md:col-start-7">{txt(intro)}</p>
+    <main id="main" tabIndex={-1} className="pg pg-under">
+      <header className="po on-lime">
+        <div className="container-site po__in">
+          <h1 className="display po__h po__h--xl">{txt(hero)}</h1>
+          <p className="po__lead">{txt(intro)}</p>
+        </div>
       </header>
 
-      <section className="container-site pg-sec" aria-labelledby="beliefs-h">
-        <hr className="rule-bold" />
-        <h2 id="beliefs-h" className="text-display pg-sec__h">{txt(beliefsH)}</h2>
-        <ul className="pg-beliefs">
-          {beliefs.map((b) => (
-            <li key={b[0]!.src}>
-              <h3 className="text-subheading">{txt(b[0])}</h3>
-              <p>{txt(b[1])}</p>
-            </li>
-          ))}
-        </ul>
+      <section className="ps on-ink" aria-labelledby="beliefs-h">
+        <div className="container-site">
+          <h2 id="beliefs-h" className="display ps__h">{txt(beliefsH)}</h2>
+          <ul className="pg-beliefs">
+            {beliefs.map((b) => (
+              <li key={b[0]!.src}>
+                <h3 className="display pg-beliefs__h">{txt(b[0])}</h3>
+                <p>{txt(b[1])}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
-      <section className="container-site pg-sec" aria-labelledby="why-h">
-        <hr className="rule-bold" />
-        <h2 id="why-h" className="text-display pg-sec__h">{txt(whyH)}</h2>
+      <section className="ps on-bone" aria-labelledby="why-h">
+        <div className="container-site">
+        <h2 id="why-h" className="display ps__h">{txt(whyH)}</h2>
         <div className="grid-site pg-why">
           <figure id="image" className="col-span-4 md:col-span-5 pg-why__fig">
             {whyImgs.map((m) => {
@@ -92,26 +95,28 @@ export function AboutPage() {
           <ol className="col-span-4 md:col-span-6 md:col-start-7 pg-why__list">
             {why.map(([h, p], i) => (
               <li key={h.src}>
-                <h3 className="text-subheading">{h.href ? <a href={h.href}>{txt(h)}</a> : txt(h)}</h3>
+                <h3 className="display pg-why__h">{h.href ? <a href={h.href}>{txt(h)}</a> : txt(h)}</h3>
                 <p>{txt(p)}</p>
-                <svg className="pg-why__arrow" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" data-i={i}>
-                  <path d="M7 7l10 10M17 9v8H9" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                </svg>
+                <span className="pg-why__arrow" aria-hidden="true" data-i={i}>
+                  <svg viewBox="0 0 24 24" width="24" height="24"><path d="M7 7l10 10M17 9v8H9" fill="none" stroke="currentColor" strokeWidth="2.5" /></svg>
+                </span>
               </li>
             ))}
           </ol>
         </div>
+        </div>
       </section>
 
-      <section className="container-site pg-sec" aria-labelledby="stats-h">
-        <hr className="rule-bold" />
-        <h2 id="stats-h" className="text-display pg-sec__h">{txt(statsH)}</h2>
-        <Stats items={stats} />
+      <section className="ps on-lime" aria-labelledby="stats-h">
+        <div className="container-site">
+          <h2 id="stats-h" className="display ps__h">{txt(statsH)}</h2>
+          <Stats items={stats} />
+        </div>
       </section>
 
       <Testimonials heading={txt(tmH)} items={items} />
 
-      <div className="pg-talk">
+      <div className="pg-talk on-bone">
         <Link href={talkHref} className="pg-talk__link">
           <span className="pg-talk__track">
             {talk.map((t, i) => (

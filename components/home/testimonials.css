@@ -6,7 +6,7 @@
 .tm-slide { margin: 0 0 clamp(3rem, 6vw, 5rem); display: grid; gap: 1.5rem var(--gutter); grid-template-columns: auto 1fr; align-items: end; }
 .tm-slide__photo { grid-row: 1 / span 2; width: clamp(5.5rem, 4rem + 6vw, 10rem); height: clamp(5.5rem, 4rem + 6vw, 10rem); object-fit: cover; align-self: start; }
 .tm-slide__q { margin: 0; grid-column: 2; }
-.tm-slide__q p { max-width: 46ch; margin: 0; font-family: var(--font-display); font-weight: 600; font-stretch: 100%; font-size: clamp(1.5rem, 1rem + 2.4vw, 3.5rem); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance; }
+.tm-slide__q p { max-width: 60ch; margin: 0; font-family: var(--font-display); font-weight: 600; font-stretch: 100%; font-size: clamp(1.5rem, 1rem + 2.4vw, 3.5rem); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance; }
 .tm-slide__who { grid-column: 2; display: grid; gap: 0.2rem; }
 .tm-slide__name { font-family: var(--font-display); font-weight: 800; font-stretch: 112%; font-size: var(--text-subheading); letter-spacing: 0.02em; color: var(--lime); }
 .tm-slide__title { font-size: var(--text-small); font-weight: 600; opacity: 0.85; }
