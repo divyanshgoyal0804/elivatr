@@ -128,7 +128,7 @@ test("hero: the window opens into a full-bleed stage by scroll progress and the 
     await heroAt(page, f);
     seen.add(await activeAlt(page));
   }
-  expect(seen.size).toBeGreaterThanOrEqual(4); // every distinct hero artwork is reached by scrolling
+  expect(seen.size).toBe(await page.locator(".hero-slide").count()); // every hero artwork is reached by scrolling
   await heroAt(page, 0.1); // reversible
   expect(await activeAlt(page)).toBe(firstAlt);
   // buttons (keyboard path) move the scroll to the next artwork
@@ -145,9 +145,10 @@ test("hero: reduced motion shows the heading, the window and every artwork stati
   await page.goto("/");
   expect(await page.locator(".hero").evaluate((e) => e.getBoundingClientRect().height)).toBeLessThan(3600); // a plain page-height hero, not a pinned multi-screen runway (> 4.3 viewports)
   expect(await page.locator(".hero__pin").evaluate((e) => getComputedStyle(e).position)).toBe("relative");
-  await expect(page.locator(".hero__window img")).toBeVisible();
+  await expect(page.locator(".hero__window")).toBeVisible(); // an ink block between the words; the artwork itself is shown once, in the stage below
+  await expect(page.locator(".hero__window img")).toHaveCount(0);
   const n = await page.locator(".hero-slide").count();
-  expect(n).toBeGreaterThanOrEqual(4);
+  expect(n).toBeGreaterThanOrEqual(3);
   for (let i = 0; i < n; i++) await expect(page.locator(".hero-slide").nth(i)).toBeVisible();
   await expect(page.getByRole("button", { name: "Next image" })).toHaveCount(0);
   await ctx.close();
@@ -248,31 +249,58 @@ test("work: with reduced motion the artwork rests and no puck is shown", async (
   await ctx.close();
 });
 
-test("clients: marquee can be paused, is aria-hidden in its copy, and is a static wall under reduced motion", async ({ browser }) => {
+test("clients: logos drift and wrap (each logo exists once, no cloned track), can be paused, static wall under reduced motion", async ({ browser }) => {
   const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
   const page = await ctx.newPage();
   await page.goto("/");
-  const rail = page.locator(".clients__rail");
-  await expect(rail).toHaveAttribute("data-run", "on");
-  expect(await rail.evaluate((e) => getComputedStyle(e).animationName)).toBe("clients-run");
-  await expect(page.locator(".clients__list[aria-hidden=true] img")).toHaveCount(19);
-  await expect(page.locator(".clients__list:not([aria-hidden]) img")).toHaveCount(19);
+  const list = page.locator(".clients__list");
+  await expect(list).toHaveAttribute("data-run", "on");
+  await expect(page.locator(".clients__list img")).toHaveCount(19); // one copy only
+  await expect(page.locator(".clients [aria-hidden=true] img")).toHaveCount(0);
   await page.locator(".clients").scrollIntoViewIfNeeded();
+  await page.mouse.move(5, 5);
+  const xs = () => page.locator(".clients__tile").first().evaluate((e) => e.getBoundingClientRect().x);
+  const x1 = await xs();
+  await page.waitForTimeout(800);
+  expect(await xs()).not.toBe(x1); // moving
   await page.getByRole("button", { name: "Pause" }).click();
-  await expect(rail).toHaveAttribute("data-run", "paused");
-  expect(await rail.evaluate((e) => getComputedStyle(e).animationPlayState)).toBe("paused");
-  const x1 = await rail.evaluate((e) => e.getBoundingClientRect().x);
+  await page.mouse.move(5, 5);
+  await page.waitForTimeout(200);
+  const x2 = await xs();
   await page.waitForTimeout(700);
-  expect(await rail.evaluate((e) => e.getBoundingClientRect().x)).toBe(x1);
+  expect(await xs()).toBe(x2);
   await page.getByRole("button", { name: "Play" }).click();
+  // wrap: after enough time every tile is still within one rail length of the viewport, none lost
+  await page.waitForTimeout(500);
+  expect(await page.locator(".clients__tile").count()).toBe(19);
   await ctx.close();
   const rm = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1366, height: 900 } });
   const p2 = await rm.newPage();
   await p2.goto("/");
-  expect(await p2.locator(".clients__rail").evaluate((e) => getComputedStyle(e).animationName)).toBe("none");
   await expect(p2.locator(".clients__list img")).toHaveCount(19);
+  expect(await p2.locator(".clients__tile").first().evaluate((e) => getComputedStyle(e).transform)).toBe("none");
   await expect(p2.getByRole("button", { name: "Pause" })).toHaveCount(0);
   await rm.close();
+});
+
+test("testimonials: people without a photo get an aria-hidden monogram, never a repeated placeholder image", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator('img[src*="Default-profile"]')).toHaveCount(0);
+  const mono = page.locator(".tm-slide__mono");
+  expect(await mono.count()).toBe(4);
+  await expect(mono.first()).toHaveAttribute("aria-hidden", "true");
+  expect(await mono.allTextContents()).toEqual(["OS", "M", "D", "MS"]);
+  const photos = await page.locator(".tm-slide__photo:not(.tm-slide__mono)").evaluateAll((els) => els.map((e) => (e as HTMLImageElement).src));
+  expect(new Set(photos).size).toBe(photos.length);
+});
+
+test("services: every panel carries its own artwork, none of which appears elsewhere on the page", async ({ page }) => {
+  await page.goto("/");
+  const arts = await page.locator(".svc-panel__art img").evaluateAll((els) => els.map((e) => decodeURIComponent(new URL((e as HTMLImageElement).src).searchParams.get("url") ?? "")));
+  expect(arts.length).toBe(5);
+  expect(new Set(arts).size).toBe(5);
+  const all = await page.locator("img").evaluateAll((els) => els.map((e) => decodeURIComponent(new URL((e as HTMLImageElement).currentSrc || (e as HTMLImageElement).src, location.href).searchParams.get("url") ?? "")));
+  for (const a of arts) expect(all.filter((x) => x === a).length, a).toBe(1);
 });
 
 test("testimonials: keyboard operable (arrow keys on the group), one quote shown at a time", async ({ page }) => {

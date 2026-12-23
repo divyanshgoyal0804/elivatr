@@ -4472,9 +4472,10 @@
    "mediaMissing": [],
    "mediaExtra": [],
    "mediaChecked": 13,
-   "mediaOk": 12,
+   "mediaOk": 11,
    "headDiffs": [],
    "mediaDocumented": [
+    "2025-08-default-profile (img) — owner rule 2026-12-23: no repeated images. The generic placeholder avatar (used 4x on one page) is replaced by an aria-hidden monogram of the person's name",
     "2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")"
    ],
    "withinBlock": [
@@ -6762,7 +6763,14 @@
    "linksChecked": 70,
    "linksOk": 70,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-slide-1 (img)",
+    "2024-03-slide-10 (img)",
+    "2024-03-slide-5 (img)",
+    "2024-03-13-100 (img)",
+    "2024-03-slide-2-1 (img)",
+    "2024-03-slide-4 (img)"
+   ],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],
@@ -8739,7 +8747,12 @@
    "linksChecked": 67,
    "linksOk": 67,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)",
+    "2026-11-whatsapp-image-2026-11-04-at-03.57.34 (img)",
+    "2026-11-whatsapp-image-2026-11-04-at-22.02.54 (img)",
+    "2026-12-whatsapp-image-2026-12-12-at-1.15.40-pm (img)"
+   ],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],
@@ -9402,11 +9415,18 @@
    "linksChecked": 61,
    "linksOk": 61,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-slide-1 (img)",
+    "2025-08-fineart-2 (img)",
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)",
+    "2024-03-slide-5 (img)",
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)"
+   ],
    "mediaChecked": 38,
-   "mediaOk": 37,
+   "mediaOk": 36,
    "headDiffs": [],
    "mediaDocumented": [
+    "2025-08-default-profile (img) — owner rule 2026-12-23: no repeated images. The generic placeholder avatar (used 4x on one page) is replaced by an aria-hidden monogram of the person's name",
     "2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")"
    ],
    "withinBlock": [
@@ -10136,7 +10156,14 @@
    "linksChecked": 72,
    "linksOk": 72,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2025-08-chandigarh-sweets-2 (img)",
+    "2025-08-nasha-nawab (img)",
+    "2025-08-fineart-2 (img)",
+    "2026-02-blum_strawberry_ice_cream_packaging_design_company_in_delhincr_india (img)",
+    "2026-02-blum_ice_cream_blueberry_packaging_design-branding_project_in_delhincr_india (img)",
+    "2025-08-elivatr_creative_agency_noida_delhi_ncr (img)"
+   ],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],
@@ -11250,7 +11277,11 @@
    "linksChecked": 67,
    "linksOk": 67,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)",
+    "2026-12-whatsapp-image-2026-12-12-at-1.15.40-pm (img)",
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.57 (img)"
+   ],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],
@@ -11634,7 +11665,10 @@
    "linksChecked": 70,
    "linksOk": 70,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)",
+    "2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)"
+   ],
    "mediaChecked": 3,
    "mediaOk": 3,
    "headDiffs": [],
@@ -14116,7 +14150,10 @@
    "linksChecked": 68,
    "linksOk": 68,
    "mediaMissing": [],
-   "mediaExtra": [],
+   "mediaExtra": [
+    "2024-03-13-100 (img)",
+    "2026-11-whatsapp-image-2026-11-04-at-03.57.35-1 (img)"
+   ],
    "mediaChecked": 2,
    "mediaOk": 2,
    "headDiffs": [],

@@ -123,6 +123,32 @@ test("service pages: anchors resolve, SMM FAQ present", async ({ page }) => {
   expect(await page.locator("details").count()).toBeGreaterThanOrEqual(5);
 });
 
+test("service pages: services1 / services2 at most once each, every other image distinct, topics alternate bone and ink fields", async ({ page }) => {
+  for (const path of ["/packaging-design/", "/brand-identity/", "/website-development/", "/social-media-marketing/", "/seo/", "/google-meta-ads/"]) {
+    await page.goto(path);
+    const srcs = await page.locator("main img").evaluateAll((els) => els.map((e) => decodeURIComponent(new URL((e as HTMLImageElement).src).searchParams.get("url") ?? "")));
+    expect(new Set(srcs).size, path).toBe(srcs.length);
+    for (const f of ["services1", "services2"]) expect(srcs.filter((x) => x.includes(f)).length, `${path} ${f}`).toBeLessThanOrEqual(1);
+    const fields = await page.locator(".sp-topic").evaluateAll((els) => els.map((e) => (e.classList.contains("on-ink") ? "ink" : "bone")));
+    fields.forEach((f, i) => expect(f).toBe(i % 2 === 0 ? "bone" : "ink"));
+    expect(await page.locator(".pg-topic, hr.rule-bold").count()).toBe(0); // none of the old hairline layout
+  }
+});
+
+test("project pages: lime opener, each image once, icon-only next-project arrow loops through all seven", async ({ page }) => {
+  const order = ["/blum-ice-cream/", "/chandigarh-sweets-packging-design/", "/fineart-packaging-design/", "/nasha-nawab-whisky-packging-design/", "/saldah-ad-whisky-packaging/", "/saldah-whisky-packging-design/", "/whisky-packging-design/"];
+  await page.goto(order[0]!);
+  for (let i = 0; i < order.length; i++) {
+    await expect(page.locator(".pj-head")).toHaveCSS("background-color", "rgb(193, 249, 21)");
+    const next = page.getByRole("navigation", { name: "Next project" }).getByRole("link");
+    expect((await next.innerText()).trim()).toBe(""); // icon only: no new copy
+    expect(await next.getAttribute("aria-label")).toBeTruthy();
+    await expect(next).toHaveAttribute("href", order[(i + 1) % order.length]!);
+    await next.click();
+    await expect(page).toHaveURL(new RegExp(order[(i + 1) % order.length]!.replaceAll("/", "\\/") + "$"));
+  }
+});
+
 test("contact page: original actions with hrefs from visible text, no placeholders", async ({ page }) => {
   await page.goto("/contact/");
   const main = page.locator("main");
