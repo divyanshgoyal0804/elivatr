@@ -10,8 +10,8 @@
 | Check | Count |
 | --- | ---: |
 | Manifest blocks compared (visible, text, built routes) | 1640 |
-| … matched as a rendered block | 1613 |
-| … matched inside a differently-structured block (text present, block boundaries differ) | 27 |
+| … matched as a rendered block | 1612 |
+| … matched inside a differently-structured block (text present, block boundaries differ) | 28 |
 | **… missing from new site** | **0** |
 | CSS-hidden source blocks also present on new site | 763 |
 | CSS-hidden source blocks absent on new site (excluded, listed in the JSON) | 626 |
@@ -44,7 +44,7 @@
 | contact | /contact/ | 200 | 105 | 43 | 43 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
 | fineart-packaging-design | /fineart-packaging-design/ | 200 | 84 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | google-meta-ads | /google-meta-ads/ | 200 | 157 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
-| home | / | 200 | 293 | 125 | 123 | 2 | 0 | 15/0 | 0/6 | 0 | 0/0 |
+| home | / | 200 | 293 | 125 | 122 | 3 | 0 | 15/0 | 0/6 | 0 | 0/0 |
 | how-to-choose-the-right-social-media-marketing-agency-in-noida | /how-to-choose-the-right-social-media-marketing-agency-in-noida/ | 200 | 226 | 151 | 150 | 1 | 0 | 29/0 | 0/1 | 1 | 0/0 |
 | nasha-nawab-whisky-packging-design | /nasha-nawab-whisky-packging-design/ | 200 | 82 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | packaging-design | /packaging-design/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
@@ -840,6 +840,7 @@ None.
 - **blog** "September 25, 2026Social Media Marketing"
 - **category--social-media-marketing** "December 12, 2026Social Media Marketingby Elivatr"
 - **category--social-media-marketing** "September 25, 2026Social Media Marketingby Elivatr Creative Agency"
+- **home** "Elevating startups and growing businesses"
 - **home** "December 12, 2026Social Media Marketing"
 - **home** "+91 9310766684 hello@elivatr.com"
 - **how-to-choose-the-right-social-media-marketing-agency-in-noida** "Social Media Marketing Social Media Marketing Agency in Noida"

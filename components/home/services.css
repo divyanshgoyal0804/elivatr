@@ -25,6 +25,7 @@
 .svc-panel.on-ink .svc-panel__num { color: var(--lime); }
 .svc-panel.on-ink .svc-panel__title { color: var(--bone); }
 
+@media (max-width: 899px) { .svc-panel__num { font-size: 44vw; } }
 @media (min-width: 900px) {
   .svc-panel .svc__in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto; column-gap: var(--gutter); align-items: end; }
   .svc-panel__num { align-self: end; }

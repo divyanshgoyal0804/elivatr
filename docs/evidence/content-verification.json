@@ -8752,8 +8752,8 @@
    "status": 200,
    "manifestTotal": 293,
    "compared": 125,
-   "matchedExact": 123,
-   "matchedWithinBlock": 2,
+   "matchedExact": 122,
+   "matchedWithinBlock": 3,
    "missing": [],
    "excluded": {
     "no text": [
@@ -9410,6 +9410,7 @@
     "2025-06-robin-spielmann-591331-unsplash (background) — decorative stock Unsplash section background (REPORT §gaps: \"imported as a source asset only; flag for design before reuse\")"
    ],
    "withinBlock": [
+    "Elevating startups and growing businesses",
     "December 12, 2026Social Media Marketing",
     "+91 9310766684 hello@elivatr.com"
    ]
