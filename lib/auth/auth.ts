@@ -5,6 +5,7 @@ import { nextCookies } from "better-auth/next-js";
 import { getDb } from "@/lib/db/client";
 import { getEnv } from "@/lib/env";
 import * as schema from "@/lib/db/schema";
+import { storeKind } from "@/lib/forms/store-config";
 
 export const MIN_PASSWORD_LENGTH = 12;
 
@@ -27,10 +28,14 @@ function create() {
     secret: env.BETTER_AUTH_SECRET,
     baseURL: env.BETTER_AUTH_URL,
     // Better Auth's built-in limiter stays ON everywhere except the isolated e2e server (several specs sign in at once).
-    ...(process.env.E2E_DISABLE_AUTH_RATE_LIMIT === "1" && isTestDatabase(process.env.DATABASE_URL) ? { rateLimit: { enabled: false } } : {}),
+    // Counters live in memory by default (local dev, tests). On serverless every cold instance would start empty, so when a shared
+    // store is configured (see lib/forms/store-config.ts) they are kept in the `rate_limit` table of the same database.
+    ...(process.env.E2E_DISABLE_AUTH_RATE_LIMIT === "1" && isTestDatabase(process.env.DATABASE_URL)
+      ? { rateLimit: { enabled: false } }
+      : storeKind() === "memory" ? {} : { rateLimit: { storage: "database" as const } }),
     database: drizzleAdapter(getDb(), {
       provider: "pg",
-      schema: { user: schema.user, session: schema.session, account: schema.account, verification: schema.verification },
+      schema: { user: schema.user, session: schema.session, account: schema.account, verification: schema.verification, rateLimit: schema.rateLimit },
     }),
     emailAndPassword: {
       enabled: true,

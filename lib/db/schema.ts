@@ -201,3 +201,25 @@ export const redirects = pgTable("redirects", {
 
 export type Post = typeof posts.$inferSelect;
 export type Media = typeof media.$inferSelect;
+
+/* ---------- Shared abuse-control state (serverless: memory is per instance, so these live in Postgres) ---------- */
+/** Better Auth's database rate-limit store (`rateLimit.storage: "database"`); column set is dictated by Better Auth. */
+export const rateLimit = pgTable("rate_limit", {
+  id: text("id").primaryKey(),
+  key: text("key").notNull().unique(),
+  count: integer("count").notNull(),
+  lastRequest: bigint("last_request", { mode: "number" }).notNull(),
+});
+
+/** Fixed-window counters for the public forms (lib/forms/shared-store.ts). Rows are pruned once expired. */
+export const formRateLimits = pgTable("form_rate_limits", {
+  key: text("key").primaryKey(),
+  count: integer("count").notNull(),
+  expiresAt: bigint("expires_at", { mode: "number" }).notNull(),
+});
+
+/** Single-use form token nonces (replay protection). Rows are pruned once expired. */
+export const formNonces = pgTable("form_nonces", {
+  nonce: text("nonce").primaryKey(),
+  expiresAt: bigint("expires_at", { mode: "number" }).notNull(),
+});

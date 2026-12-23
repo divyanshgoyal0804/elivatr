@@ -10,7 +10,10 @@ const g = globalThis as unknown as { __elivatrDb?: Db; __elivatrPg?: ReturnType<
 /** Single lazily-created drizzle instance (cached on globalThis so dev HMR does not leak pools). */
 export function getDb(): Db {
   if (!g.__elivatrDb) {
-    g.__elivatrPg = postgres(getEnv().DATABASE_URL, { max: 10 });
+    // Serverless: every warm instance holds its own pool, so keep it small there (DB_POOL_MAX overrides). Behind a transaction-mode pooler
+    // that lacks protocol-level prepared statements (Supabase :6543, older PgBouncer) set DB_PREPARE=false.
+    const max = Number(process.env.DB_POOL_MAX) > 0 ? Number(process.env.DB_POOL_MAX) : process.env.VERCEL ? 3 : 10;
+    g.__elivatrPg = postgres(getEnv().DATABASE_URL, { max, prepare: process.env.DB_PREPARE !== "false" });
     g.__elivatrDb = drizzle(g.__elivatrPg, { schema });
   }
   return g.__elivatrDb;
