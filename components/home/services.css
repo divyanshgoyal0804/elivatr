@@ -35,3 +35,32 @@
 @media (prefers-reduced-motion: no-preference) and (min-height: 620px) {
   .svc-head, .svc-panel { position: sticky; top: 0; height: 100svh; min-height: 0; }
 }
+
+/* Each panel carries one distinct artwork, full-bleed to the panel edge; the copy sits on the other half. */
+.svc-panel { display: grid; }
+.svc-panel > * { grid-area: 1 / 1; }
+.svc-panel__art { position: relative; z-index: 0; overflow: hidden; }
+.svc-panel__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.svc-panel .svc__in { position: relative; z-index: 1; }
+@media (min-width: 900px) {
+  .svc-panel { grid-template-columns: 1fr 1fr; }
+  .svc-panel > * { grid-area: 1 / 1; }
+  .svc-panel .svc__in { padding-inline: var(--gutter); max-width: none; }
+  .svc-panel.on-lime .svc__in, .svc-panel.on-lime .svc-panel__art { }
+  /* lime panels: copy left, art right; ink panels: art left, copy right */
+  .svc-panel.on-lime .svc-panel__art { grid-column: 2; }
+  .svc-panel.on-lime .svc__in { grid-column: 1; }
+  .svc-panel.on-ink .svc-panel__art { grid-column: 1; }
+  .svc-panel.on-ink .svc__in { grid-column: 2; }
+  .svc-panel .svc__in { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; row-gap: 1.5rem; align-items: start; }
+  .svc-panel__num { font-size: clamp(7rem, 1rem + 20vw, 24rem); align-self: start; }
+  .svc-panel__body { align-self: end; }
+}
+@media (max-width: 899px) {
+  .svc-panel { grid-template-rows: 30svh 1fr; }
+  .svc-panel__art { grid-area: 1 / 1; }
+  .svc-panel .svc__in { grid-area: 2 / 1; padding-top: 1rem; row-gap: 0.75rem; }
+  .svc-panel .svc__in { padding-block-start: 1rem; }
+  .svc-panel__num { font-size: min(26vw, 6.5rem); }
+}
+@media (prefers-reduced-motion: reduce), (max-height: 619px) { .svc-panel__art { min-height: 24rem; } }

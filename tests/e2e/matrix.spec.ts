@@ -285,6 +285,10 @@ test.describe("console, images, layout shift", () => {
         await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => undefined);
         // networkidle is not reached on archive pages under load (link prefetches), so also wait for React to have attached.
         await page.waitForFunction(() => Object.keys(document).some((k) => k.startsWith("__reactContainer")) || Object.keys(document.body.firstElementChild ?? {}).some((k) => k.startsWith("__react")), undefined, { timeout: 20_000 }).catch(() => undefined);
+        // Root cause of the old #418 flake (confirmed in a dev build, whose diff lists only `loading="lazy"` vs `"eager"`): this test
+        // flips `img.loading` on SSR'd images while React is still hydrating. Lenis starts from an effect, i.e. after the root has
+        // hydrated, so its `lenis` class on <html> is a reliable "hydration finished" signal on every public route.
+        await page.waitForFunction(() => document.documentElement.classList.contains("lenis"), undefined, { timeout: 20_000 }).catch(() => undefined);
         await page.waitForTimeout(400);
         // force lazy images, scroll through, then require every <img> decoded
         await page.evaluate(async () => {

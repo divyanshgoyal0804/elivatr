@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import gsap from "gsap";
@@ -18,7 +19,9 @@ const STACK_Q = "(min-height: 620px) and (prefers-reduced-motion: no-preference)
  * over the one before it. The stacking itself is CSS `position: sticky` (works with no JS); GSAP adds depth:
  * the covered panel recedes and each numeral settles into place.
  */
-export function Services({ heading, panels }: { heading: string; panels: ServicePanel[] }) {
+type Panel = ServicePanel & { art?: { path: string; width: number; height: number } | null };
+
+export function Services({ heading, panels }: { heading: string; panels: Panel[] }) {
   const root = useRef<HTMLDivElement>(null);
 
   useGSAP(
@@ -91,6 +94,11 @@ export function Services({ heading, panels }: { heading: string; panels: Service
       </div>
       {panels.map((p, i) => (
         <article key={p.number} className={`svc-panel ${i % 2 === 0 ? "on-lime" : "on-ink"}`}>
+          {p.art ? (
+            <div className="svc-panel__art">
+              <Image src={p.art.path} alt="" width={p.art.width} height={p.art.height} sizes="(min-width: 900px) 50vw, 100vw" />
+            </div>
+          ) : null}
           <div className="svc__in container-site">
             <p className="svc-panel__num display">{p.number}</p>
             <div className="svc-panel__body">

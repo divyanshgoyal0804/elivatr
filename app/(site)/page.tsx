@@ -10,6 +10,15 @@ import { ContactCta } from "@/components/home/ContactCta";
 import type { Metadata } from "next";
 import { getBlogCardRules, getHome, getPageSeo, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 
+/** One real Elivatr artwork per service panel. None of these files appears anywhere else on the home page (no repeated images). */
+const SERVICE_PANEL_ART: Record<string, { path: string; width: number; height: number }> = {
+  "/brand-identity/": { path: "/media/source/2024-03-Slide-1.webp", width: 1600, height: 900 },
+  "/packaging-design/": { path: "/media/source/2025-08-Fineart-2.webp", width: 1550, height: 850 },
+  "/social-media-marketing/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.webp", width: 1536, height: 1024 },
+  "/website-development/": { path: "/media/source/2024-03-Slide-5.webp", width: 1600, height: 900 },
+  "/google-meta-ads/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.webp", width: 1536, height: 1024 },
+};
+
 export const dynamic = "force-dynamic"; // blog data is read per request (tagged unstable_cache)
 
 export function generateMetadata(): Metadata {
@@ -59,7 +68,7 @@ export default function Home() {
         linkHref={home.core.link.href}
       />
       <section id="services" className="svc" aria-labelledby="services-heading">
-        <Services heading={services.heading} panels={services.panels} />
+        <Services heading={services.heading} panels={services.panels.map((p) => ({ ...p, art: SERVICE_PANEL_ART[p.href] ?? null }))} />
       </section>
       <Work
         heading={home.work.heading.text}
