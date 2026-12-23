@@ -10,6 +10,15 @@ const bricolage = localFont({
   weight: "200 800",
   display: "swap",
 });
+// Display face: Archivo, variable on weight AND width (wdth 62–125). The width axis carries the expanded caps of the site.
+const archivo = localFont({
+  src: "./fonts/archivo-latin-wdth-normal.woff2",
+  variable: "--font-archivo",
+  weight: "100 900",
+  display: "swap",
+  adjustFontFallback: "Arial",
+  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
+});
 const hanken = localFont({
   src: "./fonts/hanken-grotesk-latin-wght-normal.woff2",
   variable: "--font-hanken",
@@ -24,7 +33,11 @@ export function generateMetadata(): Metadata {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${hanken.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${bricolage.variable} ${archivo.variable} ${hanken.variable}`}>
+      <head>
+        {/* Sets the "js" class before first paint so pinned / scroll-driven layouts (hero, services) never shift after hydration. No JS: plain stacked layout. */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
       <body>{children}</body>
     </html>
   );
