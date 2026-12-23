@@ -77,9 +77,11 @@
 .pg-contact__call { margin: 0; }
 .pg-contact__form { padding: clamp(3rem, 7vw, 7rem) var(--gutter); }
 .pg-contact__form > * { max-width: 64rem; margin-inline: auto; }
+.pg-contact__form > .pg-contact__fh { margin: 0 auto clamp(1.5rem, 3vw, 2.5rem); }
 .pg-contact__fh { margin: 0 0 clamp(1.5rem, 3vw, 2.5rem); font-size: clamp(1.75rem, 0.9rem + 2.6vw, 3.5rem); line-height: 1; font-stretch: 112%; }
 .pg-career { padding-block: clamp(3rem, 7vw, 7rem); }
-.pg-career__grid { display: grid; gap: 1rem; max-width: 56rem; }
+.pg-career__grid { display: grid; gap: 1rem; }
+.pg-career__grid > * { max-width: 56rem; width: 100%; margin-inline: auto; }
 .pg-career__intro { display: grid; gap: 1rem; align-content: end; }
 .pg-career__intro p { margin: 0; }
 .pg-link { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; font-weight: 700; }

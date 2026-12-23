@@ -16,7 +16,7 @@
 | CSS-hidden source blocks also present on new site | 763 |
 | CSS-hidden source blocks absent on new site (excluded, listed in the JSON) | 626 |
 | **New-site wording not in manifest (unexplained)** | **0** |
-| New-site wording explained (system text etc.) | 40 |
+| New-site wording explained (system text etc.) | 51 |
 | Links checked / ok / differing | 1336 / 1325 / 11 |
 | … differing and NOT a documented mapping | 0 |
 | Media (source files) checked / present / missing | 130 / 125 / 0 |
@@ -35,23 +35,23 @@
 | author--elivatr | /author/elivatr/ | 200 | 228 | 38 | 37 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | author--thegauravpy | /author/thegauravpy/ | 200 | 278 | 38 | 37 | 1 | 0 | 30/141 | 0/1 | 0 | 0/0 |
 | blog | /blog/ | 200 | 92 | 28 | 26 | 2 | 0 | 23/0 | 0/6 | 0 | 0/0 |
-| blum-ice-cream | /blum-ice-cream/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| blum-ice-cream | /blum-ice-cream/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | brand-identity | /brand-identity/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/6 |
 | career | /career/ | 200 | 99 | 38 | 38 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
 | case-studies | /case-studies/ | 200 | 93 | 23 | 23 | 0 | 0 | 25/2 | 0/1 | 0 | 0/0 |
 | category--social-media-marketing | /category/social-media-marketing/ | 200 | 233 | 42 | 40 | 2 | 0 | 30/114 | 0/1 | 0 | 0/0 |
-| chandigarh-sweets-packging-design | /chandigarh-sweets-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| chandigarh-sweets-packging-design | /chandigarh-sweets-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | contact | /contact/ | 200 | 105 | 43 | 43 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
-| fineart-packaging-design | /fineart-packaging-design/ | 200 | 84 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| fineart-packaging-design | /fineart-packaging-design/ | 200 | 84 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | google-meta-ads | /google-meta-ads/ | 200 | 157 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/4 |
 | home | / | 200 | 293 | 125 | 122 | 3 | 0 | 15/0 | 0/6 | 0 | 0/5 |
 | how-to-choose-the-right-social-media-marketing-agency-in-noida | /how-to-choose-the-right-social-media-marketing-agency-in-noida/ | 200 | 226 | 151 | 150 | 1 | 0 | 29/0 | 0/1 | 1 | 0/0 |
-| nasha-nawab-whisky-packging-design | /nasha-nawab-whisky-packging-design/ | 200 | 82 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| nasha-nawab-whisky-packging-design | /nasha-nawab-whisky-packging-design/ | 200 | 82 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
 | packaging-design | /packaging-design/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/6 |
 | portfolio-item--about-intraglobe | /portfolio-item/about-intraglobe/ | 200 | 110 | 41 | 41 | 0 | 0 | 23/0 | 0/1 | 3 | 0/0 |
 | privacy-policy | /privacy-policy/ | 200 | 113 | 48 | 48 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
-| saldah-ad-whisky-packaging | /saldah-ad-whisky-packaging/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
-| saldah-whisky-packging-design | /saldah-whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
+| saldah-ad-whisky-packaging | /saldah-ad-whisky-packaging/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/0 |
+| saldah-whisky-packging-design | /saldah-whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/1 |
 | seo | /seo/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/3 |
 | social-media-marketing | /social-media-marketing/ | 200 | 197 | 80 | 80 | 0 | 0 | 30/0 | 0/1 | 0 | 0/2 |
 | social-media-marketing-agency-in-noida-2 | /social-media-marketing-agency-in-noida-2/ | 200 | 294 | 171 | 170 | 1 | 0 | 36/0 | 0/1 | 7 | 0/0 |
@@ -59,8 +59,8 @@
 | tag--social-media-marketing-agency-in-noida | /tag/social-media-marketing-agency-in-noida/ | 200 | 227 | 38 | 37 | 1 | 0 | 30/114 | 0/1 | 0 | 0/0 |
 | terms-of-service | /terms-of-service/ | 200 | 132 | 67 | 67 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
 | website-development | /website-development/ | 200 | 159 | 68 | 68 | 0 | 0 | 23/0 | 0/1 | 0 | 0/2 |
-| whisky-packging-design | /whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/1 | 0 | 0/0 |
-| work | /work/ | 200 | 109 | 24 | 24 | 0 | 0 | 29/0 | 0/1 | 0 | 0/0 |
+| whisky-packging-design | /whisky-packging-design/ | 200 | 83 | 21 | 21 | 0 | 0 | 23/0 | 0/2 | 0 | 0/1 |
+| work | /work/ | 200 | 109 | 24 | 24 | 0 | 0 | 29/0 | 0/6 | 0 | 0/0 |
 
 ## Exclusions (counts by category, every page)
 
@@ -153,6 +153,18 @@ None.
   - "Search" (blog)
   - "Tags" (blog)
   - "keywords..." (blog)
+- **lead ruling 2026-12-23: project titles on /work/ tiles and next-project bands, verbatim from the project page** (11):
+  - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (blum-ice-cream)
+  - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (chandigarh-sweets-packging-design)
+  - "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR" (fineart-packaging-design)
+  - "Whisky Label Design and Premium Liquor Packaging" (nasha-nawab-whisky-packging-design)
+  - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (saldah-ad-whisky-packaging)
+  - "Ice Cream Packaging Design & Branding Project in India" (whisky-packging-design)
+  - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (work)
+  - "Luxury Whisky Label & Bottle Packaging Design Company in Delhi NCR" (work)
+  - "Product Packaging Design for Acrylic Paint Box – Delhi NCR Branding Agency" (work)
+  - "FMCG Food Packaging Design Company in Delhi NCR Bhujia Pouch Design" (work)
+  - "Ice Cream Packaging Design & Branding Project in India" (work)
 - **visually-hidden accessible name (screen-reader only; text traced to /saldah-whisky-packging-design/ heading)** (1):
   - "Premium Whisky Packaging Design and Label Branding for Alcohol Beverage Brand" (home)
 - **visually-hidden accessible name (screen-reader only; text traced to /nasha-nawab-whisky-packging-design/ heading)** (1):
@@ -180,13 +192,16 @@ None.
 
 ## (d) Media
 
+- **blum-ice-cream** extra (not in source): 2025-07-chandigarh-sweets (img)
 - **brand-identity** extra (not in source): 2024-03-slide-1 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-10 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-5 (img)
 - **brand-identity** extra (not in source): 2024-03-13-100 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-2-1 (img)
 - **brand-identity** extra (not in source): 2024-03-slide-4 (img)
+- **chandigarh-sweets-packging-design** extra (not in source): 2025-07-fineart (img)
 - **contact** extra (not in source): embed (iframe)
+- **fineart-packaging-design** extra (not in source): 2025-07-nasha-nawab-2 (img)
 - **google-meta-ads** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)
 - **google-meta-ads** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-03.57.34 (img)
 - **google-meta-ads** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-22.02.54 (img)
@@ -196,12 +211,14 @@ None.
 - **home** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)
 - **home** extra (not in source): 2024-03-slide-5 (img)
 - **home** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57-1 (img)
+- **nasha-nawab-whisky-packging-design** extra (not in source): 2025-08-saldah-ad-1 (img)
 - **packaging-design** extra (not in source): 2025-08-chandigarh-sweets-2 (img)
 - **packaging-design** extra (not in source): 2025-08-nasha-nawab (img)
 - **packaging-design** extra (not in source): 2025-08-fineart-2 (img)
 - **packaging-design** extra (not in source): 2026-02-blum_strawberry_ice_cream_packaging_design_company_in_delhincr_india (img)
 - **packaging-design** extra (not in source): 2026-02-blum_ice_cream_blueberry_packaging_design-branding_project_in_delhincr_india (img)
 - **packaging-design** extra (not in source): 2025-08-elivatr_creative_agency_noida_delhi_ncr (img)
+- **saldah-whisky-packging-design** extra (not in source): 2025-08-elivatr_creative_marketing_agency_delhi_ncr (img)
 - **seo** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.56-1 (img)
 - **seo** extra (not in source): 2026-12-whatsapp-image-2026-12-12-at-1.15.40-pm (img)
 - **seo** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.57 (img)
@@ -209,6 +226,7 @@ None.
 - **social-media-marketing** extra (not in source): 2024-03-whatsapp-image-2026-09-18-at-17.41.55 (img)
 - **website-development** extra (not in source): 2024-03-13-100 (img)
 - **website-development** extra (not in source): 2026-11-whatsapp-image-2026-11-04-at-03.57.35-1 (img)
+- **whisky-packging-design** extra (not in source): 2026-02-blum_ice_cream_blueberry_packaging_design-branding_project_in_delhincr_india (img)
 
 ## (a3) CSS-hidden source blocks not present on the new site (excluded: hidden in the source too – responsive/animation duplicates, closed menus, tab/hover states)
 
