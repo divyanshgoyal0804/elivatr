@@ -36,3 +36,6 @@ FORM: the category standard (an award-grade agency studio site), pinned by the u
 seed: 287c8aa63605691c (roll overridden by the user's pin: canon)
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+
+Nav adaptation (lead ruling 2026-12-23): desktop keeps the full source nav links beside the wordmark and call pill, because PRODUCT.md's visitors check work, services, proof and contact directly; phones use the menu button.
