@@ -81,6 +81,16 @@ export function EditorShell({ post }: { post: EditorPost }) {
   const statusRef = useRef(status);
   statusRef.current = status;
 
+  // Enter / ArrowDown in the title moves to the body. If the Tiptap view is not mounted yet the move is queued and any printable keys
+  // typed meanwhile are buffered, then replayed into the body once it mounts (nothing lands in the title, nothing is lost).
+  const bodyFocus = useRef<{ buffer: string } | null>(null);
+  const flushBodyFocus = useCallback((ed: Editor) => {
+    const q = bodyFocus.current;
+    if (!q || ed.isDestroyed || !ed.isInitialized) return;
+    bodyFocus.current = null;
+    ed.chain().focus("start").run();
+    if (q.buffer) ed.commands.insertContent(q.buffer);
+  }, []);
   const editor = useEditor({
     extensions: createExtensions({ placeholder: "Start writing…", mediaNodes: [...clientMediaNodes(), MediaClient] }),
     content: post.doc,
@@ -103,6 +113,7 @@ export function EditorShell({ post }: { post: EditorPost }) {
       if (excerptTimer.current) clearTimeout(excerptTimer.current);
       excerptTimer.current = setTimeout(() => setDerivedExcerpt(deriveExcerpt(ed.getJSON())), 400);
     },
+    onCreate: ({ editor: ed }) => flushBodyFocus(ed),
     onFocus: () => setEditorFocused(true),
     onBlur: () => { setEditorFocused(false); void saveRef.current?.flushNow(); },
   });
@@ -348,7 +359,14 @@ export function EditorShell({ post }: { post: EditorPost }) {
             onKeyDown={(e) => {
               if (e.key === "Enter" || (e.key === "ArrowDown" && e.currentTarget.selectionStart === e.currentTarget.value.length)) {
                 e.preventDefault();
-                editor.chain().focus("start").run();
+                if (editor.isInitialized && editor.view?.dom?.isConnected) editor.chain().focus("start").run();
+                else {
+                  bodyFocus.current = { buffer: "" };
+                  requestAnimationFrame(() => flushBodyFocus(editor)); // fallback if onCreate already fired
+                }
+              } else if (bodyFocus.current && e.key.length === 1 && !e.metaKey && !e.ctrlKey && !e.altKey) {
+                e.preventDefault();
+                bodyFocus.current.buffer += e.key;
               }
             }}
           />
