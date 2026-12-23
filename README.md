@@ -40,6 +40,12 @@ Notes
 - Data persists in Docker volumes `pgdata` and `miniodata`. `docker compose down -v` deletes them.
 - `docker compose ps` should show postgres and minio `healthy`; the one-shot `minio-init` creates the private bucket `elivatr-media`.
 
+## After pulling
+
+Run `npm ci && npm run db:migrate` whenever `package-lock.json` or `drizzle/` changed. A database that is behind the code does not fail loudly: for example, a dev database left at an old migration made every `/media/` request return 500.
+
+`npm run dev` has a `predev` hook that runs `drizzle-kit migrate` first, so a normal dev start applies pending migrations for you. It uses the `DATABASE_URL` from `.env.local` / `.env` (or your shell), the same database `next dev` will use, and nothing else. `build`, `start` and the e2e suite do not run it; the e2e suite migrates only its own `elivatr_test` database (`tests/e2e/global-setup.ts`). In production, run `npm run db:migrate` as a deploy step (see `docs/production.md`).
+
 ## Scripts
 
 | Command | What it does |

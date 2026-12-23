@@ -1,6 +1,6 @@
 # Production guide
 
-Deploying is out of scope of this repository's tests; this is what the app needs. Build once (`npm run build`) and serve with `npm start` (Node 24) behind a TLS-terminating reverse proxy. No database is needed at build time (`DATABASE_URL=… npm run build` succeeds with an unreachable database); everything runtime-validated is read lazily.
+Deploying is out of scope of this repository's tests; this is what the app needs. Build once (`npm run build`) and serve with `npm start` (Node 24) behind a TLS-terminating reverse proxy. No database is needed at build time (`DATABASE_URL=… npm run build` succeeds with an unreachable database), but `SITE_URL` must be set when you run `npm run build`: the root layout uses it as `metadataBase` (absolute canonicals and `og:image`), validated by `getSiteUrl()` in `lib/env.ts`. The other runtime variables are read lazily.
 
 ## Environment variables
 
@@ -63,7 +63,7 @@ Empty values are treated as unset.
 - Uploads are verified server-side (magic bytes, size, ffprobe for video). Allowed: JPEG, PNG, WebP, AVIF, GIF, MP4, WebM, WebVTT captions; SVG is refused.
 - `ffprobe` comes from the `@ffprobe-installer/ffprobe` optional dependency (installed for the host platform at `npm ci`). If you install on one OS and run on another, set `FFPROBE_PATH` or have `ffprobe` on `PATH`.
 - Run `npm run media:cleanup` (dry run) periodically, `-- --apply` to delete failed/pending/unreferenced uploads. Permanently deleting a post does not delete its files; this does.
-- **Local MinIO note:** the Docker Hub `minio/minio` image was not pullable when this was built, so `docker-compose.yml` uses `cgr.dev/chainguard/minio` and `cgr.dev/chainguard/minio-client` (free tier: `latest` only, not pinned) and `axllent/mailpit:latest`. Any S3-compatible store works in production: point the five `S3_*` variables at it. Pin image tags if you want reproducible local environments.
+- **Local MinIO note:** the Docker Hub `minio/minio` image was not pullable when this was built, so `docker-compose.yml` uses `cgr.dev/chainguard/minio` and `cgr.dev/chainguard/minio-client`. The Chainguard free tier publishes only `latest`, so those two are pinned by digest (`latest@sha256:…`, taken from the images this stack was tested with); Mailpit is pinned to `axllent/mailpit:v1.35.1` (verified with `docker pull`; same digest as the tested image). To update a digest: `docker pull <image>:latest`, then `docker image inspect <image>:latest --format '{{index .RepoDigests 0}}'`. Postgres stays on the `postgres:16` major tag. Any S3-compatible store works in production: point the five `S3_*` variables at it.
 
 ## SMTP and form routing
 
@@ -98,6 +98,8 @@ The homepage `/` is rendered at request time (`force-dynamic`), so its "latest p
 - The app does **not** set site-wide HSTS, CSP or frame headers. Add them at your proxy/CDN (at least `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `X-Frame-Options: DENY`/`frame-ancestors`). The contact page embeds a Google Maps iframe and the editor preview embeds the site itself in an iframe; account for both when writing a CSP.
 
 ## Things that are per instance
+
+**Unpublish timing:** public media responses are cacheable for 60 s plus 300 s stale-while-revalidate (`Cache-Control: public, max-age=60, stale-while-revalidate=300`), so a file or image of an unpublished article can still be served by a CDN or browser for up to about 6 minutes. Revalidation after publish/unpublish clears the cache of the instance that handled the request only; with several Node instances the others catch up within the 60 s fallback.
 
 The form rate limiter, the single-use form-token (nonce) store and the in-memory caches live in each Node process. With more than one instance (or a restart) limits and replay protection are not shared. For a single small VM this is fine; for several replicas put rate limiting at the proxy/CDN, or move these stores to Redis (not implemented). Better Auth's sign-in limiter uses its own storage.
 

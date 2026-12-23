@@ -17,7 +17,7 @@ services:
       retries: 20
 
   minio:
-    image: cgr.dev/chainguard/minio:latest
+    image: cgr.dev/chainguard/minio:latest@sha256:bfa661bc333439608b9b8c84e97db9c9129345c03f200de971f75ab80f97f01b
     restart: unless-stopped
     user: "0:0"
     command: ["server", "/data", "--console-address", ":9001"]
@@ -37,7 +37,7 @@ services:
 
   # One-shot: creates the private bucket (buckets are private by default; no anonymous policy is set).
   minio-init:
-    image: cgr.dev/chainguard/minio-client:latest
+    image: cgr.dev/chainguard/minio-client:latest@sha256:8e650b42b87a4a9e36bb20df23773d800380a9e71ae5e093d2c0fc351b55083b
     depends_on:
       minio:
         condition: service_healthy
@@ -48,7 +48,7 @@ services:
     command: ["mb", "--ignore-existing", "local/elivatr-media"]
 
   mailpit:
-    image: axllent/mailpit:latest
+    image: axllent/mailpit:v1.35.1
     restart: unless-stopped
     ports:
       - "1025:1025"
