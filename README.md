@@ -34,7 +34,7 @@ npm run dev                 # website + blog CMS (/admin) together, on one port
 
 After the first setup, `npm run dev` on its own is the whole stack: it starts the Docker services (Postgres, MinIO, Mailpit), applies pending migrations, then starts the site and the CMS as one Next.js app. Docker Desktop must be running. `npm run services:down` stops the containers (data is kept).
 
-Then open <http://localhost:3000> (site) and <http://localhost:3000/admin/login> (sign in with the admin you just created).
+Then open <http://localhost:3002> (site) and <http://localhost:3002/admin/login> (sign in with the admin you just created).
 Mailpit (<http://localhost:8025>) shows mail sent by the forms; the MinIO console is <http://localhost:9001> (`minioadmin` / `minioadmin`, local only).
 
 Notes
