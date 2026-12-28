@@ -39,8 +39,10 @@
 /* Each panel carries one distinct artwork, full-bleed to the panel edge; the copy sits on the other half. */
 .svc-panel { display: grid; }
 .svc-panel > * { grid-area: 1 / 1; }
-.svc-panel__art { position: relative; z-index: 0; overflow: hidden; }
-.svc-panel__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Artwork carries text/product, so it is shown whole (never cropped, native aspect ratio); the bands around it take the image's own edge colours. */
+.svc-panel__art { position: relative; z-index: 0; overflow: hidden; background: linear-gradient(var(--art-top, transparent) 50%, var(--art-bot, transparent) 50%); }
+.svc-panel__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.svc-panel__art--feather img { -webkit-mask-image: linear-gradient(transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(transparent, #000 7%, #000 93%, transparent); }
 .svc-panel .svc__in { position: relative; z-index: 1; }
 @media (min-width: 900px) {
   .svc-panel { grid-template-columns: 1fr 1fr; }

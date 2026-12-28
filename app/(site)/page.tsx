@@ -10,12 +10,12 @@ import type { Metadata } from "next";
 import { getBlogCardRules, getHome, getPageSeo, getProjectTitleByPath, getServicesSequence } from "@/lib/content";
 
 /** One real Elivatr artwork per service panel. None of these files appears anywhere else on the home page (no repeated images). */
-const SERVICE_PANEL_ART: Record<string, { path: string; width: number; height: number }> = {
-  "/brand-identity/": { path: "/media/source/2024-03-Slide-1.webp", width: 1600, height: 900 },
-  "/packaging-design/": { path: "/media/source/2025-08-Fineart-2.webp", width: 1550, height: 850 },
-  "/social-media-marketing/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.webp", width: 1536, height: 1024 },
-  "/website-development/": { path: "/media/source/2024-03-Slide-5.webp", width: 1600, height: 900 },
-  "/google-meta-ads/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.webp", width: 1536, height: 1024 },
+const SERVICE_PANEL_ART: Record<string, { path: string; width: number; height: number; bg: [string, string] }> = {
+  "/brand-identity/": { path: "/media/source/2024-03-Slide-1.webp", width: 1600, height: 900, bg: ["#224085", "#224085"] },
+  "/packaging-design/": { path: "/media/source/2025-08-Fineart-2.webp", width: 1550, height: 850, bg: ["#daaefa", "#dbbee9"] },
+  "/social-media-marketing/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.56-1.webp", width: 1536, height: 1024, bg: ["#ede9dd", "#e6e2d7"] },
+  "/website-development/": { path: "/media/source/2024-03-Slide-5.webp", width: 1600, height: 900, bg: ["#cececf", "#c8c8ca"] },
+  "/google-meta-ads/": { path: "/media/source/2024-03-WhatsApp-Image-2026-09-18-at-17.41.57-1.webp", width: 1536, height: 1024, bg: ["#ece9dd", "#eeeade"] },
 };
 
 export const dynamic = "force-dynamic"; // blog data is read per request (tagged unstable_cache)

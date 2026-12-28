@@ -19,7 +19,7 @@ const STACK_Q = "(min-height: 700px) and (prefers-reduced-motion: no-preference)
  * over the one before it. The stacking itself is CSS `position: sticky` (works with no JS); GSAP adds depth:
  * the covered panel recedes and each numeral settles into place.
  */
-type Panel = ServicePanel & { art?: { path: string; width: number; height: number } | null };
+type Panel = ServicePanel & { art?: { path: string; width: number; height: number; bg?: [string, string] } | null };
 
 export function Services({ heading, panels }: { heading: string; panels: Panel[] }) {
   const root = useRef<HTMLDivElement>(null);
@@ -96,7 +96,7 @@ export function Services({ heading, panels }: { heading: string; panels: Panel[]
       {panels.map((p, i) => (
         <article key={p.number} className={`svc-panel ${i % 2 === 0 ? "on-lime" : "on-ink"}`}>
           {p.art ? (
-            <div className="svc-panel__art">
+            <div className={`svc-panel__art${p.href === "/brand-identity/" ? "" : " svc-panel__art--feather"}`} style={p.art.bg ? ({ "--art-top": p.art.bg[0], "--art-bot": p.art.bg[1] } as React.CSSProperties) : undefined}>
               <Image src={p.art.path} alt="" width={p.art.width} height={p.art.height} sizes="(min-width: 900px) 50vw, 100vw" />
             </div>
           ) : null}
