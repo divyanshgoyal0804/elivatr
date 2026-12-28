@@ -1,7 +1,7 @@
 .superpowers/
 node_modules/
 .next/
-.next-verify/
+.next-*/
 out/
 .env
 .env.*
@@ -10,4 +10,7 @@ test-results/
 playwright-report/
 *.tsbuildinfo
 .DS_Store
-.next-dev/
+tmp/
+.impeccable/review/
+*.dmg
+.vercel

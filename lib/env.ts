@@ -32,16 +32,30 @@ export const envSchema = z.object({
 
 export type Env = z.infer<typeof envSchema>;
 
-export function parseEnv(source: Record<string, string | undefined>): Env {
+type EnvSource = Record<string, string | undefined>;
+
+/**
+ * SITE_URL / BETTER_AUTH_URL when they are not set on Vercel: the project's production domain, or the preview's own URL
+ * (Vercel system variables, bare hosts without a scheme). Explicit values always win; elsewhere this returns undefined.
+ */
+function vercelOrigin(source: EnvSource): string | undefined {
+  const host = source.VERCEL_ENV === "production" ? source.VERCEL_PROJECT_PRODUCTION_URL || source.VERCEL_URL : source.VERCEL_BRANCH_URL || source.VERCEL_URL;
+  return host ? `https://${host}` : undefined;
+}
+
+export const resolveSiteUrl = (source: EnvSource): string | undefined => source.SITE_URL || vercelOrigin(source);
+
+export function parseEnv(source: EnvSource): Env {
+  const siteUrl = resolveSiteUrl(source);
   const cleaned = Object.fromEntries(
-    Object.entries(source).filter(([, v]) => v !== "" && v !== undefined),
+    Object.entries({ ...source, SITE_URL: siteUrl, BETTER_AUTH_URL: source.BETTER_AUTH_URL || (source.VERCEL ? siteUrl : undefined) }).filter(([, v]) => v !== "" && v !== undefined),
   );
   return envSchema.parse(cleaned);
 }
 
 /** Public origin for absolute metadata URLs (canonicals, og:image). Validated on its own so it does not need every runtime secret. */
 export function getSiteUrl(): URL {
-  return new URL(z.string().url().parse(process.env.SITE_URL));
+  return new URL(z.string().url().parse(resolveSiteUrl(process.env)));
 }
 
 let cached: Env | undefined;

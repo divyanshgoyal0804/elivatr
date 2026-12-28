@@ -26,4 +26,13 @@ describe("parseEnv", () => {
   it("rejects missing required values", () => {
     expect(() => parseEnv({ ...base, DATABASE_URL: undefined })).toThrow();
   });
+  it("falls back to the Vercel domain for the origins, and only on Vercel", () => {
+    const bare = { ...base, SITE_URL: undefined, BETTER_AUTH_URL: "" };
+    const vercel = { VERCEL: "1", VERCEL_URL: "x-abc.vercel.app", VERCEL_BRANCH_URL: "x-git-dev.vercel.app", VERCEL_PROJECT_PRODUCTION_URL: "elivatr.com" };
+    expect(() => parseEnv(bare)).toThrow();
+    const prod = parseEnv({ ...bare, ...vercel, VERCEL_ENV: "production" });
+    expect([prod.SITE_URL, prod.BETTER_AUTH_URL]).toEqual(["https://elivatr.com", "https://elivatr.com"]);
+    expect(parseEnv({ ...bare, ...vercel, VERCEL_ENV: "preview" }).SITE_URL).toBe("https://x-git-dev.vercel.app");
+    expect(parseEnv({ ...base, ...vercel, VERCEL_ENV: "production" }).SITE_URL).toBe(base.SITE_URL);
+  });
 });

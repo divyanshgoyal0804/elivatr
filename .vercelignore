@@ -1,0 +1,23 @@
+# The Vercel CLI reads this file INSTEAD of .gitignore, so the .gitignore entries are repeated here.
+.superpowers
+node_modules
+.next
+.next-*
+out
+.env
+.env.*
+test-results
+playwright-report
+*.tsbuildinfo
+.DS_Store
+.vercel
+tmp
+*.dmg
+/*.pdf
+
+# Screenshots, recordings and crawl snapshots: not needed to build or run the site.
+.impeccable
+docs/evidence
+docs/reference
+content/source/snapshot-*
+content/source/assets-original

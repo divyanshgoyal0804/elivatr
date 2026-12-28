@@ -136,7 +136,7 @@ Set every variable in the table at the top of this guide for **Production**. In 
 
 | Variable | Value |
 | --- | --- |
-| `BETTER_AUTH_URL`, `SITE_URL` | the final `https://` origin (must be present at **build** time too: `SITE_URL` feeds `metadataBase`) |
+| `BETTER_AUTH_URL`, `SITE_URL` | the final `https://` origin (at **build** time too: `SITE_URL` feeds `metadataBase`). If unset they fall back to Vercel's own domain variables (`VERCEL_PROJECT_PRODUCTION_URL` in production, the branch URL in previews); set them explicitly once the custom domain is attached |
 | `TRUST_PROXY` | `1`. Vercel overwrites `X-Forwarded-For` with the real client address, so one hop is the client. Without it every visitor shares one rate-limit bucket |
 | `RATE_LIMIT_STORE` | leave unset (defaults to `postgres` when `VERCEL=1`); `memory` would be per cold instance and effectively no limit |
 | `DB_POOL_MAX`, `DB_PREPARE` | only if your pooler needs them (above) |
@@ -147,7 +147,7 @@ Set every variable in the table at the top of this guide for **Production**. In 
 Preview deployments must **not** point at production data: give the *Preview* environment its own database (a Neon branch) and bucket/prefix, or leave the secrets unset there so the app fails closed.
 
 ### 4. Migrations as a deploy step
-`package.json` has a `vercel-build` script, which Vercel runs instead of `npm run build`: it runs `npm run db:migrate` **only when `VERCEL_ENV=production`**, then `next build`. A failed migration fails the build and nothing is promoted. Preview builds never touch a database. Notes:
+`package.json` has a `vercel-build` script, which Vercel runs instead of `npm run build`: **only when `VERCEL_ENV=production`** it runs `scripts/vercel-preflight.mjs` (names any variable that is missing, points at localhost, or a database that cannot be reached) and `npm run db:migrate`, then `next build`. A failed migration fails the build and nothing is promoted. Preview builds never touch a database. Notes:
 - Migrations in this repo are additive; keep them so, because the previous deployment keeps serving while the new one builds and the migration runs ahead of it.
 - `drizzle-kit` reads `DATABASE_URL` from the Build environment; use the direct (non-pooled) URL there if your provider's pooler blocks DDL.
 - `db:seed:content` (import of the existing posts) is a one-time manual step: `DATABASE_URL=<prod direct URL> npm run db:seed:content` from a trusted machine.

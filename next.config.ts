@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
   // addon is likewise a computed require. List both explicitly (only the installed platform's packages exist, so on Vercel this
   // is linux-x64) and only for this route, so no other function carries the ~40 MB of binaries.
   outputFileTracingIncludes: {
+    // The tracer does not follow the sitemap's runtime reads of content/ (metadata route); without these it fails on Vercel only.
+    "/sitemap.xml": ["./content/site/**/*", "./content/source/sitemap-urls.json"],
     "/api/admin/media/[id]/complete": ["./node_modules/@ffprobe-installer/**/*", "./node_modules/@img/**/*", "./node_modules/sharp/**/*"],
   },
   trailingSlash: true, // original Elivatr paths all end in a slash

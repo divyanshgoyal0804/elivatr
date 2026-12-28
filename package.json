@@ -2,13 +2,16 @@
   "name": "elivatr",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "services:up": "docker compose up -d --wait postgres minio mailpit && docker compose up -d minio-init",
     "services:down": "docker compose stop",
     "predev": "npm run services:up && drizzle-kit migrate",
     "dev": "next dev -p 3002",
     "build": "next build",
-    "vercel-build": "sh -c 'if [ \"$VERCEL_ENV\" = \"production\" ]; then npm run db:migrate; fi && next build'",
+    "vercel-build": "sh -c 'if [ \"$VERCEL_ENV\" = \"production\" ]; then node scripts/vercel-preflight.mjs && npm run db:migrate; fi && next build'",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
